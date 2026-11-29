@@ -27,8 +27,8 @@
   "betting_card": {
     "available": true,
     "plays": 0,
-    "watch": 5,
-    "passes": 11,
+    "watch": 7,
+    "passes": 9,
     "top_cards": [
       {
         "key": "2026:12:CHI@DET",
@@ -163,12 +163,11 @@
         "data_quality": "OK",
         "quality_gate": "clear",
         "main_reasons": [
-          "Signals: team_rating, injury, model_confidence",
           "WARPS moneyline overlay: AWAY +31.6% EV"
         ],
         "risk_flags": [],
         "market_status": null,
-        "spread_status": "blocked",
+        "spread_status": "lean",
         "total_status": "lean",
         "moneyline_status": "research_only",
         "moneyline_promotion_status": "not_promoted",
@@ -177,30 +176,35 @@
         "market_options": [
           {
             "market": "spread",
-            "side": "AWAY",
-            "status": "blocked",
-            "score": 0.0,
+            "side": "HOME",
+            "status": "lean",
+            "score": 2.0,
             "threshold": 5.0,
-            "blockers": [
-              "team-rating conflict",
-              "week 12 AWAY: 39.5% WR, -21.4% ROI, 4/11 seasons positive \u2014 hard block"
-            ],
-            "signals": [],
-            "conflicts": [
+            "blockers": [],
+            "signals": [
               {
+                "impact": 2,
                 "score": 2,
                 "side": "HOME",
                 "source": "team_rating",
-                "status": "conflict"
+                "status": "aligned"
               },
               {
                 "impact": 0,
                 "score": -5.0,
                 "side": "HOME",
                 "source": "injury",
-                "status": "conflict"
+                "status": "aligned"
+              },
+              {
+                "impact": 2,
+                "score": 2,
+                "side": "HOME",
+                "source": "model_confidence",
+                "status": "override"
               }
             ],
+            "conflicts": [],
             "warps_alignment": "no_spread_pick",
             "warps_side": "AWAY",
             "warps_team": "BAL",
@@ -233,7 +237,7 @@
             "side": "AWAY",
             "status": "research_only",
             "promotion_status": "not_promoted",
-            "score": 8.4,
+            "score": 7.5,
             "threshold": 5.0,
             "blockers": [
               "moneyline selector not promoted",
@@ -244,7 +248,7 @@
             "warps_alignment": "research_only",
             "warps_side": "AWAY",
             "warps_team": "BAL",
-            "edge_value": 0.3157
+            "edge_value": 0.2738
           }
         ],
         "referee": "Brad Rogers",
@@ -261,31 +265,31 @@
         }
       },
       {
-        "key": "2026:12:WAS@ARI",
+        "key": "2026:12:NE@LAC",
         "season": 2026,
         "season_type": "REG",
         "week": "12",
-        "matchup_key": "WAS@ARI",
-        "away_tla": "WAS",
-        "home_tla": "ARI",
+        "matchup_key": "NE@LAC",
+        "away_tla": "NE",
+        "home_tla": "LAC",
         "action": "watch",
         "market": null,
         "side": null,
         "pick_label": null,
         "confidence": "watch",
-        "selector_score": 1.0,
-        "classification": "\ud83d\udcca WATCH",
+        "selector_score": 0.0,
+        "classification": "\ud83c\udfaf WATCH",
         "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
-        "required_line": "Spread ref: -6.5 (+102) | +6.5 (-102)",
-        "current_line": "-6.5 (+102) | +6.5 (-102)",
+        "required_line": "Spread ref: -3.5 (+120) | +3 (-101)",
+        "current_line": "-3.5 (+120) | +3 (-101)",
         "warps_alignment": "no_spread_pick",
         "warps_side": "HOME",
         "source_health": "OK",
         "data_quality": "OK",
         "quality_gate": "clear",
         "main_reasons": [
-          "Signals: team_rating",
-          "WARPS moneyline overlay: HOME +88.8% EV"
+          "Signals: injury",
+          "WARPS moneyline overlay: HOME +24.1% EV"
         ],
         "risk_flags": [],
         "market_status": null,
@@ -308,43 +312,27 @@
             ],
             "signals": [
               {
-                "impact": 1,
-                "score": 1,
+                "impact": 0,
+                "score": 5.0,
                 "side": "AWAY",
-                "source": "team_rating",
+                "source": "injury",
                 "status": "aligned"
               }
             ],
-            "conflicts": [
-              {
-                "impact": 0,
-                "score": -2.0,
-                "side": "HOME",
-                "source": "injury",
-                "status": "conflict"
-              }
-            ],
+            "conflicts": [],
             "warps_alignment": "no_spread_pick",
             "warps_side": "HOME",
-            "warps_team": "ARI",
-            "edge_value": 5.9
+            "warps_team": "LAC",
+            "edge_value": 1.8
           },
           {
             "market": "total",
-            "side": "OVER",
+            "side": "UNDER",
             "status": "lean",
-            "score": 1.0,
+            "score": 0.0,
             "threshold": 3.0,
             "blockers": [],
-            "signals": [
-              {
-                "impact": 1,
-                "score": 1,
-                "side": "OVER",
-                "source": "sharp",
-                "status": "aligned"
-              }
-            ],
+            "signals": [],
             "conflicts": [],
             "warps_alignment": null,
             "warps_side": null,
@@ -356,7 +344,7 @@
             "side": "HOME",
             "status": "research_only",
             "promotion_status": "not_promoted",
-            "score": 22.7,
+            "score": 8.8,
             "threshold": 5.0,
             "blockers": [
               "moneyline selector not promoted",
@@ -366,20 +354,127 @@
             "conflicts": [],
             "warps_alignment": "research_only",
             "warps_side": "HOME",
-            "warps_team": "ARI",
-            "edge_value": 0.8883
+            "warps_team": "LAC",
+            "edge_value": 0.2405
           }
         ],
-        "referee": "Land Clark",
+        "referee": "John Hussey",
         "referee_stats": {
-          "su_record": "27-12",
+          "su_record": "36-16",
           "su_pct": 69.2,
-          "ats_record": "20-18-1",
-          "ats_pct": 52.6,
-          "ou_record": "16-22-1",
-          "ou_pct": 42.1,
-          "sample_size": 39,
+          "ats_record": "27-23-2",
+          "ats_pct": 54.0,
+          "ou_record": "28-24",
+          "ou_pct": 53.8,
+          "sample_size": 52,
           "game_type": "C",
+          "favorite": "HF"
+        }
+      },
+      {
+        "key": "2026:12:NYG@IND",
+        "season": 2026,
+        "season_type": "REG",
+        "week": "12",
+        "matchup_key": "NYG@IND",
+        "away_tla": "NYG",
+        "home_tla": "IND",
+        "action": "watch",
+        "market": null,
+        "side": null,
+        "pick_label": null,
+        "confidence": "watch",
+        "selector_score": 0.0,
+        "classification": "\ud83d\udcca WATCH",
+        "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
+        "required_line": "Spread ref: -4.5 (-102) | +4.5 (+102)",
+        "current_line": "-4.5 (-102) | +4.5 (+102)",
+        "warps_alignment": "no_spread_pick",
+        "warps_side": "HOME",
+        "source_health": "OK",
+        "data_quality": "OK",
+        "quality_gate": "clear",
+        "main_reasons": [
+          "Signals: team_rating",
+          "WARPS moneyline overlay: HOME +73.1% EV"
+        ],
+        "risk_flags": [],
+        "market_status": null,
+        "spread_status": "blocked",
+        "total_status": "lean",
+        "moneyline_status": "research_only",
+        "moneyline_promotion_status": "not_promoted",
+        "route_selected_market": null,
+        "route_reason": "Watchlist only; no final market selected.",
+        "market_options": [
+          {
+            "market": "spread",
+            "side": "AWAY",
+            "status": "blocked",
+            "score": 0.0,
+            "threshold": 5.0,
+            "blockers": [
+              "sharp spread edge required",
+              "week 12 AWAY: 39.5% WR, -21.4% ROI, 4/11 seasons positive \u2014 hard block"
+            ],
+            "signals": [
+              {
+                "impact": 2,
+                "score": 2,
+                "side": "AWAY",
+                "source": "team_rating",
+                "status": "aligned"
+              }
+            ],
+            "conflicts": [],
+            "warps_alignment": "no_spread_pick",
+            "warps_side": "HOME",
+            "warps_team": "IND",
+            "edge_value": 4.9
+          },
+          {
+            "market": "total",
+            "side": "UNDER",
+            "status": "lean",
+            "score": 0.0,
+            "threshold": 3.0,
+            "blockers": [],
+            "signals": [],
+            "conflicts": [],
+            "warps_alignment": null,
+            "warps_side": null,
+            "warps_team": null,
+            "edge_value": null
+          },
+          {
+            "market": "moneyline",
+            "side": "HOME",
+            "status": "research_only",
+            "promotion_status": "not_promoted",
+            "score": 20.6,
+            "threshold": 5.0,
+            "blockers": [
+              "moneyline selector not promoted",
+              "underdog ML not predictive (32% win rate historically, all edge levels)"
+            ],
+            "signals": [],
+            "conflicts": [],
+            "warps_alignment": "research_only",
+            "warps_side": "HOME",
+            "warps_team": "IND",
+            "edge_value": 0.6744
+          }
+        ],
+        "referee": "Ron Torbert",
+        "referee_stats": {
+          "su_record": "19-6",
+          "su_pct": 76.0,
+          "ats_record": "16-9",
+          "ats_pct": 64.0,
+          "ou_record": "10-15",
+          "ou_pct": 40.0,
+          "sample_size": 25,
+          "game_type": "NDIV",
           "favorite": "AF"
         }
       },
@@ -399,16 +494,16 @@
         "selector_score": 0.0,
         "classification": "\ud83d\udcca WATCH",
         "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
-        "required_line": "Spread ref: -5.5 (-106) | +5.5 (+106)",
-        "current_line": "-5.5 (-106) | +5.5 (+106)",
+        "required_line": "Spread ref: -6.5 (+106) | +6.5 (-106)",
+        "current_line": "-6.5 (+106) | +6.5 (-106)",
         "warps_alignment": "no_spread_pick",
         "warps_side": "HOME",
         "source_health": "OK",
         "data_quality": "OK",
         "quality_gate": "clear",
         "main_reasons": [
-          "Signals: sharp, injury",
-          "WARPS moneyline overlay: HOME +70.8% EV"
+          "Signals: injury",
+          "WARPS moneyline overlay: HOME +75.2% EV"
         ],
         "risk_flags": [],
         "market_status": null,
@@ -449,7 +544,7 @@
             "warps_alignment": "no_spread_pick",
             "warps_side": "HOME",
             "warps_team": "MIA",
-            "edge_value": 7.1
+            "edge_value": 8.1
           },
           {
             "market": "total",
@@ -470,7 +565,7 @@
             "side": "HOME",
             "status": "research_only",
             "promotion_status": "not_promoted",
-            "score": 23.4,
+            "score": 25.2,
             "threshold": 5.0,
             "blockers": [
               "moneyline selector not promoted",
@@ -481,7 +576,7 @@
             "warps_alignment": "research_only",
             "warps_side": "HOME",
             "warps_team": "MIA",
-            "edge_value": 0.7517
+            "edge_value": 0.8557
           }
         ],
         "referee": "Clay Martin",
@@ -503,8 +598,8 @@
         "selector_score": 0.0,
         "classification": "\ud83c\udfaf WATCH",
         "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
-        "required_line": "Spread ref: -1.5 (+104) | +1.5 (+102)",
-        "current_line": "-1.5 (+104) | +1.5 (+102)",
+        "required_line": "Spread ref: -1.5 (+104) | +1.5 (-102)",
+        "current_line": "-1.5 (+104) | +1.5 (-102)",
         "warps_alignment": "no_spread_pick",
         "warps_side": "HOME",
         "source_health": "OK",
