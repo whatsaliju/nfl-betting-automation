@@ -24,21 +24,21 @@
 |---|---|---|---|---:|
 | CHI@DET | watch | n/a | n/a | 4.0 |
 | BAL@HOU | watch | n/a | n/a | 2.0 |
+| WAS@ARI | watch | n/a | n/a | 1.0 |
 | NYJ@MIA | watch | n/a | n/a | n/a |
 | SEA@SF | watch | n/a | n/a | n/a |
-| WAS@ARI | watch | n/a | n/a | n/a |
 
 ## Survivor
 
-- Primary: JAX vs TEN (81.4%)
-- Safest: JAX vs TEN (81.4%)
-- Path pick: JAX vs TEN (81.4%)
+- Primary: JAX vs TEN (81.6%)
+- Safest: JAX vs TEN (81.6%)
+- Path pick: JAX vs TEN (81.6%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | JAX vs TEN (81.4%) | JAX vs TEN (81.4%) | JAX vs TEN (81.4%) |
-| 100 | JAX vs TEN (81.4%) | JAX vs TEN (81.4%) | JAX vs TEN (81.4%) |
-| 500 | JAX vs TEN (81.4%) | PIT vs DEN (75.5%) | PIT vs DEN (75.5%) |
+| 25 | JAX vs TEN (81.6%) | JAX vs TEN (81.6%) | JAX vs TEN (81.6%) |
+| 100 | JAX vs TEN (81.6%) | JAX vs TEN (81.6%) | JAX vs TEN (81.6%) |
+| 500 | JAX vs TEN (81.6%) | JAX vs TEN (81.6%) | CIN vs NO (72.7%) |
 
 ## WARPS Watch
 
