@@ -31,23 +31,23 @@
 
 ## Survivor
 
-- Primary: JAX vs TEN (81.6%)
-- Safest: JAX vs TEN (81.6%)
-- Path pick: JAX vs TEN (81.6%)
+- Primary: HOU vs BAL (77.6%)
+- Safest: HOU vs BAL (77.6%)
+- Path pick: HOU vs BAL (77.6%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | JAX vs TEN (81.6%) | JAX vs TEN (81.6%) | JAX vs TEN (81.6%) |
-| 100 | JAX vs TEN (81.6%) | JAX vs TEN (81.6%) | JAX vs TEN (81.6%) |
-| 500 | JAX vs TEN (81.6%) | JAX vs TEN (81.6%) | CIN vs NO (72.7%) |
+| 25 | HOU vs BAL (77.6%) | HOU vs BAL (77.6%) | HOU vs BAL (77.6%) |
+| 100 | HOU vs BAL (77.6%) | HOU vs BAL (77.6%) | HOU vs BAL (77.6%) |
+| 500 | HOU vs BAL (77.6%) | HOU vs BAL (77.6%) | HOU vs BAL (77.6%) |
 
 ## WARPS Watch
 
 | Team | Game | Win Prob | Fair ML |
 |---|---|---:|---|
-| JAX | vs TEN | 77.6% | -347 |
-| CIN | vs NO | 66.0% | -194 |
-| MIN | vs ATL | 65.3% | -188 |
-| DAL | vs PHI | 65.3% | -188 |
-| HOU | vs BAL | 65.1% | -187 |
-| LAR | vs GB | 64.4% | -181 |
+| JAX | vs TEN | 78.2% | -358 |
+| CIN | vs NO | 67.4% | -207 |
+| LAR | vs GB | 66.1% | -195 |
+| MIN | vs ATL | 65.1% | -186 |
+| DAL | vs PHI | 64.6% | -182 |
+| HOU | vs BAL | 63.8% | -176 |
