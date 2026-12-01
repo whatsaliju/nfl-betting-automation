@@ -1,0 +1,15 @@
+name: Probe Action Network public feed
+on:
+  pull_request:
+    paths:
+      - scripts/probe_an_feed.py
+      - scrapers/action_network_public_feed.py
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python3 scripts/probe_an_feed.py
