@@ -166,6 +166,10 @@ Key columns: `season`, `week`, `matchup_key`, `fair_home_spread`, `fair_away_spr
 - `canonical_team('LA')` returns LAR (nflverse writes the Rams as LA; the substring match used to read it as ATL).
 - `scripts/check_lines.py` (Wf 4.5 after the feed build) compares each unplayed game's spread/total with nflverse's consensus; gaps > 2.5 (spread) / 3 (total) go to `site/src/data/lineCheck.json` along with the scrape corrections and data warnings (stale scrape > 8h, scheduled game missing or duplicated, total outside 30–65) → Edge Board `LineCheckBanner` + email "Line check" box. `detect_line_moves.py` drops moves nflverse doesn't confirm and skips started games.
 
+### Action Network login (Dec 1 2026)
+- `ACTION_NETWORK_COOKIES` expired around Nov 29; every run then fell to the email/password login, which Action Network intermittently rejects as a bot ("Credential login failed — still on login page"; Wf 3 failed Nov 29 6:57pm, Dec 1 5:28am and 3:52pm). Fix: refresh the cookies secret.
+- `scrapers/action_network_scraper_cookies.py` now retries the credential login once after 20s, then falls back to `scrapers/action_network_public_feed.py`: the no-login `api.actionnetwork.com/web/v2/scoreboard/nfl` feed (same feed `log_period_lines.py` uses) → the same `action_all_markets_*.csv` rows (most-quoted line across books; bets/money % only if the feed carries `bet_info`). The run continues; that run may lack sharp splits.
+
 ### Stale week folders (data/week{N}/ is not split by season)
 - `data/week{N}/` and `data/historical/week{N}_master.*` are reused every season, so they can hold last season's files or an old dry run (Week 10 2026: an Aug 12 dry-run `final.json` with another schedule's 14 games, plus a stray `WSH@NYG` row — 29 rows on the site; weeks 16–18 still hold 2025 masters).
 - `build_week_master_table.py` (Nov 12 2026): ignores a stage whose `metadata.json` timestamp is > 10 days older than the newest stage or that `metadata.json` doesn't list, starts fresh when the existing master is from another season, and drops existing rows not on this week's ESPN schedule.

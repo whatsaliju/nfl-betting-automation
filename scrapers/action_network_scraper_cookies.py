@@ -312,9 +312,41 @@ def scrape_current_market(market_name):
     print(f"✅ Extracted {len(rows)} valid games from {market_name}")
     return rows
 
+def _public_feed_fallback():
+    """Login failed: rebuild the same CSV from Action Network's no-login scoreboard feed."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from action_network_public_feed import fetch_rows
+    try:
+        season = json.load(open("data/current_week.json")).get("season") or datetime.now().year
+    except Exception:
+        season = datetime.now().year if datetime.now().month >= 8 else datetime.now().year - 1
+    rows = fetch_rows(season, WEEK_NUMBER)
+    if not rows:
+        return False
+    os.makedirs("data", exist_ok=True)
+    out = f"data/action_all_markets_{datetime.now().strftime('%Y-%m-%d_')}.csv"
+    pd.DataFrame(rows, columns=["Matchup", "Market", "Game Time", "Line", "Bets %", "Money %", "Diff",
+                                "Num Bets", "Fetched"]).to_csv(out, index=False)
+    with_splits = sum(1 for r in rows if r["Money %"])
+    print(f"⚠️ Saved {len(rows)} rows from the public feed to {out} "
+          f"({with_splits} with bets/money %). Refresh the ACTION_NETWORK_COOKIES secret.")
+    return True
+
+
+if not authenticated and AN_EMAIL and AN_PASSWORD:
+    print("🔁 Retrying credential login once in 20s...")
+    time.sleep(20)
+    if _login_with_credentials(AN_EMAIL, AN_PASSWORD):
+        driver.get("https://www.actionnetwork.com/nfl/public-betting")
+        time.sleep(5)
+        authenticated = _is_authenticated()
+
 if not authenticated:
-    print("❌ AUTHENTICATION FAILED — no valid cookies or credentials. Exiting.")
+    print("❌ AUTHENTICATION FAILED — no valid cookies or credentials. Trying the public feed.")
     driver.quit()
+    if str(WEEK_NUMBER).isdigit() and _public_feed_fallback():
+        sys.exit(0)
+    print("❌ Public feed fallback produced no rows. Exiting.")
     sys.exit(1)
 
 # Wait for the betting table to appear
