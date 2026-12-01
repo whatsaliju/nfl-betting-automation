@@ -12,14 +12,20 @@ match the scraped CSV so the rest of the pipeline reads it unchanged.
 import csv
 import io
 import json
+import os
+import sys
 import statistics
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "analyzers"))
+from nfl_common import canonical_team  # noqa: E402
+
 SCOREBOARD = "https://api.actionnetwork.com/web/v2/scoreboard/nfl"
 GAMES_URL = "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
 BOOKS = "15,30,68,69,71,75,79,123"
+CONSENSUS_BOOK = "15"
 HEADERS = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
            "Chrome/124.0 Safari/537.36", "Accept": "application/json",
            "Referer": "https://www.actionnetwork.com/nfl/odds"}
@@ -31,11 +37,16 @@ def _get(url, headers=None, timeout=30):
         return resp.read().decode()
 
 
-def week_dates(season, week):
-    """Game dates (YYYYMMDD) of the week from the nflverse schedule."""
+def week_schedule(season, week):
+    """{(away_tla, home_tla): (gameday YYYYMMDD, played)} for the week, from nflverse."""
     text = _get(GAMES_URL, timeout=60)
-    return sorted({r["gameday"].replace("-", "") for r in csv.DictReader(io.StringIO(text))
-                   if r["season"] == str(season) and r["week"] == str(week) and r["game_type"] == "REG"})
+    return {(_tla(r["away_team"]), _tla(r["home_team"])): (r["gameday"].replace("-", ""), bool(r["home_score"]))
+            for r in csv.DictReader(io.StringIO(text))
+            if r["season"] == str(season) and r["week"] == str(week) and r["game_type"] == "REG"}
+
+
+def _tla(team):
+    return canonical_team(team) or str(team).upper()
 
 
 def _mode(vals):
@@ -67,9 +78,9 @@ def _nickname(team):
 
 
 def _quotes(game):
-    """{market: {side: [(value, odds, tickets%, money%)]}} for the full game across books."""
+    """{market: {side: [(book, value, odds, tickets%, money%, tickets)]}} for the full game across books."""
     out = {}
-    for _book, periods in (game.get("markets") or {}).items():
+    for book, periods in (game.get("markets") or {}).items():
         event = (periods or {}).get("event") if isinstance(periods, dict) else None
         if not isinstance(event, dict):
             continue
@@ -77,19 +88,37 @@ def _quotes(game):
             for o in event.get(market) or []:
                 side = str(o.get("side", "")).lower()
                 info = o.get("bet_info") or {}
+                tix, money = info.get("tickets") or {}, info.get("money") or {}
                 out.setdefault(market, {}).setdefault(side, []).append(
-                    (o.get("value"), o.get("odds"), (info.get("tickets") or {}).get("percent"),
-                     (info.get("money") or {}).get("percent")))
+                    (str(book), o.get("value"), o.get("odds"), tix.get("percent"), money.get("percent"),
+                     tix.get("value")))
     return out
 
 
-def _side(quotes, side, line=None):
-    """Median odds (and first non-empty splits) quoted at `line` for one side."""
-    qs = [q for q in quotes.get(side, []) if line is None or (q[0] is not None and float(q[0]) == line)]
-    odds = [float(q[1]) for q in qs if q[1] not in (None, "", 0)]
-    tickets = next((q[2] for q in qs if q[2] is not None), None)
-    money = next((q[3] for q in qs if q[3] is not None), None)
-    return (statistics.median(odds) if odds else None), tickets, money
+def _odds(quotes, side, line=None):
+    """Median odds quoted at `line` for one side."""
+    qs = [q for q in quotes.get(side, []) if line is None or (q[1] is not None and float(q[1]) == line)]
+    odds = [float(q[2]) for q in qs if q[2] not in (None, "", 0)]
+    return statistics.median(odds) if odds else None
+
+
+def _splits(quotes, a, b):
+    """Bets % / money % / ticket count for sides a and b from one book (Action Network's
+    consensus book 15 first). A book with 0% on both sides carries no splits."""
+    books = {}
+    for side in (a, b):
+        for q in quotes.get(side, []):
+            books.setdefault(q[0], {})[side] = q
+    order = sorted(books, key=lambda bk: (bk != CONSENSUS_BOOK, bk))
+    for bk in order:
+        qa, qb = books[bk].get(a), books[bk].get(b)
+        if not qa or not qb or None in (qa[3], qb[3], qa[4], qb[4]):
+            continue
+        if float(qa[3]) + float(qb[3]) == 0 or float(qa[4]) + float(qb[4]) == 0:
+            continue
+        count = (qa[5] or 0) + (qb[5] or 0)
+        return qa[3], qb[3], qa[4], qb[4], (f"{int(count):,}" if count else "")
+    return None, None, None, None, ""
 
 
 def game_rows(game, fetched):
@@ -107,58 +136,97 @@ def game_rows(game, fetched):
     q = _quotes(game)
     rows = []
 
-    def row(market, line, a_tix, h_tix, a_money, h_money):
-        bets = f"{_pct(a_tix)} | {_pct(h_tix)}" if a_tix is not None and h_tix is not None else ""
-        money = f"{_pct(a_money)} | {_pct(h_money)}" if a_money is not None and h_money is not None else ""
-        diff = ""
-        if h_tix is not None and h_money is not None:     # same as the page: second side money - bets
-            d = round(float(h_money) - float(h_tix))
-            diff = f"{d:+d}%"
+    def row(market, line, sides):
+        a_tix, h_tix, a_money, h_money, count = _splits(q.get(market.lower(), {}), *sides)
+        bets = f"{_pct(a_tix)} | {_pct(h_tix)}" if a_tix is not None else ""
+        money = f"{_pct(a_money)} | {_pct(h_money)}" if a_money is not None else ""
+        # same as the page: second side's money % minus its bets %
+        diff = f"{round(float(h_money) - float(h_tix)):+d}%" if h_money is not None else ""
         rows.append({"Matchup": matchup, "Market": market, "Game Time": when, "Line": line,
-                     "Bets %": bets, "Money %": money, "Diff": diff, "Num Bets": "", "Fetched": fetched})
+                     "Bets %": bets, "Money %": money, "Diff": diff, "Num Bets": count, "Fetched": fetched})
 
     sp = q.get("spread", {})
-    homes = [float(x[0]) for x in sp.get("home", []) if x[0] is not None]
+    homes = [float(x[1]) for x in sp.get("home", []) if x[1] is not None]
     if homes:
         h = _mode(homes)
-        a_odds, a_t, a_m = _side(sp, "away", -h)
-        h_odds, h_t, h_m = _side(sp, "home", h)
-        row("Spread", f"{_fmt_pt(-h)} ({_fmt_odds(a_odds)}) | {_fmt_pt(h)} ({_fmt_odds(h_odds)})", a_t, h_t, a_m, h_m)
+        row("Spread", f"{_fmt_pt(-h)} ({_fmt_odds(_odds(sp, 'away', -h))}) | {_fmt_pt(h)} "
+                      f"({_fmt_odds(_odds(sp, 'home', h))})", ("away", "home"))
     tot = q.get("total", {})
-    overs = [float(x[0]) for x in tot.get("over", []) if x[0] is not None]
+    overs = [float(x[1]) for x in tot.get("over", []) if x[1] is not None]
     if overs:
         t = _mode(overs)
-        o_odds, o_t, o_m = _side(tot, "over", t)
-        u_odds, u_t, u_m = _side(tot, "under", t)
-        row("Total", f"o{t:g} ({_fmt_odds(o_odds)}) | u{t:g} ({_fmt_odds(u_odds)})", o_t, u_t, o_m, u_m)
+        row("Total", f"o{t:g} ({_fmt_odds(_odds(tot, 'over', t))}) | u{t:g} ({_fmt_odds(_odds(tot, 'under', t))})",
+            ("over", "under"))
     ml = q.get("moneyline", {})
-    if ml.get("away") and ml.get("home"):
-        a_odds, a_t, a_m = _side(ml, "away")
-        h_odds, h_t, h_m = _side(ml, "home")
-        if a_odds is not None and h_odds is not None:
-            row("Moneyline", f"{_fmt_odds(a_odds)} | {_fmt_odds(h_odds)}", a_t, h_t, a_m, h_m)
+    a_odds, h_odds = _odds(ml, "away"), _odds(ml, "home")
+    if a_odds is not None and h_odds is not None:
+        row("Moneyline", f"{_fmt_odds(a_odds)} | {_fmt_odds(h_odds)}", ("away", "home"))
     return rows
 
 
 def fetch_rows(season, week, log=print):
+    """(rows, problems). Problems lists every scheduled unplayed game missing a market or splits."""
     fetched = datetime.now().strftime("%Y-%m-%d %H:%M")
-    try:
-        dates = week_dates(season, week)
-    except Exception as exc:
-        log(f"⚠️ Public feed: schedule unavailable ({type(exc).__name__})")
-        return []
-    rows, seen = [], set()
-    for d in dates:
+    sched = week_schedule(season, week)
+    rows, seen = [], {}
+    for d in sorted({day for day, _ in sched.values()}):
         query = urllib.parse.urlencode({"bookIds": BOOKS, "date": d, "periods": "event"})
-        try:
-            data = json.loads(_get(f"{SCOREBOARD}?{query}", HEADERS))
-        except Exception as exc:
-            log(f"⚠️ Public feed {d}: {type(exc).__name__} {exc}")
-            continue
+        data = json.loads(_get(f"{SCOREBOARD}?{query}", HEADERS))
         for g in data.get("games") or []:
-            if g.get("id") in seen:
+            teams = {t.get("id"): t for t in g.get("teams", []) if isinstance(t, dict)}
+            key = (_tla((teams.get(g.get("away_team_id")) or {}).get("abbr")),
+                   _tla((teams.get(g.get("home_team_id")) or {}).get("abbr")))
+            if key not in sched or key in seen:
                 continue
-            seen.add(g.get("id"))
-            rows.extend(game_rows(g, fetched))
-    log(f"📡 Public feed: {len(rows)} rows for {len(seen)} games ({len(dates)} game dates)")
-    return rows
+            seen[key] = game_rows(g, fetched)
+            rows.extend(seen[key])
+    problems = []
+    for key, (_day, played) in sorted(sched.items()):
+        if played:
+            continue
+        got = {r["Market"]: r for r in seen.get(key, [])}
+        for market in ("Spread", "Total", "Moneyline"):
+            if market not in got:
+                problems.append(f"{key[0]}@{key[1]} {market}: no line")
+            elif not got[market]["Money %"]:
+                problems.append(f"{key[0]}@{key[1]} {market}: no bets/money %")
+    log(f"📡 Public feed: {len(rows)} rows for {len(seen)} of {len(sched)} scheduled games")
+    return rows, problems
+
+
+COLUMNS = ["Matchup", "Market", "Game Time", "Line", "Bets %", "Money %", "Diff", "Num Bets", "Fetched"]
+
+
+def main():
+    """Write data/action_all_markets_<date>_.csv. Exit 1 (writing nothing) unless every
+    unplayed game of the week has a spread, total and moneyline with bets/money %."""
+    if len(sys.argv) < 2 or not sys.argv[1].isdigit():
+        print("Public feed: regular-season week number required")
+        sys.exit(1)
+    week = int(sys.argv[1])
+    try:
+        season = int(json.load(open("data/current_week.json"))["season"])
+    except Exception:
+        now = datetime.now()
+        season = now.year if now.month >= 8 else now.year - 1
+    try:
+        rows, problems = fetch_rows(season, week)
+    except Exception as exc:
+        print(f"❌ Public feed unavailable: {type(exc).__name__} {exc}")
+        sys.exit(1)
+    if problems or not rows:
+        print("❌ Public feed incomplete, nothing written:")
+        for p in problems or ["no rows"]:
+            print("   ", p)
+        sys.exit(1)
+    os.makedirs("data", exist_ok=True)
+    out = f"data/action_all_markets_{datetime.now().strftime('%Y-%m-%d_')}.csv"
+    with open(out, "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=COLUMNS)
+        w.writeheader()
+        w.writerows(rows)
+    print(f"✅ Saved {len(rows)} rows to {out} (all unplayed games have lines and splits)")
+
+
+if __name__ == "__main__":
+    main()
