@@ -107,7 +107,12 @@ jobs:
           ACTION_NETWORK_PASSWORD: ${{ secrets.ACTION_NETWORK_PASSWORD }}
         run: |
           echo "📊 Scraping Action Network..."
-          python3 scrapers/action_network_scraper_cookies.py ${{ steps.get_week.outputs.week }}
+          # Primary: Action Network's no-login feed (lines + bets/money %), written only when every
+          # unplayed game is complete. Backup: the cookie-login page scrape. Neither -> the step fails.
+          python3 scrapers/action_network_public_feed.py ${{ steps.get_week.outputs.week }} || {
+            echo "Public feed incomplete or unavailable; trying the logged-in page scrape"
+            python3 scrapers/action_network_scraper_cookies.py ${{ steps.get_week.outputs.week }}
+          }
 
       - name: Verify Scraped Lines (correct misreads vs Odds API / nflverse)
         if: steps.idempotency.outputs.SKIP != 'true'

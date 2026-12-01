@@ -312,6 +312,14 @@ def scrape_current_market(market_name):
     print(f"✅ Extracted {len(rows)} valid games from {market_name}")
     return rows
 
+if not authenticated and AN_EMAIL and AN_PASSWORD:
+    print("🔁 Retrying credential login once in 20s...")
+    time.sleep(20)
+    if _login_with_credentials(AN_EMAIL, AN_PASSWORD):
+        driver.get("https://www.actionnetwork.com/nfl/public-betting")
+        time.sleep(5)
+        authenticated = _is_authenticated()
+
 if not authenticated:
     print("❌ AUTHENTICATION FAILED — no valid cookies or credentials. Exiting.")
     driver.quit()
