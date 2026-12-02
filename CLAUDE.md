@@ -147,6 +147,15 @@ Key columns: `season`, `week`, `matchup_key`, `fair_home_spread`, `fair_away_spr
 - `scripts/grade_model_view.py` (Wf 6 Grade, Tuesday; needs full git history) grades the Model view from its committed `modelView.json` snapshots: `late` = last before kickoff, `early` = first of the week, each at its own line. Writes `site/src/data/modelViewRecord.json`; the email "Totals leans" block and the Edge Board panel show it. Sides are shown as coin-flip info only.
 - Weeks 7–11 2026: totals 53%+ late 19-11 (63.3%), early 18-8 (69.2%); 55%+ late 8-6, early 7-2; sides 53%+ late 10-6, early 10-5. Early-week numbers graded better → bet Model view totals when they first appear. (A shallow clone hides history before ~Nov 3: `git fetch --unshallow` before grading locally.)
 
+### Betting rules from the 2026 record (Dec 2 2026 review)
+- History lean model on every 2026 game at the close (trained 2003–2025): totals **55%+ 14-6 (70%)**, **53%+ 29-16 (64%)**, 51–53% 42-41, <51% 21-30. Live Model view Wk 7–12 early numbers: 55%+ 8-2, 53–55% 11-8, 51–53% 20-18. → **Bet totals at 53%+ only; 2 units at 55%+, 1 unit at 53–55%; nothing below 53%.**
+- Weeks 1–6: 53%+ only 8-7 (O/U form inputs need games); Weeks 7–12: 21-9 → **half stakes through Week 6.**
+- 53%+ outdoor 20-9 (69%) vs dome 9-7 (56%) → **dome picks one tier lower.**
+- Narrative boosters did not hold in 2026 — blind bad-weather Under (rain ≥50% or wind ≥12) 17-17, full-game primetime Under 11-14. Wind is already a model input. **The model number decides; weather/primetime are context only** (period angles are separate and graded at real lines).
+- Engine live ledger (`data/historical/live_pick_ledger_2026.csv`, Wk 2–11): 10-5 (totals 6-2, spreads 4-3). Model view sides 53%+ 10-6 early — still info only (2003–2025 sides ≈ break-even).
+- Contest: the edge is line value vs where the market moved after the Thursday posting (Wk 12: NE −1 ✅, IND +6.5 ✅, SEA +2.5 ❌ by 3). Early vs game-day numbers graded about the same (65.5% vs 67.6%).
+- Breakdown scripts were ad hoc (Model view snapshots from git history + RotoWire weather); rerun after the season with all weeks.
+
 ### Quarter / half angles (Nov 27 2026, research — logged and graded, not on the betting card)
 - `scripts/period_backtest_extract.py DIR` + `scripts/period_backtest.py DIR` (nflverse pbp 2016–2026 + games.csv): 2,550 games 2017–2026 walk-forward, each period graded vs a line built from the full-game close × that period's earlier-season share (2026: Q1 19%, Q2 30%, Q3 22%, Q4 29%). Unders hit 52–55% at those built lines everywhere (lumpy scoring) — only situational differences count.
 - Held in both 2017–21 and 2022–26: **primetime** 1H Under / Q1 Under (Q1 under 10/10 seasons); **spread ≤3** Q3 Under (10/10); **spread ≥7** 1H Over, Q2 Over, Q4 Under; **wind ≥15** 1H Under (−1.3 pts). Cold 2H under and dome 2H over didn't hold. ~0.5–1 pt per period, 52–56%.
