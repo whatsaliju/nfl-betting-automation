@@ -1,9 +1,9 @@
 # Weekly Command Center
 
 - Context: 2026 W13 · live
-- Recommended action: **PASS**
-- Confidence tier: **X**
-- Reason: No playable or watchlist edges are active.
+- Recommended action: **WATCH**
+- Confidence tier: **C**
+- Reason: No plays cleared, but watchlist spots exist.
 
 ## Source Gates
 
@@ -17,8 +17,17 @@
 ## Betting Card
 
 - Plays: 0
-- Watch: 0
-- Passes: 14
+- Watch: 9
+- Passes: 5
+
+| Game | Action | Market | Side | Score |
+|---|---|---|---|---:|
+| JAX@CHI | watch | spread | AWAY | 4.0 |
+| CAR@MIN | watch | n/a | n/a | 1.0 |
+| CIN@CLE | watch | n/a | n/a | 1.0 |
+| DET@ATL | watch | n/a | n/a | 1.0 |
+| LAC@TB | watch | n/a | n/a | 1.0 |
+| MIA@DEN | watch | n/a | n/a | 1.0 |
 
 ## Survivor
 
@@ -42,7 +51,3 @@
 | MIN | vs CAR | 63.0% | -170 |
 | DET | @ ATL | 58.5% | -141 |
 | CIN | @ CLE | 56.2% | -128 |
-
-## Warnings
-
-- No actionable betting plays or watchlist spots are active.
