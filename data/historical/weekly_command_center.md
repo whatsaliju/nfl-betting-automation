@@ -31,23 +31,23 @@
 
 ## Survivor
 
-- Primary: HOU vs BAL (77.6%)
-- Safest: HOU vs BAL (77.6%)
-- Path pick: HOU vs BAL (77.6%)
+- Primary: CAR vs TB (75.3%)
+- Safest: CAR vs TB (75.3%)
+- Path pick: CAR vs TB (75.3%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | HOU vs BAL (77.6%) | HOU vs BAL (77.6%) | HOU vs BAL (77.6%) |
-| 100 | HOU vs BAL (77.6%) | HOU vs BAL (77.6%) | HOU vs BAL (77.6%) |
-| 500 | HOU vs BAL (77.6%) | HOU vs BAL (77.6%) | HOU vs BAL (77.6%) |
+| 25 | CAR vs TB (75.3%) | CAR vs TB (75.3%) | CAR vs TB (75.3%) |
+| 100 | CAR vs TB (75.3%) | CAR vs TB (75.3%) | CAR vs TB (75.3%) |
+| 500 | CAR vs TB (75.3%) | CAR vs TB (75.3%) | JAX vs TEN (71.4%) |
 
 ## WARPS Watch
 
 | Team | Game | Win Prob | Fair ML |
 |---|---|---:|---|
-| JAX | vs TEN | 78.2% | -358 |
-| CIN | vs NO | 67.4% | -207 |
+| JAX | vs TEN | 78.2% | -360 |
+| CIN | vs NO | 67.3% | -206 |
+| MIN | vs ATL | 67.2% | -205 |
 | LAR | vs GB | 66.1% | -195 |
-| MIN | vs ATL | 65.1% | -186 |
+| HOU | vs BAL | 65.1% | -186 |
 | DAL | vs PHI | 64.6% | -182 |
-| HOU | vs BAL | 63.8% | -176 |
