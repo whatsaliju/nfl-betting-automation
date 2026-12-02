@@ -18,11 +18,11 @@
 | W5 LV@NE | play | play | spread | AWAY | standard | Selector isolated spread AWAY; Signals: sharp, team_rating; Value-gap alignment supports the side; WARPS fair-line prior conflicts toward HOME |
 | W9 NYG@PHI | play | play | total | UNDER | standard | Selector isolated total UNDER; Signals: sharp |
 | WPRE3 ATL@MIA | pass | pass |  |  | none | No isolated selector edge |
-| W12 KC@BUF | pass | pass |  |  | none | WARPS moneyline overlay: AWAY +5.4% EV |
+| W12 KC@BUF | pass | pass |  |  | none | No isolated selector edge |
 | W4 ARI@NYG | pass | pass |  |  | none | No isolated selector edge |
 | W4 KC@LV | pass | pass |  |  | none | No isolated selector edge |
 | W7 NYG@HOU | lean | watch |  |  | watch | Signals: sharp, team_rating |
-| W12 CHI@DET | lean | watch |  |  | watch | Signals: sharp, team_rating; WARPS moneyline overlay: HOME +23.0% EV |
+| W12 CHI@DET | lean | watch |  |  | watch | Signals: sharp, team_rating |
 | WPRE2 KC@TB | pass | pass |  |  | none | No isolated selector edge |
 | WPRE3 CHI@TEN | pass | pass |  |  | none | No isolated selector edge |
 | W1 ATL@PIT | lean | watch |  |  | watch | Signals: sharp |
@@ -47,7 +47,7 @@
 | W10 LAC@BAL | lean | watch |  |  | watch | Signals: sharp |
 | W11 MIN@SF | lean | watch |  |  | watch | Signals: sharp |
 | W11 NYJ@LAC | lean | watch |  |  | watch | Signals: sharp, team_rating |
-| W12 GB@LAR | pass | pass |  |  | none | WARPS moneyline overlay: HOME +18.2% EV |
+| W12 GB@LAR | pass | pass |  |  | none | No isolated selector edge |
 | WPRE2 BAL@MIN | pass | pass |  |  | none | No isolated selector edge |
 | WPRE2 DAL@ARI | pass | pass |  |  | none | No isolated selector edge |
 | W1 DEN@KC | lean | watch |  |  | watch | Signals: sharp |
@@ -70,8 +70,8 @@
 | W10 SF@DAL | lean | watch |  |  | watch | Signals: sharp |
 | W10 WAS@NYG | lean | watch |  |  | watch | Signals: sharp |
 | W11 BAL@CAR | lean | watch |  |  | watch | Signals: team_rating, injury, model_confidence |
-| W12 BAL@HOU | lean | watch |  |  | watch | Signals: team_rating, injury, model_confidence; WARPS moneyline overlay: AWAY +31.7% EV |
-| W12 WAS@ARI | lean | watch |  |  | watch | Signals: team_rating; WARPS moneyline overlay: HOME +81.6% EV |
+| W12 BAL@HOU | lean | watch |  |  | watch | Signals: team_rating, injury, model_confidence |
+| W12 WAS@ARI | lean | watch |  |  | watch | Signals: team_rating |
 | WPRE2 NYJ@PIT | pass | pass |  |  | none | No isolated selector edge |
 | W2 IND@KC | lean | watch |  |  | watch | Signals: sharp |
 | W2 PIT@NE | lean | watch |  |  | watch | No isolated selector edge |
