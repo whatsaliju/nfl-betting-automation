@@ -105,6 +105,14 @@ Key columns: `season`, `week`, `matchup_key`, `fair_home_spread`, `fair_away_spr
 
 12. **Wf 13** `13_pipeline_watchdog.yml` — emails Liju (`scripts/pipeline_watchdog.py`) right away when a watched pipeline workflow fails (`workflow_run`), and twice daily (10:37am / 6:37pm ET, Aug–Feb) checks: failed runs in the last 26h, week pointer not advanced 30h after the week's last game is final, feed week ≠ `current_week.json`, newest scrape > 3 days old, no `week{N}_referees.csv` from Wed 4pm ET on, site games for the week that aren't on the nflverse schedule. Added Nov 12 2026 after Wf 6 failed on Python 3.9 (Ubuntu 26.04 runners dropped it) and the site sat on Week 9 for three days; all workflows now pin Python 3.11+.
 
+13. **Wf 15** `15_preflight_check.yml` — Mon 9:07pm and Wed 7:37am ET (Aug–Feb) + on PRs touching it: `scripts/preflight_check.py` checks the Action Network feed (complete week, or the next week if this one is final), nflverse, Football Zebras, RotoWire, the Odds API key/credits (free `/sports` endpoint, fails under 100), and a Gmail sign-in (sends nothing); emails the problems to the pipeline's own Gmail account and fails the run. PR runs set `PREFLIGHT_NO_EMAIL`.
+14. **Wf 0b** `0b_scenario_tests.yml` — every PR (and pushes to main touching code): `tests/test_scenarios.py` replays what broke in 2026 with fixtures, no network: late UTC cron vs the week pointer, calendar fallback on ET, finished week, stale pointer season, Thanksgiving contest cutoff, incomplete/missing-splits/missing-game Action Network feed, finished week not failing, stale dry-run stage.
+
+### Week resolution (Dec 2 2026)
+- **`scripts/resolve_week.py`** is the one answer to "which week": `--week` input → `data/current_week.json` (season-gated) → nflverse schedule (earliest week with an unplayed game) → calendar on **US Eastern** time. Also prints `complete=true` when every game of the week is final. Wf 1 (regular season; preseason branch unchanged), Wf 1b, Wf 2 (replaced `ls -t` of referee files — mtimes are meaningless in a fresh checkout) and Wf 3 use it.
+- Wf 2/3 scrape step retries once after 10 minutes before failing.
+- Dec 2 2026: all workflows moved off Node 20 actions — checkout@v5, setup-python@v6, cache@v5, upload-artifact@v5, setup-node@v5, peter-evans/repository-dispatch@v4.
+
 ### Seasonal Maintenance (start of each season)
 - **Run `14 New Season Rollover`** (workflow_dispatch: season = new year, reset_week on) before the preseason: `scripts/archive_season.py` moves last season's `data/week*/` folders and `data/historical/week*_master.*` to `data/archive/before_{season}/` (weekPRE* untouched) and resets `current_week.json` to Week 1. The watchdog emails a reminder in August if `current_week.json` is still on last season.
 - Update `warps_2026_market_overlay.csv` path filters in `8_matrix_site_build.yml` and `10_bluehost_labs_deploy.yml` to the new season year

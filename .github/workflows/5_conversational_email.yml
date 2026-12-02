@@ -17,10 +17,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
@@ -29,7 +29,7 @@ jobs:
       - name: Check first-look email for this week
         id: first_look
         if: github.event.client_payload.stage == 'initial'
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v5
         with:
           path: .first-look-sent
           key: first-look-${{ github.event.client_payload.season }}-wk${{ github.event.client_payload.week }}
@@ -123,7 +123,7 @@ jobs:
 
       - name: Save first-look marker
         if: github.event.client_payload.stage == 'initial' && steps.gate.outputs.SKIP != 'true'
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v5
         with:
           path: .first-look-sent
           key: first-look-${{ github.event.client_payload.season }}-wk${{ github.event.client_payload.week }}

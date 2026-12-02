@@ -75,7 +75,7 @@ jobs:
     
     steps:
       - name: Checkout code
-        uses: actions/checkout@v3
+        uses: actions/checkout@v5
         with:
           ref: main
           
@@ -83,12 +83,12 @@ jobs:
         run: git pull origin main
         
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
           
       - name: Cache Python dependencies
-        uses: actions/cache@v3
+        uses: actions/cache@v5
         with:
           path: ~/.cache/pip
           key: ${{ runner.os }}-pip-${{ hashFiles('**/requirements.txt') }}
@@ -121,19 +121,10 @@ jobs:
             WEEK="${{ github.event.inputs.week }}"
           fi
           
-          # Priority 2: current_week.json — canonical pointer written by Workflow 4.5 on every run.
-          # Season-gated: a stale pointer from a prior year is ignored.
-          # Never written by scrapers, backfills, or referee imports.
-          if [ -z "$WEEK" ] && [ -f "data/current_week.json" ]; then
-            CW_SEASON=$(python3 -c "import json; print(json.load(open('data/current_week.json')).get('season',''))" 2>/dev/null || echo "")
-            CW_WEEK=$(python3 -c "import json; print(json.load(open('data/current_week.json')).get('week',''))" 2>/dev/null || echo "")
-            [ "$CW_SEASON" = "$SEASON" ] && WEEK="$CW_WEEK"
-          fi
-
-          # Priority 3: git-log fallback on metadata.json (last resort only)
+          # Priority 2: scripts/resolve_week.py — current_week.json (season-gated), else the
+          # nflverse schedule, else the calendar on Eastern time.
           if [ -z "$WEEK" ]; then
-            WEEK=$(git log --pretty=format: --name-only --diff-filter=AM -- 'data/week*/metadata.json' | \
-              grep -m1 -oP 'week\K[A-Za-z0-9]+(?=/metadata)')
+            WEEK=$(python3 scripts/resolve_week.py --season "$SEASON" | sed -n 's/^week=//p')
           fi
 
           # Normalize: strip decimal suffix, uppercase (so pre2/Pre2 → PRE2)
@@ -161,10 +152,13 @@ jobs:
           echo "📊 Scraping Action Network..."
           # Primary: Action Network's no-login feed (lines + bets/money %), written only when every
           # unplayed game is complete. Backup: the cookie-login page scrape. Neither -> the step fails.
-          python3 scrapers/action_network_public_feed.py ${{ steps.get_week.outputs.week }} || {
+          # One retry 10 minutes later before the step fails, so a short outage doesn't page anyone.
+          scrape() {
+            python3 scrapers/action_network_public_feed.py ${{ steps.get_week.outputs.week }} && return 0
             echo "Public feed incomplete or unavailable; trying the logged-in page scrape"
             python3 scrapers/action_network_scraper_cookies.py ${{ steps.get_week.outputs.week }}
           }
+          scrape || { echo "::warning::Scrape failed; retrying once in 10 minutes"; sleep 600; scrape; }
       
       - name: Verify Scraped Lines (correct misreads vs Odds API / nflverse)
         continue-on-error: true
@@ -681,7 +675,7 @@ jobs:
           fi
       
       - name: Trigger Pro Analysis
-        uses: peter-evans/repository-dispatch@v2
+        uses: peter-evans/repository-dispatch@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           event-type: market-data-ready

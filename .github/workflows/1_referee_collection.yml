@@ -41,15 +41,15 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v3
+        uses: actions/checkout@v5
         
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
       
       - name: Cache Python dependencies
-        uses: actions/cache@v3
+        uses: actions/cache@v5
         with:
           path: ~/.cache/pip
           key: ${{ runner.os }}-pip-${{ hashFiles('**/requirements.txt') }}
@@ -89,8 +89,9 @@ jobs:
               # The pipeline's own pointer (advanced by Tuesday's grading) is the truth. The date
               # formula below runs on the runner's UTC clock, so a late "Wednesday" run landing
               # after 7pm ET counted as Thursday and jumped a week (Week 13 on Nov 25 2026).
-              WEEK=$(python3 -c "import json; print(json.load(open('data/current_week.json')).get('week',''))" 2>/dev/null || echo "")
-              [ -z "$WEEK" ] && WEEK=$(python3 -c "from datetime import datetime; s=datetime.strptime('$START_DATE','%Y-%m-%d'); d=(datetime.now()-s).days; raw=d//7+1+(1 if datetime.now().weekday()>=1 else 0); pm={19:'WC',20:'DIV',21:'CONF'}; print(pm.get(raw,'SB') if raw>18 else max(1,min(raw,18)))")
+              # scripts/resolve_week.py: current_week.json, else the nflverse schedule, else the
+              # calendar on Eastern time (never the runner's UTC clock).
+              WEEK=$(python3 scripts/resolve_week.py --season "$SEASON" | sed -n 's/^week=//p')
             fi
           fi
           echo "week=$WEEK" >> $GITHUB_OUTPUT
@@ -190,7 +191,7 @@ jobs:
       
       - name: Trigger Initial Market Data Workflow
         if: steps.gate.outputs.skip != 'true' && (steps.scrape.outputs.found == 'true' || steps.gate.outputs.strict != 'true')
-        uses: peter-evans/repository-dispatch@v2
+        uses: peter-evans/repository-dispatch@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           event-type: referee-data-ready
