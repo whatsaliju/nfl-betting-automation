@@ -165,7 +165,7 @@ def game_rows(game, fetched):
 
 
 def fetch_rows(season, week, log=print):
-    """(rows, problems). Problems lists every scheduled unplayed game missing a market or splits."""
+    """(rows, problems, unplayed). Problems lists every scheduled unplayed game missing a market or splits."""
     fetched = datetime.now().strftime("%Y-%m-%d %H:%M")
     sched = week_schedule(season, week)
     rows, seen = [], {}
@@ -191,7 +191,7 @@ def fetch_rows(season, week, log=print):
             elif not got[market]["Money %"]:
                 problems.append(f"{key[0]}@{key[1]} {market}: no bets/money %")
     log(f"📡 Public feed: {len(rows)} rows for {len(seen)} of {len(sched)} scheduled games")
-    return rows, problems
+    return rows, problems, sum(1 for _d, played in sched.values() if not played)
 
 
 COLUMNS = ["Matchup", "Market", "Game Time", "Line", "Bets %", "Money %", "Diff", "Num Bets", "Fetched"]
@@ -210,10 +210,14 @@ def main():
         now = datetime.now()
         season = now.year if now.month >= 8 else now.year - 1
     try:
-        rows, problems = fetch_rows(season, week)
+        rows, problems, unplayed = fetch_rows(season, week)
     except Exception as exc:
         print(f"❌ Public feed unavailable: {type(exc).__name__} {exc}")
         sys.exit(1)
+    if not unplayed:
+        # Tuesday before grading advances the week: every game is final, nothing left to price.
+        print(f"Week {week}: every game is final, no lines to scrape; keeping the last scrape")
+        sys.exit(0)
     if problems or not rows:
         print("❌ Public feed incomplete, nothing written:")
         for p in problems or ["no rows"]:
