@@ -1,6 +1,6 @@
 # Feature Research Report
 
-- Feature rows: 228
+- Feature rows: 242
 - Graded bets: 0
 - Result: 0-0 (None)
 
@@ -13,7 +13,7 @@
 ## Factor Groups
 
 ### best_edge_market
-- NONE: 168 games
+- NONE: 182 games
 - spread: 8 games
 - total: 4 games
 
@@ -21,36 +21,36 @@
 - aligned: 3 games
 - conflict: 4 games
 - neutral: 1 games
-- no_pick: 168 games
+- no_pick: 182 games
 - non_side_pick: 4 games
 
 ### value_gap_pick_alignment
 - aligned: 7 games
 - conflict: 1 games
-- no_pick: 168 games
+- no_pick: 182 games
 - non_side_pick: 4 games
 
 ### market_expectation_pick_alignment
 - aligned: 1 games
 - conflict: 6 games
 - neutral: 1 games
-- no_pick: 168 games
+- no_pick: 182 games
 - non_side_pick: 4 games
 
 ### overperformance_pick_alignment
 - aligned: 2 games
 - conflict: 3 games
 - neutral: 3 games
-- no_pick: 168 games
+- no_pick: 182 games
 - non_side_pick: 4 games
 
 ### division_game
-- false: 121 games
-- true: 59 games
+- false: 133 games
+- true: 61 games
 
 ### data_quality_status
 - DEGRADED: 16 games
-- OK: 164 games
+- OK: 178 games
 
 ## Candidate Policy
 
