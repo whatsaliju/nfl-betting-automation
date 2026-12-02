@@ -1,0 +1,26 @@
+name: 0b Scenario Tests
+
+# tests/test_scenarios.py replays situations that broke the pipeline in 2026 (late UTC crons,
+# Thanksgiving's Wednesday game, a finished week before grading, an incomplete Action Network
+# feed, a stale dry-run stage). No network; every outside source is a fixture.
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'scrapers/**'
+      - 'builders/**'
+      - 'analyzers/**'
+      - 'tests/**'
+
+jobs:
+  scenarios:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: pip install pytest pandas requests
+      - run: python3 -m pytest tests/ -q

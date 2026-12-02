@@ -1,0 +1,33 @@
+name: 15 Preflight Dependency Check
+
+# Checks every outside dependency (Action Network feed, nflverse, Football Zebras, RotoWire,
+# Odds API key/credits, Gmail sign-in) a day before the runs that need them, and emails the
+# problems. scripts/preflight_check.py; sends nothing when everything is OK.
+on:
+  schedule:
+    - cron: '7 2 * 8-12,1-2 2'    # Mon 9:07pm ET (EST; 10:07pm EDT) — before Tuesday grading and Wednesday's opening run
+    - cron: '37 12 * 8-12,1-2 3'  # Wed 7:37am ET (EST; 8:37 EDT) — before the 8:52am opening run
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/preflight_check.py
+      - scripts/resolve_week.py
+      - scrapers/action_network_public_feed.py
+      - .github/workflows/15_preflight_check.yml
+
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Check dependencies
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          GMAIL_USER: ${{ secrets.GMAIL_USERNAME }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          # A PR run checks without emailing.
+          PREFLIGHT_NO_EMAIL: ${{ github.event_name == 'pull_request' && '1' || '' }}
+        run: python3 scripts/preflight_check.py

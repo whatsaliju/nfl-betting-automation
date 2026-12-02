@@ -19,15 +19,15 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v3
+        uses: actions/checkout@v5
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
       - name: Cache Python dependencies
-        uses: actions/cache@v3
+        uses: actions/cache@v5
         with:
           path: ~/.cache/pip
           key: ${{ runner.os }}-pip-${{ hashFiles('**/requirements.txt') }}
@@ -51,14 +51,7 @@ jobs:
           if [ -n "$MANUAL_WEEK" ]; then
             WEEK="$MANUAL_WEEK"
           else
-            WEEK=$(python3 -c "
-          from datetime import datetime
-          s = datetime.strptime('$START_DATE', '%Y-%m-%d')
-          d = (datetime.now() - s).days
-          raw = d // 7 + 1 + (1 if datetime.now().weekday() >= 1 else 0)
-          playoff_map = {19: 'WC', 20: 'DIV', 21: 'CONF'}
-          print(playoff_map.get(raw, 'SB') if raw > 18 else max(1, min(raw, 18)))
-          ")
+            WEEK=$(python3 scripts/resolve_week.py --season "$SEASON" | sed -n 's/^week=//p')
           fi
           echo "week=$WEEK" >> $GITHUB_OUTPUT
           echo "season=$SEASON" >> $GITHUB_OUTPUT
@@ -127,7 +120,7 @@ jobs:
           git push
 
       - name: Trigger Initial Market Data Workflow
-        uses: peter-evans/repository-dispatch@v2
+        uses: peter-evans/repository-dispatch@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           event-type: referee-data-ready
