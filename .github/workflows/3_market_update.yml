@@ -172,6 +172,10 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python3 scripts/log_period_lines.py ${{ steps.get_week.outputs.week }}
 
+      - name: Angle tracker (Yahoo pick distribution, pregame splits, this week's angle plays)
+        continue-on-error: true
+        run: python3 scripts/track_angles.py --fetch-yahoo
+
       - name: Scrape Action Network Injuries & Weather
         run: |
           echo "🩹 Scraping Action Network injuries & weather..."
@@ -647,6 +651,9 @@ jobs:
             "data/period_lines_state.json"
             "data/period_lines_debug.json"
             "data/period_angles_latest.json"
+            "data/yahoo_pickem_*.csv"
+            "data/public_splits_*.csv"
+            "data/backtests/angle_tracker_*.json"
           )
 
           for pattern in "${FILES_TO_ADD[@]}"; do

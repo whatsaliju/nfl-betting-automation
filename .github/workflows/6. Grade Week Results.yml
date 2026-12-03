@@ -126,6 +126,8 @@ jobs:
           python3 scripts/grade_model_view.py || echo "WARNING: Model view record not graded"
           # Quarter/half angles at the real period lines Wf 3 logged (data/period_lines_{season}.csv).
           python3 scripts/grade_period_angles.py --season ${{ steps.resolve.outputs.season }} || echo "WARNING: period angles not graded"
+          # Pre-registered angles (contender vs bad team, Yahoo crowd fade, MNF, ...): grade + refresh Yahoo.
+          python3 scripts/track_angles.py --season ${{ steps.resolve.outputs.season }} --fetch-yahoo || echo "WARNING: angle tracker not run"
 
       - name: Log WARPS Edge Performance
         run: |
@@ -381,7 +383,7 @@ jobs:
           WEEK="${{ steps.resolve.outputs.week }}"
           BACKTEST_DIR="${{ steps.resolve.outputs.backtest_dir }}"
           git add data/historical/ data/week${WEEK}/ site/src/data/ data/current_week.json data/backtests/history_model/
-          git add data/backtests/period_angles_*.json 2>/dev/null || true
+          git add data/backtests/period_angles_*.json data/backtests/angle_tracker_*.json data/yahoo_pickem_*.csv data/public_splits_*.csv 2>/dev/null || true
           [ -d "$BACKTEST_DIR" ] && git add "$BACKTEST_DIR/"
           git commit -m "📊 Grade Week ${WEEK} results" || exit 0
           git pull --rebase origin main || true
