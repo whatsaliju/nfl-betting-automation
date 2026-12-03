@@ -20,21 +20,21 @@ function normalizeKey(key: string): string {
   return parts.length === 2 ? `${normalizeTla(parts[0])}@${normalizeTla(parts[1])}` : key;
 }
 
-// Convert UTC ISO time to Eastern Time (EDT = UTC-4 for early NFL season)
+// Convert UTC ISO time to US Eastern Time, daylight time or standard time as of that date
+// (a fixed UTC-4 put every November-February kickoff an hour late).
+const ET_PARTS = new Intl.DateTimeFormat("en-US", {
+  timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit",
+  weekday: "short", hour: "numeric", minute: "2-digit", hour12: true,
+});
 function utcToEt(iso: string): { date: string; day: string; timeLabel: string } {
   if (!iso) return { date: "", day: "", timeLabel: "" };
   const d = new Date(iso);
-  const etMs = d.getTime() - 4 * 60 * 60 * 1000;
-  const et = new Date(etMs);
-  const etHour = et.getUTCHours();
-  const etMin = et.getUTCMinutes();
-  const period = etHour >= 12 ? "PM" : "AM";
-  const h12 = etHour % 12 || 12;
-  const timeLabel = `${h12}:${String(etMin).padStart(2, "0")} ${period}`;
+  if (Number.isNaN(d.getTime())) return { date: "", day: "", timeLabel: "" };
+  const p = Object.fromEntries(ET_PARTS.formatToParts(d).map((x) => [x.type, x.value]));
   return {
-    date: et.toISOString().slice(0, 10),
-    day: ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][et.getUTCDay()],
-    timeLabel,
+    date: `${p.year}-${p.month}-${p.day}`,
+    day: p.weekday,
+    timeLabel: `${p.hour}:${p.minute} ${p.dayPeriod}`,
   };
 }
 
@@ -159,9 +159,9 @@ function parseGame(
 
   if (awaySpread !== null && homeSpread !== null) {
     if (awaySpread < 0) {
-      favTla = g.away_tla; dogTla = g.home_tla; spreadVal = Math.abs(awaySpread);
+      favTla = normalizeTla(g.away_tla); dogTla = normalizeTla(g.home_tla); spreadVal = Math.abs(awaySpread);
     } else if (homeSpread < 0) {
-      favTla = g.home_tla; dogTla = g.away_tla; spreadVal = Math.abs(homeSpread);
+      favTla = normalizeTla(g.home_tla); dogTla = normalizeTla(g.away_tla); spreadVal = Math.abs(homeSpread);
     } else {
       spreadVal = 0;
     }
@@ -169,8 +169,8 @@ function parseGame(
 
   const favImplied = ou !== null && spreadVal !== null ? (ou + spreadVal) / 2 : null;
   const dogImplied = ou !== null && spreadVal !== null ? (ou - spreadVal) / 2 : null;
-  const awayImplied = favTla === g.away_tla ? favImplied : dogImplied;
-  const homeImplied = favTla === g.home_tla ? favImplied : dogImplied;
+  const awayImplied = favTla === normalizeTla(g.away_tla) ? favImplied : dogImplied;
+  const homeImplied = favTla === normalizeTla(g.home_tla) ? favImplied : dogImplied;
 
   const isoTime = kickoffTime ?? "";
   const etFallback = utcToEt(isoTime);

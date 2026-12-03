@@ -9,16 +9,12 @@ import { edgeBetText, verdictOf } from "../lib/betText";
 const gameTimesByWeek = (gameTimesData as { weeks: Record<string, Record<string, string>> }).weeks;
 
 function kickoffET(utcIso: string): string {
+  // US Eastern, daylight or standard time as of that date (DST ends the first Sunday of November).
   const dt = new Date(utcIso);
-  // EDT = UTC-4 (Mar–Nov), EST = UTC-5 (Nov–Mar). NFL season is mostly EDT.
-  const month = dt.getUTCMonth() + 1;
-  const offsetH = month >= 3 && month <= 10 ? 4 : 5;
-  let h = dt.getUTCHours() - offsetH;
-  if (h < 0) h += 24;
-  const m = dt.getUTCMinutes();
-  const ampm = h >= 12 ? "PM" : "AM";
-  const h12 = h % 12 || 12;
-  return m === 0 ? `${h12} ${ampm} ET` : `${h12}:${String(m).padStart(2, "0")} ${ampm} ET`;
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/New_York", hour: "numeric", minute: "2-digit", hour12: true,
+  }).formatToParts(dt).map((x) => [x.type, x.value]));
+  return p.minute === "00" ? `${p.hour} ${p.dayPeriod} ET` : `${p.hour}:${p.minute} ${p.dayPeriod} ET`;
 }
 
 interface Props {
