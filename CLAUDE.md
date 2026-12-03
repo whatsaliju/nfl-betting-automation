@@ -86,6 +86,13 @@ liju   → liju.html     (personal hub — Bluehost root after cp swap)
 ### Overlay Schema
 Key columns: `season`, `week`, `matchup_key`, `fair_home_spread`, `fair_away_spread`, `home_win_prob`, `away_win_prob`, `market_home_spread`, `market_away_spread`, `market_home_moneyline`, `market_away_moneyline`, `market_total` (added PR#189), edge columns, `status` (priced/fair_line_only), `source`
 
+### WARPS 2026 live check (Dec 3 2026, through Week 12) — inputs for the post-season paper update
+- Flagship = 3-model consensus at avg edge ≥1.5 (paper: 2003–2020 52.6%, n=19). 2026 has 8: Unders LAC 10.5, BAL 11.5, DAL 9.5, GB 10.5 (sim P(cash) 100/100/99/91%) vs Overs IND 7.5, ARI 4.5, MIA 4.5, NE 9.5 (1/61/6/38%) → ~4.9 of 8 expected. 2-model tiers ~3.3 of 9.
+- Preseason projections vs simulated final wins: WARPS MAE 2.43, Vegas line 2.28 (paper: Vegas 2.216 vs WARPS 2015–25, beats Vegas 2/11 seasons). Preseason rating vs in-season margin rating r = 0.59 (market rating 0.87). Biggest misses: too high LAC/IND/ARI/BAL/TEN/MIA, too low CIN/SF/JAX/BUF/KC/CHI.
+- In-season: straight-up picks 117-60 (66.1%; Wk 1–5 67.5%) vs favorites ~69%; spread edges Wk 1–5 9-6, Wk 6–12 47-53, no gain with edge size.
+- v2.3 alone vs nflverse Vegas win totals 2003–2020 (552 team-seasons): Over edges ≥1 26-27, Under ≤−1 41-47, ≥1.5 10-10 / 13-17 — the 2026 "Unders hit, Overs miss" split is not a historical pattern (2003–11 Overs 55%, 2012–20 Overs 42%; low-line ≤6.5 Overs 14-10).
+- Paper update plan (after the season): add a 2026 out-of-sample section (final MAE vs Vegas, card by tier, flagship record), an in-season-role section (SU vs favorites, spread-edge decay by week), refresh header KPIs; no new WARPS angle unless it survives 2003–2025 + 2026.
+
 ### WARPS Model Limitations
 - **Total predictions**: R²=0.002 across 3,028 games (2015–2025). WARPS does not generate meaningful fair totals. `market_total` is shown but no total edge is computed.
 - **Win probability**: Pythagorean expectation — beats statistical baseline in 25 of 26 seasons.
