@@ -1,9 +1,9 @@
 # Weekly Command Center
 
 - Context: 2026 W13 · live
-- Recommended action: **WATCH**
-- Confidence tier: **C**
-- Reason: No plays cleared, but watchlist spots exist.
+- Recommended action: **PLAY**
+- Confidence tier: **A**
+- Reason: At least one selector play cleared the current command gate.
 
 ## Source Gates
 
@@ -16,18 +16,18 @@
 
 ## Betting Card
 
-- Plays: 0
-- Watch: 9
-- Passes: 5
+- Plays: 1
+- Watch: 7
+- Passes: 6
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
-| JAX@CHI | watch | spread | AWAY | 4.0 |
-| CAR@MIN | watch | n/a | n/a | 1.0 |
-| CIN@CLE | watch | n/a | n/a | 1.0 |
+| JAX@CHI | play | spread | AWAY | 4.0 |
+| CIN@CLE | watch | n/a | n/a | 2.0 |
+| LAC@TB | watch | n/a | n/a | 2.0 |
 | DET@ATL | watch | n/a | n/a | 1.0 |
-| LAC@TB | watch | n/a | n/a | 1.0 |
 | MIA@DEN | watch | n/a | n/a | 1.0 |
+| PHI@ARI | watch | n/a | n/a | 1.0 |
 
 ## Survivor
 
