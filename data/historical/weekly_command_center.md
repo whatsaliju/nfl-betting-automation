@@ -31,15 +31,15 @@
 
 ## Survivor
 
-- Primary: DEN vs MIA (83.1%)
-- Safest: DEN vs MIA (83.1%)
-- Path pick: DEN vs MIA (83.1%)
+- Primary: DEN vs MIA (81.2%)
+- Safest: DEN vs MIA (81.2%)
+- Path pick: DEN vs MIA (81.2%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | DEN vs MIA (83.1%) | DEN vs MIA (83.1%) | DEN vs MIA (83.1%) |
-| 100 | DEN vs MIA (83.1%) | DEN vs MIA (83.1%) | DEN vs MIA (83.1%) |
-| 500 | DEN vs MIA (83.1%) | DEN vs MIA (83.1%) | DEN vs MIA (83.1%) |
+| 25 | DEN vs MIA (81.2%) | DEN vs MIA (81.2%) | DEN vs MIA (81.2%) |
+| 100 | DEN vs MIA (81.2%) | DEN vs MIA (81.2%) | DEN vs MIA (81.2%) |
+| 500 | DEN vs MIA (81.2%) | DEN vs MIA (81.2%) | DEN vs MIA (81.2%) |
 
 ## WARPS Watch
 

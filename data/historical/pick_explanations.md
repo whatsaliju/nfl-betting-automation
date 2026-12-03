@@ -74,7 +74,7 @@
 | W12 BAL@HOU | lean | watch |  |  | watch | Signals: team_rating, injury, model_confidence |
 | W12 WAS@ARI | lean | watch |  |  | watch | Signals: team_rating |
 | W13 CIN@CLE | lean | watch |  |  | watch | Signals: sharp; WARPS moneyline overlay: HOME +69.2% EV |
-| W13 LAC@TB | lean | watch |  |  | watch | Signals: sharp, team_rating, injury; WARPS moneyline overlay: AWAY +20.8% EV |
+| W13 LAC@TB | lean | watch |  |  | watch | Signals: sharp, team_rating, injury; WARPS moneyline overlay: AWAY +15.6% EV |
 | WPRE2 NYJ@PIT | pass | pass |  |  | none | No isolated selector edge |
 | W2 IND@KC | lean | watch |  |  | watch | Signals: sharp |
 | W2 PIT@NE | lean | watch |  |  | watch | No isolated selector edge |
