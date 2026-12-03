@@ -203,6 +203,24 @@ def build(season, week):
         "warps_early": ("WARPS spread lean, Weeks 1–5", shrunk(*warps_early_history())),
         "under_start_over": ("Over on a team that started under", shrunk(us_hist["w"], us_hist["l"])),
     }
+    # Model view totals (53%+), graded live from its own snapshots (scripts/grade_model_view.py).
+    # Without this the tab could recommend the opposite side of the betting card.
+    mv_tot = {}
+    try:
+        mv = json.load(open(SITE_DATA / "modelView.json"))
+        rec = json.load(open(SITE_DATA / "modelViewRecord.json")).get("markets", {}).get("totals", {})
+        for tier in ("53", "55"):
+            r = (rec.get(tier) or {}).get("late") or {}
+            if r.get("w") is not None:
+                signal_stats[f"model_view_{tier}"] = (f"Model view total ({tier}%+)", shrunk(r["w"], r["l"]))
+        if str(mv.get("week")) == str(week):
+            for g in mv.get("games", []):
+                conf = g.get("total_conf") or 0
+                tiers = [t for t in ("53", "55") if conf >= int(t) / 100 and f"model_view_{t}" in signal_stats]
+                if tiers:   # a 55%+ lean is also a 53%+ lean: it gets the better of the two records
+                    mv_tot[g["matchup"]] = (str(g["total_pick"]).split()[0].upper(), [f"model_view_{t}" for t in tiers])
+    except (OSError, ValueError, KeyError):
+        pass
 
     engine_play = {}
     for e in json.load(open(HIST / "matrix_engine_feed.json")).get("edge_board", []):
@@ -260,7 +278,11 @@ def build(season, week):
                 sigs = []
                 if play == ("total", side):
                     sigs.append("engine_total")
-                if side == "OVER" and week > EARLY_WEEKS and {away, home} & under_start:
+                mvp = mv_tot.get(mk)
+                if mvp and mvp[0] == side:
+                    sigs.extend(mvp[1])
+                elif side == "OVER" and week > EARLY_WEEKS and {away, home} & under_start \
+                        and not (mvp and mvp[0] == "UNDER"):      # the Model view outranks this angle
                     sigs.append("under_start_over")
                 markets.append(("total", side, f"{side.title()} {c_total:g}", c_total, m_total, d, side.lower(), sigs))
 
