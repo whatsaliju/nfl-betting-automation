@@ -156,6 +156,10 @@ Key columns: `season`, `week`, `matchup_key`, `fair_home_spread`, `fair_away_spr
 - Contest: the edge is line value vs where the market moved after the Thursday posting (Wk 12: NE −1 ✅, IND +6.5 ✅, SEA +2.5 ❌ by 3). Early vs game-day numbers graded about the same (65.5% vs 67.6%).
 - Breakdown scripts were ad hoc (Model view snapshots from git history + RotoWire weather); rerun after the season with all weeks.
 
+### Regression and primetime checks (Dec 3 2026, closing lines 2003–2025)
+- "Law of averages": team ATS record through Week 8 barely predicts the rest — hot (≥65%) teams 47.8% / 48.5% later (2003–14 / 2015–25), cold 51.2% / 51.6%; fading either is under the 52.4% break-even. Totals revert more: teams over ≥70% through Week 8 go over 46.4% after (47.1% / 46.5% by era) → Under ~53.5% on them; cold-over teams don't flip (50.9%). Already in the history model as O/U form / `under_start`.
+- Primetime (most splits unstable by era — TNF favorites 58% 2003–13 → 47% 2020–25; SNF unders 2020–25 59.6% but overs 52.9% 2014–19). The two that held 2014–2025: **MNF underdogs ~54%** (54.5% / 53.4%) and **MNF unders ~54.5%** (52.9% / 56.0%); MNF divisional unders 57.6% (2010–25, n=99), MNF spread ≤3 dogs 58.1% (n=97), SNF spread ≤3 unders 57.7% (n=111) — small, many slices tested. Context, not standalone bets; 2026 primetime full-game unders were 11-14.
+
 ### Quarter / half angles (Nov 27 2026, research — logged and graded, not on the betting card)
 - `scripts/period_backtest_extract.py DIR` + `scripts/period_backtest.py DIR` (nflverse pbp 2016–2026 + games.csv): 2,550 games 2017–2026 walk-forward, each period graded vs a line built from the full-game close × that period's earlier-season share (2026: Q1 19%, Q2 30%, Q3 22%, Q4 29%). Unders hit 52–55% at those built lines everywhere (lumpy scoring) — only situational differences count.
 - Held in both 2017–21 and 2022–26: **primetime** 1H Under / Q1 Under (Q1 under 10/10 seasons); **spread ≤3** Q3 Under (10/10); **spread ≥7** 1H Over, Q2 Over, Q4 Under; **wind ≥15** 1H Under (−1.3 pts). Cold 2H under and dome 2H over didn't hold. ~0.5–1 pt per period, 52–56%.
