@@ -219,3 +219,35 @@ def test_stale_stage_from_an_old_dry_run_is_ignored(tmp_path):
     ]}))
     fresh = master.fresh_stages(str(tmp_path))
     assert "final" not in fresh and {"initial", "update"} <= fresh
+
+
+# ── angle tracker ───────────────────────────────────────────────────────────
+
+import track_angles as ta  # noqa: E402
+
+
+def _game(gid, week, day, away, home, spread, total, hs="", as_="", weekday="Sunday", time="13:00"):
+    return {"game_id": gid, "season": "2026", "game_type": "REG", "week": str(week), "gameday": day,
+            "gametime": time, "weekday": weekday, "away_team": away, "home_team": home, "home_score": hs,
+            "away_score": as_, "spread_line": str(spread), "total_line": str(total), "div_game": "0"}
+
+
+def test_contender_vs_bad_needs_week_13_and_records():
+    games = []
+    # 10 weeks: KC wins all, NYJ loses all
+    for w in range(1, 11):
+        games.append(_game(f"a{w}", w, f"2026-09-{10 + w:02d}", "KC", f"T{w}", -3, 44, hs="10", as_="20"))
+        games.append(_game(f"b{w}", w, f"2026-09-{10 + w:02d}", "NYJ", f"U{w}", 3, 44, hs="20", as_="10"))
+    games.append(_game("x", 13, "2026-12-06", "NYJ", "KC", 10, 44, hs="31", as_="10"))
+    games.append(_game("y", 12, "2026-11-29", "NYJ", "KC", 10, 44, hs="31", as_="10"))
+    p = ta.plays(games, ta.team_form(games), {}, {})
+    hits = [x for x in p if x["angle"] == "contender_vs_bad"]
+    assert [x["week"] for x in hits] == [13]                    # week 12 game not counted
+    assert hits[0]["bet"].startswith("KC") and hits[0]["result"] is True   # won by 21, laid 10
+
+
+def test_yahoo_fade_takes_the_side_the_crowd_did_not():
+    g = _game("z", 5, "2026-10-05", "SF", "LA", 3.5, 45, hs="17", as_="20")   # LAR fav 3.5, SF wins by 3
+    yahoo = {(5, frozenset({"LAR", "SF"})): {"fav": "LAR", "dog": "SF", "fav_pct": "60", "spread": "3.5"}}
+    p = [x for x in ta.plays([g], ta.team_form([g]), yahoo, {}) if x["angle"] == "yahoo_crowd_fade"]
+    assert p[0]["bet"].startswith("SF") and p[0]["result"] is True        # crowd on LAR -3.5, fade SF +3.5
