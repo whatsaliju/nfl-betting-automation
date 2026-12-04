@@ -17,29 +17,29 @@
 ## Betting Card
 
 - Plays: 0
-- Watch: 8
-- Passes: 6
+- Watch: 7
+- Passes: 7
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
-| JAX@CHI | watch | n/a | n/a | 3.0 |
-| CIN@CLE | watch | n/a | n/a | 2.0 |
+| DET@ATL | watch | n/a | n/a | 2.0 |
 | WAS@TEN | watch | n/a | n/a | 2.0 |
-| DET@ATL | watch | n/a | n/a | 1.0 |
 | LAC@TB | watch | n/a | n/a | 1.0 |
 | MIA@DEN | watch | n/a | n/a | 1.0 |
+| GB@NO | watch | n/a | n/a | n/a |
+| JAX@CHI | watch | n/a | n/a | n/a |
 
 ## Survivor
 
-- Primary: DEN vs MIA (81.2%)
-- Safest: DEN vs MIA (81.2%)
-- Path pick: DEN vs MIA (81.2%)
+- Primary: DEN vs MIA (81.7%)
+- Safest: DEN vs MIA (81.7%)
+- Path pick: DEN vs MIA (81.7%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | DEN vs MIA (81.2%) | DEN vs MIA (81.2%) | DEN vs MIA (81.2%) |
-| 100 | DEN vs MIA (81.2%) | DEN vs MIA (81.2%) | DEN vs MIA (81.2%) |
-| 500 | DEN vs MIA (81.2%) | DEN vs MIA (81.2%) | DEN vs MIA (81.2%) |
+| 25 | DEN vs MIA (81.7%) | DEN vs MIA (81.7%) | DEN vs MIA (81.7%) |
+| 100 | DEN vs MIA (81.7%) | DEN vs MIA (81.7%) | DEN vs MIA (81.7%) |
+| 500 | DEN vs MIA (81.7%) | DEN vs MIA (81.7%) | DEN vs MIA (81.7%) |
 
 ## WARPS Watch
 
