@@ -17,17 +17,17 @@
 ## Betting Card
 
 - Plays: 0
-- Watch: 7
-- Passes: 7
+- Watch: 9
+- Passes: 5
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
+| CIN@CLE | watch | total | UNDER | 5.0 |
+| CAR@MIN | watch | n/a | n/a | 3.0 |
 | DET@ATL | watch | n/a | n/a | 2.0 |
+| LAC@TB | watch | n/a | n/a | 2.0 |
 | WAS@TEN | watch | n/a | n/a | 2.0 |
-| LAC@TB | watch | n/a | n/a | 1.0 |
 | MIA@DEN | watch | n/a | n/a | 1.0 |
-| GB@NO | watch | n/a | n/a | n/a |
-| JAX@CHI | watch | n/a | n/a | n/a |
 
 ## Survivor
 
