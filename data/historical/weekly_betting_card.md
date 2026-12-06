@@ -1,17 +1,17 @@
 # Weekly Betting Card
 
-- Plays: 2
-- Watch: 4
+- Plays: 0
+- Watch: 6
 - Passes: 8
 
 | Week | Game | Action | Market | Side | Confidence | Route | Reasons | Risk |
 |---:|---|---|---|---|---|---|---|---|
-| 13 | DET@ATL | play | total | OVER | standard | total routed as best available market with status playable | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: HOME +47.6% EV |  |
-| 13 | WAS@TEN | play | total | UNDER | standard | total routed as best available market with status playable | Selector isolated total UNDER; Signals: sharp; WARPS moneyline overlay: HOME +28.1% EV |  |
-| 13 | JAX@CHI | watch |  |  | watch | Watchlist only; no final market selected. | Signals: team_rating; WARPS moneyline overlay: AWAY +25.4% EV |  |
-| 13 | GB@NO | watch |  |  | watch | Watchlist only; no final market selected. | WARPS moneyline overlay: HOME +62.8% EV |  |
+| 13 | GB@NO | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: HOME +65.3% EV |  |
+| 13 | DET@ATL | watch |  |  | standard | Watchlist only; no final market selected. | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: HOME +45.1% EV |  |
+| 13 | WAS@TEN | watch |  |  | standard | Watchlist only; no final market selected. | Selector isolated total UNDER; Signals: sharp; WARPS moneyline overlay: HOME +30.5% EV |  |
+| 13 | JAX@CHI | watch |  |  | watch | Watchlist only; no final market selected. | Signals: team_rating; WARPS moneyline overlay: AWAY +27.5% EV |  |
 | 13 | MIA@DEN | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp, injury; WARPS moneyline overlay: AWAY +260.6% EV |  |
-| 13 | PHI@ARI | watch |  |  | watch | Watchlist only; no final market selected. | Signals: team_rating; WARPS moneyline overlay: HOME +41.4% EV |  |
+| 13 | PHI@ARI | watch |  |  | watch | Watchlist only; no final market selected. | Signals: injury; WARPS moneyline overlay: HOME +44.1% EV |  |
 | 13 | BUF@NE | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
 | 13 | CAR@MIN | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
 | 13 | CIN@CLE | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
