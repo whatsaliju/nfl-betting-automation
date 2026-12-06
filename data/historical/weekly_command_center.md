@@ -26,8 +26,8 @@
 | DET@ATL | watch | n/a | n/a | 2.0 |
 | WAS@TEN | watch | n/a | n/a | 2.0 |
 | JAX@CHI | watch | n/a | n/a | 1.0 |
+| DAL@SEA | watch | n/a | n/a | n/a |
 | MIA@DEN | watch | n/a | n/a | n/a |
-| PHI@ARI | watch | n/a | n/a | n/a |
 
 ## Survivor
 
