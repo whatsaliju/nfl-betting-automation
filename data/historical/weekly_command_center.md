@@ -16,18 +16,18 @@
 
 ## Betting Card
 
-- Plays: 1
-- Watch: 7
-- Passes: 6
+- Plays: 2
+- Watch: 4
+- Passes: 8
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
 | DET@ATL | play | total | OVER | 3.0 |
-| WAS@TEN | watch | total | UNDER | 3.0 |
-| BUF@NE | watch | n/a | n/a | 2.0 |
-| SF@NYG | watch | n/a | n/a | 2.0 |
-| JAX@CHI | watch | n/a | n/a | 1.0 |
-| MIA@DEN | watch | n/a | n/a | 1.0 |
+| WAS@TEN | play | total | UNDER | 3.0 |
+| JAX@CHI | watch | n/a | n/a | 2.0 |
+| GB@NO | watch | n/a | n/a | n/a |
+| MIA@DEN | watch | n/a | n/a | n/a |
+| PHI@ARI | watch | n/a | n/a | n/a |
 
 ## Survivor
 
