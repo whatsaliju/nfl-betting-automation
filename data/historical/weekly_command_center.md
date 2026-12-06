@@ -22,12 +22,12 @@
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
-| CIN@CLE | watch | total | UNDER | 5.0 |
+| CIN@CLE | watch | n/a | n/a | 5.0 |
 | CAR@MIN | watch | n/a | n/a | 3.0 |
-| DET@ATL | watch | n/a | n/a | 2.0 |
+| DET@ATL | watch | total | OVER | 3.0 |
+| JAX@CHI | watch | n/a | n/a | 3.0 |
 | LAC@TB | watch | n/a | n/a | 2.0 |
 | WAS@TEN | watch | n/a | n/a | 2.0 |
-| MIA@DEN | watch | n/a | n/a | 1.0 |
 
 ## Survivor
 
