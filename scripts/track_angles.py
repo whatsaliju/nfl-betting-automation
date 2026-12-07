@@ -17,6 +17,8 @@ input only if it holds up live (>52.4% at -110) over the rest of the season and 
                      other side, at Yahoo's spread
   public_70_75       spread side holding 70-75% of bets (last pregame Action Network split)
                      -> the other side (pre-registered watch from the 1%-band study)
+  dog_implied_16_18  underdog's implied points (total/2 - spread/2) in [16, 18) -> the underdog
+                     ATS (2003-2025: 53.5%, n=1,071; 54% / 52% by era). Added Dec 6 2026, live from then.
 
 Lines: closing spread/total from nflverse (consensus) for every angle except the Yahoo one.
 
@@ -49,6 +51,7 @@ from nfl_common import canonical_team  # noqa: E402
 
 ET = ZoneInfo("America/New_York")
 LIVE_SINCE = datetime(2026, 12, 3, tzinfo=ET)
+LIVE_SINCE_BY_ANGLE = {"dog_implied_16_18": datetime(2026, 12, 6, 21, 0, tzinfo=ET)}   # added later
 GAMES_URL = "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
 YAHOO_URL = "https://football.fantasysports.yahoo.com/pickem/pickdistribution?gid=&week={week}&type={type}"
 YAHOO_TYPES = {"su": "", "s": "s", "c": "c", "sc": "sc"}
@@ -66,6 +69,7 @@ ANGLES = {
     "mnf_under": "Monday night Under",
     "yahoo_crowd_fade": "Fade Yahoo's spread-view crowd side (at Yahoo's spread)",
     "public_70_75": "Fade the spread side holding 70-75% of bets",
+    "dog_implied_16_18": "Underdog expected to score 16-18 (total/2 - spread/2) -> underdog ATS",
 }
 
 
@@ -233,6 +237,9 @@ def plays(games, form, yahoo, splits):
             hot = sum(1 for t in (h, a) if f[t][2] is not None and f[t][3] >= 5 and f[t][2] >= .65)
             if hot:
                 add(f"hot_over_under_{min(hot, 2)}", f"Under {g['total_line']}", under(g), float(g["total_line"]))
+        if g["total_line"] and sp != 0 and 16 <= float(g["total_line"]) / 2 - abs(sp) / 2 < 18:
+            line = sp if dog == h else -sp
+            add("dog_implied_16_18", f"{dog} {-line:+g}", ats(g, dog), line)
         if g["weekday"] == "Monday" and sp != 0:
             line = sp if dog == h else -sp
             add("mnf_dog", f"{dog} {-line:+g}", ats(g, dog), line)
@@ -304,7 +311,8 @@ def main():
                        "earlier 2026 games. Break-even 52.4% at -110.", "angles": {}, "upcoming": []}
     for angle in ANGLES:
         rs = [p for p in allp if p["angle"] == angle and p["result"] is not None]
-        live = [p for p in rs if datetime.fromisoformat(p["kickoff"]) >= LIVE_SINCE]
+        since = LIVE_SINCE_BY_ANGLE.get(angle, LIVE_SINCE)
+        live = [p for p in rs if datetime.fromisoformat(p["kickoff"]) >= since]
         summary["angles"][angle] = {"live": tally(live), "in_sample_2026": tally([p for p in rs if p not in live]),
                                     "by_week": {str(w): tally([p for p in rs if p["week"] == w])
                                                 for w in sorted({p["week"] for p in rs})}}
