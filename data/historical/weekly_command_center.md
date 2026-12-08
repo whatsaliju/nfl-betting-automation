@@ -1,15 +1,15 @@
 # Weekly Command Center
 
-- Context: 2026 W13 · live
-- Recommended action: **WATCH**
-- Confidence tier: **C**
-- Reason: No plays cleared, but watchlist spots exist.
+- Context: 2026 W14 · live
+- Recommended action: **NO BET - DATA INCOMPLETE**
+- Confidence tier: **X**
+- Reason: Live betting inputs are not published for this context.
 
 ## Source Gates
 
 | Gate | Status |
 |---|---|
-| live betting card | PASS |
+| live betting card | BLOCKED |
 | preseason dry run | PASS |
 | warps priors | PASS |
 | survivor recommendations | PASS |
@@ -17,37 +17,33 @@
 ## Betting Card
 
 - Plays: 0
-- Watch: 6
-- Passes: 8
-
-| Game | Action | Market | Side | Score |
-|---|---|---|---|---:|
-| GB@NO | watch | n/a | n/a | 3.0 |
-| DET@ATL | watch | n/a | n/a | 2.0 |
-| WAS@TEN | watch | n/a | n/a | 2.0 |
-| JAX@CHI | watch | n/a | n/a | 1.0 |
-| DAL@SEA | watch | n/a | n/a | n/a |
-| MIA@DEN | watch | n/a | n/a | n/a |
+- Watch: 0
+- Passes: 0
 
 ## Survivor
 
-- Primary: SEA vs DAL (70.9%)
-- Safest: SEA vs DAL (70.9%)
-- Path pick: SEA vs DAL (70.9%)
+- Primary: DET vs TEN (76.9%)
+- Safest: CHI vs MIA (77.2%)
+- Path pick: CHI vs MIA (77.2%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | SEA vs DAL (70.9%) | SEA vs DAL (70.9%) | SEA vs DAL (70.9%) |
-| 100 | SEA vs DAL (70.9%) | SEA vs DAL (70.9%) | SEA vs DAL (70.9%) |
-| 500 | SEA vs DAL (70.9%) | SEA vs DAL (70.9%) | SEA vs DAL (70.9%) |
+| 25 | DET vs TEN (76.9%) | DET vs TEN (76.9%) | DET vs TEN (76.9%) |
+| 100 | DET vs TEN (76.9%) | DET vs TEN (76.9%) | DET vs TEN (76.9%) |
+| 500 | DET vs TEN (76.9%) | DET vs TEN (76.9%) | DET vs TEN (76.9%) |
 
 ## WARPS Watch
 
 | Team | Game | Win Prob | Fair ML |
 |---|---|---:|---|
-| DEN | vs MIA | 72.5% | -264 |
-| TB | vs LAC | 66.4% | -198 |
-| SEA | vs DAL | 65.2% | -187 |
-| MIN | vs CAR | 64.6% | -182 |
-| DET | @ ATL | 59.3% | -146 |
-| SF | @ NYG | 55.2% | -123 |
+| DET | vs TEN | 73.5% | -277 |
+| SEA | vs NYG | 65.5% | -190 |
+| CHI | @ MIA | 64.0% | -178 |
+| JAX | vs PIT | 63.6% | -175 |
+| CAR | vs NO | 59.6% | -148 |
+| CLE | vs ATL | 58.8% | -143 |
+
+## Warnings
+
+- No live betting card is published for the current context.
+- No actionable betting plays or watchlist spots are active.
