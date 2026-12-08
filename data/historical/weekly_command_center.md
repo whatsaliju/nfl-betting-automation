@@ -31,23 +31,23 @@
 
 ## Survivor
 
-- Primary: DEN vs MIA (82.4%)
-- Safest: DEN vs MIA (82.4%)
-- Path pick: DEN vs MIA (82.4%)
+- Primary: SEA vs DAL (70.9%)
+- Safest: SEA vs DAL (70.9%)
+- Path pick: SEA vs DAL (70.9%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | DEN vs MIA (82.4%) | DEN vs MIA (82.4%) | DEN vs MIA (82.4%) |
-| 100 | DEN vs MIA (82.4%) | DEN vs MIA (82.4%) | DEN vs MIA (82.4%) |
-| 500 | DEN vs MIA (82.4%) | DEN vs MIA (82.4%) | DEN vs MIA (82.4%) |
+| 25 | SEA vs DAL (70.9%) | SEA vs DAL (70.9%) | SEA vs DAL (70.9%) |
+| 100 | SEA vs DAL (70.9%) | SEA vs DAL (70.9%) | SEA vs DAL (70.9%) |
+| 500 | SEA vs DAL (70.9%) | SEA vs DAL (70.9%) | SEA vs DAL (70.9%) |
 
 ## WARPS Watch
 
 | Team | Game | Win Prob | Fair ML |
 |---|---|---:|---|
-| DEN | vs MIA | 69.2% | -224 |
-| TB | vs LAC | 66.5% | -199 |
+| DEN | vs MIA | 72.5% | -264 |
+| TB | vs LAC | 66.4% | -198 |
 | SEA | vs DAL | 65.2% | -187 |
-| MIN | vs CAR | 63.0% | -170 |
+| MIN | vs CAR | 64.6% | -182 |
 | DET | @ ATL | 59.3% | -146 |
-| LAR | vs KC | 54.8% | -121 |
+| SF | @ NYG | 55.2% | -123 |
