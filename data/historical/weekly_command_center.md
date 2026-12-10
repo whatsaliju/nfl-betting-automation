@@ -17,12 +17,12 @@
 ## Betting Card
 
 - Plays: 0
-- Watch: 10
-- Passes: 5
+- Watch: 9
+- Passes: 6
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
-| ATL@CLE | watch | n/a | n/a | 4.0 |
+| ATL@CLE | watch | n/a | n/a | 3.0 |
 | BUF@GB | watch | n/a | n/a | 3.0 |
 | NYG@SEA | watch | n/a | n/a | 3.0 |
 | KC@CIN | watch | n/a | n/a | 2.0 |
@@ -31,15 +31,15 @@
 
 ## Survivor
 
-- Primary: DET vs TEN (75.7%)
-- Safest: CHI vs MIA (77.3%)
-- Path pick: CHI vs MIA (77.3%)
+- Primary: DET vs TEN (77.7%)
+- Safest: DET vs TEN (77.7%)
+- Path pick: CHI vs MIA (75.7%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | DET vs TEN (75.7%) | DET vs TEN (75.7%) | DET vs TEN (75.7%) |
-| 100 | DET vs TEN (75.7%) | DET vs TEN (75.7%) | DET vs TEN (75.7%) |
-| 500 | DET vs TEN (75.7%) | DET vs TEN (75.7%) | DET vs TEN (75.7%) |
+| 25 | DET vs TEN (77.7%) | DET vs TEN (77.7%) | DET vs TEN (77.7%) |
+| 100 | DET vs TEN (77.7%) | DET vs TEN (77.7%) | DET vs TEN (77.7%) |
+| 500 | DET vs TEN (77.7%) | DET vs TEN (77.7%) | DET vs TEN (77.7%) |
 
 ## WARPS Watch
 
