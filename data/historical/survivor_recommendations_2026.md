@@ -9,19 +9,19 @@
 |---:|---|---|---:|---:|---|---|
 | 1 | JAX | CLE@JAX | 68.9% | 62.4 | secondary | WARPS win probability 68.9%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Save risk: 1 future elite spot(s) |
 | 2 | BAL | NO@BAL | 63.2% | 58.7 | deep_pool | WARPS win probability 63.2%; ⚠️ Engine issued PASS on this game; Home-field survivor spot |
-| 3 | DET | NYJ@DET | 74.4% | 66.9 | primary | WARPS win probability 74.4%; Home-field survivor spot; Save risk: 1 future elite spot(s) |
+| 3 | DET | NYJ@DET | 74.4% | 66.5 | primary | WARPS win probability 74.4%; Home-field survivor spot; Save risk: 1 future elite spot(s) |
 | 4 | HOU | DAL@HOU | 68.9% | 63.4 | secondary | WARPS win probability 68.9%; Home-field survivor spot; Save risk: 1 future elite spot(s) |
 | 5 | NE | LV@NE | 72.3% | 66.0 | primary | WARPS win probability 72.3%; Home-field survivor spot; Save risk: 1 future elite spot(s) |
 | 6 | NE | NYJ@NE | 73.2% | 67.8 | primary | WARPS win probability 73.2%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Division game raises upset volatility |
 | 7 | PHI | DAL@PHI | 65.7% | 61.5 | secondary | WARPS win probability 65.7%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Division game raises upset volatility |
 | 8 | PIT | CLE@PIT | 63.6% | 59.4 | deep_pool | WARPS win probability 63.6%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Division game raises upset volatility |
-| 9 | SF | LV@SF | 71.1% | 66.6 | primary | WARPS win probability 71.1%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Save risk: 1 future elite spot(s); Team off bye |
+| 9 | SF | LV@SF | 71.1% | 66.7 | primary | WARPS win probability 71.1%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Save risk: 1 future elite spot(s); Team off bye |
 | 10 | IND | MIA@IND | 65.9% | 63.5 | secondary | WARPS win probability 65.9%; Home-field survivor spot |
 | 11 | LAC | NYJ@LAC | 68.3% | 68.3 | primary | WARPS win probability 68.3%; Home-field survivor spot; Low future opportunity cost |
 | 12 | JAX | TEN@JAX | 71.4% | 66.0 | primary | WARPS win probability 71.4%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Division game raises upset volatility |
-| 13 | SEA | DAL@SEA | 70.9% | 65.7 | secondary | WARPS win probability 70.9%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Save risk: 1 future elite spot(s) |
-| 14 | DET | TEN@DET | 75.7% | 74.5 | primary | WARPS 71.3% blended with market 78.0% → 75.7%; Home-field survivor spot |
-| 15 | GB | MIA@GB | 80.3% | 80.3 | primary | WARPS 63.6% blended with market 89.3% → 80.3%; Home-field survivor spot; Low future opportunity cost |
+| 13 | SEA | DAL@SEA | 70.9% | 65.6 | secondary | WARPS win probability 70.9%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Save risk: 1 future elite spot(s) |
+| 14 | DET | TEN@DET | 77.7% | 76.5 | primary | WARPS 71.3% blended with market 81.2% → 77.7%; ⚠️ Engine issued PASS on this game; Home-field survivor spot |
+| 15 | GB | MIA@GB | 80.2% | 80.2 | primary | WARPS 63.6% blended with market 89.1% → 80.2%; Home-field survivor spot; Low future opportunity cost |
 | 16 | DET | NYG@DET | 66.3% | 66.3 | primary | WARPS win probability 66.3%; Home-field survivor spot; Low future opportunity cost |
 | 17 | JAX | WAS@JAX | 69.1% | 69.1 | primary | WARPS win probability 69.1%; Home-field survivor spot; Low future opportunity cost |
 | 18 | BUF | NYJ@BUF | 73.8% | 70.8 | primary | WARPS win probability 73.8%; Home-field survivor spot; Division game raises upset volatility; Low future opportunity cost |
@@ -36,9 +36,9 @@
 | 2 | 25 | top_heavy | BAL (63.2%) | LAC (63.0) | LAC (7.4% public) |
 | 2 | 100 | top_heavy | BAL (63.2%) | LAC (64.5) | LAC (8.9% public) |
 | 2 | 500 | top_heavy | BAL (63.2%) | LAR (74.7) | LAR (13.4% public) |
-| 3 | 25 | top_heavy | DET (74.4%) | DET (66.9) | DET (16.7% public) |
-| 3 | 100 | top_heavy | DET (74.4%) | DET (69.4) | DET (18.2% public) |
-| 3 | 500 | top_heavy | DET (74.4%) | DET (83.4) | DET (18.2% public) |
+| 3 | 25 | top_heavy | DET (74.4%) | DET (66.7) | DET (16.7% public) |
+| 3 | 100 | top_heavy | DET (74.4%) | DET (69.1) | DET (18.2% public) |
+| 3 | 500 | top_heavy | DET (74.4%) | DET (83.1) | DET (18.2% public) |
 | 4 | 25 | top_heavy | HOU (68.9%) | BAL (65.1) | BAL (13.5% public) |
 | 4 | 100 | top_heavy | HOU (68.9%) | BAL (67.6) | BAL (15.0% public) |
 | 4 | 500 | top_heavy | HOU (68.9%) | BAL (81.8) | BAL (15.0% public) |
@@ -66,15 +66,15 @@
 | 12 | 25 | top_heavy | JAX (71.4%) | JAX (66.1) | JAX (10.0% public) |
 | 12 | 100 | top_heavy | JAX (71.4%) | JAX (67.7) | JAX (11.5% public) |
 | 12 | 500 | top_heavy | JAX (71.4%) | JAX (77.6) | JAX (11.5% public) |
-| 13 | 25 | top_heavy | SEA (70.9%) | SEA (65.9) | SEA (11.1% public) |
-| 13 | 100 | top_heavy | SEA (70.9%) | SEA (67.8) | SEA (12.6% public) |
+| 13 | 25 | top_heavy | SEA (70.9%) | SEA (65.8) | SEA (11.1% public) |
+| 13 | 100 | top_heavy | SEA (70.9%) | SEA (67.7) | SEA (12.6% public) |
 | 13 | 500 | top_heavy | SEA (70.9%) | SEA (78.7) | SEA (12.6% public) |
-| 14 | 25 | top_heavy | DET (75.7%) | DET (72.5) | DET (17.5% public) |
-| 14 | 100 | top_heavy | DET (75.7%) | DET (74.9) | DET (19.0% public) |
-| 14 | 500 | top_heavy | DET (75.7%) | DET (88.8) | DET (19.0% public) |
-| 15 | 25 | top_heavy | GB (80.3%) | GB (77.5) | GB (19.9% public) |
-| 15 | 100 | top_heavy | GB (80.3%) | GB (79.6) | GB (21.4% public) |
-| 15 | 500 | top_heavy | GB (80.3%) | GB (92.2) | GB (21.4% public) |
+| 14 | 25 | top_heavy | DET (77.7%) | DET (74.3) | DET (18.8% public) |
+| 14 | 100 | top_heavy | DET (77.7%) | DET (76.6) | DET (20.3% public) |
+| 14 | 500 | top_heavy | DET (77.7%) | DET (90.2) | DET (20.3% public) |
+| 15 | 25 | top_heavy | GB (80.2%) | GB (77.3) | GB (19.8% public) |
+| 15 | 100 | top_heavy | GB (80.2%) | GB (79.5) | GB (21.3% public) |
+| 15 | 500 | top_heavy | GB (80.2%) | GB (92.2) | GB (21.3% public) |
 | 16 | 25 | top_heavy | DET (66.3%) | DET (65.0) | DET (11.7% public) |
 | 16 | 100 | top_heavy | DET (66.3%) | DET (67.3) | DET (13.2% public) |
 | 16 | 500 | top_heavy | DET (66.3%) | DET (80.7) | DET (13.2% public) |
