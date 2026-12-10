@@ -8,13 +8,13 @@
 |---:|---|---|---|---|---|---|---|---|
 | 14 | ATL@CLE | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp, team_rating; WARPS moneyline overlay: AWAY +2.9% EV |  |
 | 14 | BUF@GB | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp, team_rating; WARPS moneyline overlay: HOME +3.2% EV |  |
-| 14 | NYG@SEA | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: AWAY +25.6% EV |  |
+| 14 | NYG@SEA | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: AWAY +26.6% EV |  |
 | 14 | KC@CIN | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: HOME +11.4% EV |  |
 | 14 | LAC@LV | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: AWAY -3.8% EV |  |
 | 14 | TB@BAL | watch |  |  | watch | Watchlist only; no final market selected. | Signals: team_rating, injury, model_confidence; WARPS moneyline overlay: AWAY +1.7% EV |  |
-| 14 | IND@PHI | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp, injury; WARPS moneyline overlay: AWAY +3.5% EV |  |
-| 14 | TEN@DET | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp, injury; WARPS moneyline overlay: AWAY +32.6% EV |  |
-| 14 | LAR@SF | watch |  |  | watch | Watchlist only; no final market selected. | Signals: injury; WARPS moneyline overlay: AWAY +39.2% EV |  |
+| 14 | IND@PHI | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp, injury; WARPS moneyline overlay: AWAY +4.9% EV |  |
+| 14 | TEN@DET | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp, injury; WARPS moneyline overlay: AWAY +31.3% EV |  |
+| 14 | LAR@SF | watch |  |  | watch | Watchlist only; no final market selected. | Signals: injury; WARPS moneyline overlay: AWAY +37.0% EV |  |
 | 14 | CHI@MIA | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
 | 14 | DEN@NYJ | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
 | 14 | HOU@WAS | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
