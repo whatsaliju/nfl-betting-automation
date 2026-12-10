@@ -22,12 +22,12 @@
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
-| BUF@GB | watch | spread | AWAY | 4.0 |
-| ATL@CLE | watch | n/a | n/a | 3.0 |
+| ATL@CLE | watch | n/a | n/a | 4.0 |
+| BUF@GB | watch | n/a | n/a | 3.0 |
 | NYG@SEA | watch | n/a | n/a | 3.0 |
-| TB@BAL | watch | n/a | n/a | 3.0 |
-| TEN@DET | watch | n/a | n/a | 3.0 |
 | KC@CIN | watch | n/a | n/a | 2.0 |
+| LAC@LV | watch | n/a | n/a | 2.0 |
+| TB@BAL | watch | n/a | n/a | 2.0 |
 
 ## Survivor
 
