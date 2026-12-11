@@ -17,7 +17,6 @@
 | WPRE3 SEA@KC | play | play | spread | AWAY | standard | Selector isolated spread AWAY; Signals: sharp; Value-gap alignment conflicts with the side; Source warning: source_health_status=DEGRADED, data_quality_status=DEGRADED |
 | W5 LV@NE | play | play | spread | AWAY | standard | Selector isolated spread AWAY; Signals: sharp, team_rating; Value-gap alignment supports the side; WARPS fair-line prior conflicts toward HOME |
 | W9 NYG@PHI | play | play | total | UNDER | standard | Selector isolated total UNDER; Signals: sharp |
-| W14 TEN@DET | play | play | total | UNDER | standard | Selector isolated total UNDER; Signals: sharp; WARPS moneyline overlay: AWAY +27.3% EV |
 | WPRE3 ATL@MIA | pass | pass |  |  | none | No isolated selector edge |
 | W12 KC@BUF | pass | pass |  |  | none | No isolated selector edge |
 | W4 ARI@NYG | pass | pass |  |  | none | No isolated selector edge |
@@ -52,7 +51,8 @@
 | W13 GB@NO | lean | watch |  |  | watch | Signals: sharp, team_rating |
 | W14 ATL@CLE | lean | watch |  |  | watch | Signals: sharp, team_rating; WARPS moneyline overlay: AWAY +1.2% EV |
 | W14 BUF@GB | lean | watch |  |  | watch | Signals: sharp, team_rating; WARPS moneyline overlay: HOME +3.6% EV |
-| W14 NYG@SEA | pass | pass |  |  | none | WARPS moneyline overlay: AWAY +39.4% EV |
+| W14 NYG@SEA | pass | pass |  |  | none | WARPS moneyline overlay: AWAY +46.3% EV |
+| W14 PIT@JAX | lean | watch |  |  | watch | Signals: sharp; WARPS moneyline overlay: AWAY +23.8% EV |
 | WPRE2 BAL@MIN | pass | pass |  |  | none | No isolated selector edge |
 | WPRE2 DAL@ARI | pass | pass |  |  | none | No isolated selector edge |
 | W1 DEN@KC | lean | watch |  |  | watch | Signals: sharp |
@@ -79,6 +79,6 @@
 | W12 WAS@ARI | lean | watch |  |  | watch | Signals: team_rating |
 | W13 DET@ATL | lean | watch |  |  | watch | Signals: team_rating |
 | W13 WAS@TEN | lean | watch |  |  | watch | Signals: sharp, injury |
-| W14 TB@BAL | lean | watch |  |  | watch | Signals: team_rating, injury, model_confidence; WARPS moneyline overlay: AWAY +1.3% EV |
+| W14 TB@BAL | lean | watch |  |  | watch | Signals: team_rating, injury, model_confidence; WARPS moneyline overlay: AWAY +0.8% EV |
+| W14 TEN@DET | lean | watch |  |  | watch | Signals: sharp, injury; WARPS moneyline overlay: AWAY +33.9% EV |
 | WPRE2 NYJ@PIT | pass | pass |  |  | none | No isolated selector edge |
-| W2 IND@KC | lean | watch |  |  | watch | Signals: sharp |
