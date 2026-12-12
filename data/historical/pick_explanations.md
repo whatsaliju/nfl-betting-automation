@@ -49,10 +49,10 @@
 | W11 NYJ@LAC | lean | watch |  |  | watch | Signals: sharp, team_rating |
 | W12 GB@LAR | pass | pass |  |  | none | No isolated selector edge |
 | W13 GB@NO | lean | watch |  |  | watch | Signals: sharp, team_rating |
-| W14 ATL@CLE | lean | watch |  |  | watch | Signals: sharp, team_rating; WARPS moneyline overlay: AWAY +1.2% EV |
+| W14 ATL@CLE | lean | watch |  |  | watch | Signals: sharp, team_rating; WARPS moneyline overlay: AWAY +0.8% EV |
 | W14 BUF@GB | lean | watch |  |  | watch | Signals: sharp, team_rating; WARPS moneyline overlay: HOME +3.6% EV |
-| W14 NYG@SEA | pass | pass |  |  | none | WARPS moneyline overlay: AWAY +46.3% EV |
-| W14 PIT@JAX | lean | watch |  |  | watch | Signals: sharp; WARPS moneyline overlay: AWAY +23.8% EV |
+| W14 NYG@SEA | pass | pass |  |  | none | WARPS moneyline overlay: AWAY +47.9% EV |
+| W14 PIT@JAX | pass | pass |  |  | none | WARPS moneyline overlay: AWAY +23.8% EV |
 | WPRE2 BAL@MIN | pass | pass |  |  | none | No isolated selector edge |
 | WPRE2 DAL@ARI | pass | pass |  |  | none | No isolated selector edge |
 | W1 DEN@KC | lean | watch |  |  | watch | Signals: sharp |
@@ -79,6 +79,6 @@
 | W12 WAS@ARI | lean | watch |  |  | watch | Signals: team_rating |
 | W13 DET@ATL | lean | watch |  |  | watch | Signals: team_rating |
 | W13 WAS@TEN | lean | watch |  |  | watch | Signals: sharp, injury |
-| W14 TB@BAL | lean | watch |  |  | watch | Signals: team_rating, injury, model_confidence; WARPS moneyline overlay: AWAY +0.8% EV |
-| W14 TEN@DET | lean | watch |  |  | watch | Signals: sharp, injury; WARPS moneyline overlay: AWAY +33.9% EV |
 | WPRE2 NYJ@PIT | pass | pass |  |  | none | No isolated selector edge |
+| W2 IND@KC | lean | watch |  |  | watch | Signals: sharp |
+| W2 PIT@NE | lean | watch |  |  | watch | No isolated selector edge |

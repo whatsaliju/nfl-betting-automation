@@ -17,29 +17,29 @@
 ## Betting Card
 
 - Plays: 0
-- Watch: 8
-- Passes: 7
+- Watch: 9
+- Passes: 6
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
 | ATL@CLE | watch | n/a | n/a | 3.0 |
 | BUF@GB | watch | n/a | n/a | 3.0 |
-| TB@BAL | watch | n/a | n/a | 2.0 |
-| TEN@DET | watch | n/a | n/a | 2.0 |
+| PIT@JAX | watch | n/a | n/a | 3.0 |
 | IND@PHI | watch | n/a | n/a | 1.0 |
 | KC@CIN | watch | n/a | n/a | 1.0 |
+| LAC@LV | watch | n/a | n/a | 1.0 |
 
 ## Survivor
 
-- Primary: DET vs TEN (78.2%)
-- Safest: DET vs TEN (78.2%)
-- Path pick: CHI vs MIA (75.5%)
+- Primary: DET vs TEN (78.7%)
+- Safest: DET vs TEN (78.7%)
+- Path pick: CHI vs MIA (76.3%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | DET vs TEN (78.2%) | DET vs TEN (78.2%) | DET vs TEN (78.2%) |
-| 100 | DET vs TEN (78.2%) | DET vs TEN (78.2%) | DET vs TEN (78.2%) |
-| 500 | DET vs TEN (78.2%) | DET vs TEN (78.2%) | DET vs TEN (78.2%) |
+| 25 | DET vs TEN (78.7%) | DET vs TEN (78.7%) | DET vs TEN (78.7%) |
+| 100 | DET vs TEN (78.7%) | DET vs TEN (78.7%) | DET vs TEN (78.7%) |
+| 500 | DET vs TEN (78.7%) | DET vs TEN (78.7%) | DET vs TEN (78.7%) |
 
 ## WARPS Watch
 
