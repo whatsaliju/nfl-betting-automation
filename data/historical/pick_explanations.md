@@ -51,7 +51,7 @@
 | W13 GB@NO | lean | watch |  |  | watch | Signals: sharp, team_rating |
 | W14 ATL@CLE | lean | watch |  |  | watch | Signals: sharp, team_rating; WARPS moneyline overlay: AWAY +0.8% EV |
 | W14 BUF@GB | lean | watch |  |  | watch | Signals: sharp, team_rating; WARPS moneyline overlay: HOME +3.6% EV |
-| W14 NYG@SEA | pass | pass |  |  | none | WARPS moneyline overlay: AWAY +47.9% EV |
+| W14 NYG@SEA | pass | pass |  |  | none | WARPS moneyline overlay: AWAY +47.3% EV |
 | W14 PIT@JAX | pass | pass |  |  | none | WARPS moneyline overlay: AWAY +23.8% EV |
 | WPRE2 BAL@MIN | pass | pass |  |  | none | No isolated selector edge |
 | WPRE2 DAL@ARI | pass | pass |  |  | none | No isolated selector edge |
