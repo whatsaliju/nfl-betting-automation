@@ -24,22 +24,22 @@
 |---|---|---|---|---:|
 | ATL@CLE | watch | n/a | n/a | 3.0 |
 | BUF@GB | watch | n/a | n/a | 3.0 |
-| IND@PHI | watch | n/a | n/a | 1.0 |
+| IND@PHI | watch | n/a | n/a | 2.0 |
+| TB@BAL | watch | n/a | n/a | 2.0 |
 | LAR@SF | watch | n/a | n/a | 1.0 |
 | LAC@LV | watch | n/a | n/a | n/a |
-| TB@BAL | watch | n/a | n/a | n/a |
 
 ## Survivor
 
-- Primary: DET vs TEN (78.7%)
-- Safest: DET vs TEN (78.7%)
-- Path pick: CHI vs MIA (76.3%)
+- Primary: DET vs TEN (78.2%)
+- Safest: DET vs TEN (78.2%)
+- Path pick: CHI vs MIA (76.7%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | DET vs TEN (78.7%) | DET vs TEN (78.7%) | DET vs TEN (78.7%) |
-| 100 | DET vs TEN (78.7%) | DET vs TEN (78.7%) | DET vs TEN (78.7%) |
-| 500 | DET vs TEN (78.7%) | DET vs TEN (78.7%) | DET vs TEN (78.7%) |
+| 25 | DET vs TEN (78.2%) | DET vs TEN (78.2%) | DET vs TEN (78.2%) |
+| 100 | DET vs TEN (78.2%) | DET vs TEN (78.2%) | DET vs TEN (78.2%) |
+| 500 | DET vs TEN (78.2%) | DET vs TEN (78.2%) | DET vs TEN (78.2%) |
 
 ## WARPS Watch
 
