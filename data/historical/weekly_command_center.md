@@ -17,17 +17,17 @@
 ## Betting Card
 
 - Plays: 0
-- Watch: 7
-- Passes: 8
+- Watch: 6
+- Passes: 9
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
 | ATL@CLE | watch | n/a | n/a | 3.0 |
-| BUF@GB | watch | n/a | n/a | 3.0 |
 | IND@PHI | watch | n/a | n/a | 2.0 |
-| TB@BAL | watch | n/a | n/a | 2.0 |
 | LAR@SF | watch | n/a | n/a | 1.0 |
+| BUF@GB | watch | n/a | n/a | n/a |
 | LAC@LV | watch | n/a | n/a | n/a |
+| TB@BAL | watch | n/a | n/a | n/a |
 
 ## Survivor
 
