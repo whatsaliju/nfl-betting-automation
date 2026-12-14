@@ -31,23 +31,23 @@
 
 ## Survivor
 
-- Primary: DET vs TEN (78.2%)
-- Safest: DET vs TEN (78.2%)
-- Path pick: CHI vs MIA (76.7%)
+- Primary: DET vs TEN (71.3%)
+- Safest: DET vs TEN (71.3%)
+- Path pick: SEA vs NYG (69.6%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | DET vs TEN (78.2%) | DET vs TEN (78.2%) | DET vs TEN (78.2%) |
-| 100 | DET vs TEN (78.2%) | DET vs TEN (78.2%) | DET vs TEN (78.2%) |
-| 500 | DET vs TEN (78.2%) | DET vs TEN (78.2%) | DET vs TEN (78.2%) |
+| 25 | DET vs TEN (71.3%) | DET vs TEN (71.3%) | DET vs TEN (71.3%) |
+| 100 | DET vs TEN (71.3%) | DET vs TEN (71.3%) | DET vs TEN (71.3%) |
+| 500 | DET vs TEN (71.3%) | DET vs TEN (71.3%) | DET vs TEN (71.3%) |
 
 ## WARPS Watch
 
 | Team | Game | Win Prob | Fair ML |
 |---|---|---:|---|
-| DET | vs TEN | 73.5% | -277 |
-| SEA | vs NYG | 67.1% | -204 |
-| CHI | @ MIA | 64.0% | -178 |
+| DET | vs TEN | 73.4% | -277 |
+| SEA | vs NYG | 70.3% | -237 |
+| CHI | @ MIA | 63.8% | -176 |
 | JAX | vs PIT | 63.6% | -175 |
-| CAR | vs NO | 59.6% | -148 |
-| CLE | vs ATL | 58.8% | -143 |
+| CAR | vs NO | 61.4% | -159 |
+| CLE | vs ATL | 61.0% | -156 |
