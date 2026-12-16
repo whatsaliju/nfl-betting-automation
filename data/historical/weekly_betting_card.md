@@ -7,7 +7,7 @@
 | Week | Game | Action | Market | Side | Confidence | Route | Reasons | Risk |
 |---:|---|---|---|---|---|---|---|---|
 | 15 | BAL@PIT | play | spread | HOME | standard | spread routed as best available market with status playable; WARPS agrees | Selector isolated spread HOME; Signals: sharp, team_rating, injury; Value-gap alignment supports the side; WARPS fair-line prior agrees with the spread side (+1.1 pts) |  |
-| 15 | DAL@LAR | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: HOME -0.8% EV |  |
+| 15 | DAL@LAR | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: HOME -0.5% EV |  |
 | 15 | IND@TEN | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp, team_rating; WARPS moneyline overlay: AWAY +0.4% EV |  |
 | 15 | SEA@PHI | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp, team_rating, injury; WARPS moneyline overlay: HOME +98.1% EV |  |
 | 15 | NE@KC | watch |  |  | watch | Watchlist only; no final market selected. | Signals: team_rating, injury; WARPS moneyline overlay: AWAY +104.9% EV |  |
