@@ -79,6 +79,6 @@
 | W13 DET@ATL | lean | watch |  |  | watch | Signals: team_rating |
 | W13 WAS@TEN | lean | watch |  |  | watch | Signals: sharp, injury |
 | W14 IND@PHI | lean | watch |  |  | watch | Signals: sharp, injury |
-| W15 DAL@LAR | lean | watch |  |  | watch | Signals: sharp; WARPS moneyline overlay: HOME -0.3% EV |
-| W15 IND@TEN | lean | watch |  |  | watch | Signals: sharp, team_rating; WARPS moneyline overlay: AWAY +1.4% EV |
+| W15 DAL@LAR | lean | watch |  |  | watch | Signals: sharp; WARPS moneyline overlay: HOME +0.8% EV |
+| W15 IND@TEN | pass | pass |  |  | none | WARPS moneyline overlay: AWAY -0.9% EV |
 | W15 SEA@PHI | lean | watch |  |  | watch | Signals: sharp, team_rating, injury; WARPS moneyline overlay: HOME +98.1% EV |
