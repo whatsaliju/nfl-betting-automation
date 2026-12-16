@@ -1,22 +1,27 @@
 name: 16 KillerSports Contest
 
-# Probe stage: signs in and logs the structure of the contest picks / leaderboard pages
-# (no credentials printed) so the line reader and pick submitter can be built against
-# the real pages.
+# Manual / test run of scripts/killersports_contest.py: signs in, reads the week's posted
+# contest lines and the standings, logs the pick-button markup. Prints only; Workflow 3
+# runs the same script every market update and commits the results.
 
 on:
   workflow_dispatch:
+    inputs:
+      week:
+        description: "Week (blank = current)"
+        required: false
+        default: ""
   push:
     branches: [claude/warps-nfl-empirical-run-p2Nbd]
     paths:
-      - scripts/killersports_probe.py
+      - scripts/killersports_contest.py
       - .github/workflows/16_killersports_contest.yml
 
 permissions:
   contents: read
 
 jobs:
-  probe:
+  contest:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -25,18 +30,14 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install Playwright
-        run: |
-          pip install playwright==1.47.0
-          python -m playwright install --with-deps chromium
-      - name: Probe contest pages
+        run: pip install playwright==1.47.0
+      - name: Read contest lines & standings
         env:
           KILLERSPORTS_USER: ${{ secrets.KILLERSPORTS_USER }}
           KILLERSPORTS_PASS: ${{ secrets.KILLERSPORTS_PASS }}
-        run: python scripts/killersports_probe.py
-      - name: Upload page dumps
-        if: always()
-        uses: actions/upload-artifact@v5
-        with:
-          name: killersports-probe
-          path: ks_probe/
-          retention-days: 3
+        run: |
+          python scripts/killersports_contest.py --week "${{ github.event.inputs.week }}"
+          for f in data/contest/contest_lines_*.csv data/contest/killersports_standings_*.json; do
+            [ -f "$f" ] && git status --porcelain "$f" | grep -q . && { echo "== $f"; head -c 3000 "$f"; echo; }
+          done
+          true

@@ -176,6 +176,15 @@ jobs:
         continue-on-error: true
         run: python3 scripts/track_angles.py --fetch-yahoo
 
+      - name: KillerSports contest lines & standings (posted Thu by 4pm ET)
+        continue-on-error: true
+        env:
+          KILLERSPORTS_USER: ${{ secrets.KILLERSPORTS_USER }}
+          KILLERSPORTS_PASS: ${{ secrets.KILLERSPORTS_PASS }}
+        run: |
+          pip install -q playwright==1.47.0
+          python3 scripts/killersports_contest.py --week ${{ steps.get_week.outputs.week }}
+
       - name: Scrape Action Network Injuries & Weather
         run: |
           echo "🩹 Scraping Action Network injuries & weather..."
@@ -654,6 +663,8 @@ jobs:
             "data/yahoo_pickem_*.csv"
             "data/public_splits_*.csv"
             "data/backtests/angle_tracker_*.json"
+            "data/contest/contest_lines_*.csv"
+            "data/contest/killersports_standings_*.json"
           )
 
           for pattern in "${FILES_TO_ADD[@]}"; do
