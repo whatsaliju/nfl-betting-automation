@@ -208,7 +208,7 @@ Key columns: `season`, `week`, `matchup_key`, `fair_home_spread`, `fair_away_spr
 - Contest line = `data/contest/contest_lines_{season}_wk{week}.csv` (matchup_key, home_spread, total — entered from what Liju's contest shows; line_source "contest"), else the last snapshot before Thu 4:30pm ET. The contest's numbers can differ from ours (Wk 7 2026: contest CIN −1 vs our snapshot CIN +1.5), so ask for the posted lines each Thursday.
 
 ### Straight-up pool (Liju: ~56 players, weekly winner + season winner; was 59-47 vs leader 70-36 after Week 7)
-- After Week 14 (Dec 17 2026): Liju 127 pts (≈127-80), 32nd; leader 140-67. Catching 13 wins in Weeks 15–18 ≈ 0% even with 24 contrarian picks (simulated) → weekly-prize mode (5–6 upsets/week, ~4.5% per week, ~17% to win at least one of the last 4). Close-game underdogs 2026: 39-58.
+- After Week 14 (Dec 16 2026): Liju 127 pts (≈127-80), 32nd; leader 140-67. Catching 13 wins in Weeks 15–18 ≈ 0% even with 24 contrarian picks (simulated) → weekly-prize mode (5–6 upsets/week, ~4.5% per week, ~17% to win at least one of the last 4). Close-game underdogs 2026: 39-58.
 - Vegas favorite SU 2026 Wk 1–7: 68-38; site recommendation (WARPS Wk 1–5, favorite Wk 6+) ≈ 67-39.
 - `UpsetPicksPanel.tsx` (Pick'em Games tab): up to 6 closest open games (favorite ≤ 3.5) with the underdog, Model view agreement (≥52%), and the last game's total as tiebreaker. Simulated weekly-win odds for 56 players: all favorites 0.2%, 5–6 upsets ~4.5% (even share 1.8%).
 
