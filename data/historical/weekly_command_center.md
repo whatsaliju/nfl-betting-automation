@@ -1,9 +1,9 @@
 # Weekly Command Center
 
-- Context: 2026 W14 · live
-- Recommended action: **WATCH**
-- Confidence tier: **C**
-- Reason: No plays cleared, but watchlist spots exist.
+- Context: 2026 W15 · live
+- Recommended action: **PLAY**
+- Confidence tier: **A**
+- Reason: At least one selector play cleared the current command gate.
 
 ## Source Gates
 
@@ -16,38 +16,33 @@
 
 ## Betting Card
 
-- Plays: 0
-- Watch: 6
-- Passes: 9
+- Plays: 1
+- Watch: 0
+- Passes: 15
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
-| ATL@CLE | watch | n/a | n/a | 3.0 |
-| KC@CIN | watch | n/a | n/a | 3.0 |
-| IND@PHI | watch | n/a | n/a | 2.0 |
-| LAR@SF | watch | n/a | n/a | 1.0 |
-| LAC@LV | watch | n/a | n/a | n/a |
-| TB@BAL | watch | n/a | n/a | n/a |
+| BAL@PIT | play | spread | HOME | 5.0 |
 
 ## Survivor
 
-- Primary: DET vs TEN (71.3%)
-- Safest: DET vs TEN (71.3%)
-- Path pick: SEA vs NYG (69.6%)
+- Primary: GB vs MIA (78.6%)
+- Safest: GB vs MIA (78.6%)
+- Path pick: GB vs MIA (78.6%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | DET vs TEN (71.3%) | DET vs TEN (71.3%) | DET vs TEN (71.3%) |
-| 100 | DET vs TEN (71.3%) | DET vs TEN (71.3%) | DET vs TEN (71.3%) |
-| 500 | DET vs TEN (71.3%) | DET vs TEN (71.3%) | DET vs TEN (71.3%) |
+| 25 | GB vs MIA (78.6%) | GB vs MIA (78.6%) | GB vs MIA (78.6%) |
+| 100 | GB vs MIA (78.6%) | GB vs MIA (78.6%) | GB vs MIA (78.6%) |
+| 500 | GB vs MIA (78.6%) | GB vs MIA (78.6%) | GB vs MIA (78.6%) |
 
 ## WARPS Watch
 
 | Team | Game | Win Prob | Fair ML |
 |---|---|---:|---|
-| DET | vs TEN | 73.4% | -277 |
-| SEA | vs NYG | 70.3% | -237 |
-| CHI | @ MIA | 63.8% | -176 |
-| JAX | vs PIT | 63.6% | -175 |
-| CAR | vs NO | 61.4% | -159 |
-| CLE | vs ATL | 61.0% | -156 |
+| GB | vs MIA | 69.1% | -224 |
+| SEA | @ PHI | 67.0% | -203 |
+| LAR | vs DAL | 65.7% | -191 |
+| TB | vs NO | 63.4% | -173 |
+| SF | @ LAC | 63.0% | -170 |
+| KC | vs NE | 62.7% | -168 |
