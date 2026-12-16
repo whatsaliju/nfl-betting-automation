@@ -207,6 +207,12 @@ Key columns: `season`, `week`, `matchup_key`, `fair_home_spread`, `fair_away_spr
 - 100 picks/season, ≤10/week, ATS sides + O/U; lines posted Thursday by 2pm MT (4pm ET), picks lock at kickoff; win 1, push 0.5.
 - Contest line = `data/contest/contest_lines_{season}_wk{week}.csv` (matchup_key, home_spread, total — entered from what Liju's contest shows; line_source "contest"), else the last snapshot before Thu 4:30pm ET. The contest's numbers can differ from ours (Wk 7 2026: contest CIN −1 vs our snapshot CIN +1.5), so ask for the posted lines each Thursday.
 
+### KillerSports contest automation (Dec 16 2026)
+- Secrets `KILLERSPORTS_USER` / `KILLERSPORTS_PASS` (Liju's login; never print). Login form at `killersports.com/contest-nfl/login` (`#username`, `#password`, submit button) → redirects to My Picks.
+- `scripts/killersports_contest.py [--week N]` (Playwright, the runner's Chrome): reads `picks?round=week_N` text ("AWAY @ HOME / Spread: HOME ±x / Total: t") → `data/contest/contest_lines_{season}_wk{week}.csv` (only when the week is open; lines post Thu by 2pm MT), and the Standings table → `data/contest/killersports_standings_{season}.json` (our row shown as "(you)", picks left). Runs in **Wf 3 every market update** (continue-on-error, committed) — so Thursday's 4:22pm run builds the Contest card from the real contest lines. **Wf 16** = manual/test run (prints, no commit) and logs the first pickable game's markup.
+- Prizes: 1st $1,000, 2nd $500, 3rd 3 months premium. After Week 14: Liju #17, 48.5 pts (48-25-1), 26 picks left; simulated (all players use remaining picks at shrunk win rates) 2nd 13%, 3rd 15%, top-3 28%; main rivals with picks left: brucex77 (28 left), jcckiller (32), NBA Guru (19). Use all remaining picks (~6–7/week) — points are raw wins.
+- Pick submission: not built yet — needs the open-week button markup (logged by the first run after lines post). Plan: picks confirmed by Liju in chat → Wf 16 dispatch with a picks input → script clicks and re-reads the page to confirm.
+
 ### Straight-up pool (Liju: ~56 players, weekly winner + season winner; was 59-47 vs leader 70-36 after Week 7)
 - After Week 14 (Dec 16 2026): Liju 127 pts (≈127-80), 32nd; leader 140-67. Catching 13 wins in Weeks 15–18 ≈ 0% even with 24 contrarian picks (simulated) → weekly-prize mode (5–6 upsets/week, ~4.5% per week, ~17% to win at least one of the last 4). Close-game underdogs 2026: 39-58.
 - Vegas favorite SU 2026 Wk 1–7: 68-38; site recommendation (WARPS Wk 1–5, favorite Wk 6+) ≈ 67-39.

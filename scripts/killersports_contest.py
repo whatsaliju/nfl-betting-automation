@@ -67,7 +67,7 @@ def parse_standings(page, me):
         if len(r) < 7 or not r[0].isdigit():
             continue
         w, l, p = (int(x) for x in r[3].split("-"))
-        out.append({"rank": int(r[0]), "entrant": r[1], "points": float(r[2]), "w": w, "l": l, "p": p,
+        out.append({"rank": int(r[0]), "entrant": "(you)" if r[1] == me else r[1], "points": float(r[2]), "w": w, "l": l, "p": p,
                     "picks_used": int(r[6]), "picks_left": 100 - int(r[6]), "me": r[1] == me})
     return out
 
