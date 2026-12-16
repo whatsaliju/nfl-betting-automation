@@ -17,12 +17,17 @@
 ## Betting Card
 
 - Plays: 1
-- Watch: 0
-- Passes: 15
+- Watch: 5
+- Passes: 10
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
 | BAL@PIT | play | spread | HOME | 5.0 |
+| DAL@LAR | watch | n/a | n/a | 2.0 |
+| IND@TEN | watch | n/a | n/a | 2.0 |
+| SEA@PHI | watch | n/a | n/a | 2.0 |
+| NE@KC | watch | n/a | n/a | 1.0 |
+| ATL@WAS | watch | n/a | n/a | n/a |
 
 ## Survivor
 
