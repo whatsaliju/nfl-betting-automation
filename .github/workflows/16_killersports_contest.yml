@@ -1,0 +1,42 @@
+name: 16 KillerSports Contest
+
+# Probe stage: signs in and logs the structure of the contest picks / leaderboard pages
+# (no credentials printed) so the line reader and pick submitter can be built against
+# the real pages.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/warps-nfl-empirical-run-p2Nbd]
+    paths:
+      - scripts/killersports_probe.py
+      - .github/workflows/16_killersports_contest.yml
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - name: Install Playwright
+        run: |
+          pip install playwright==1.47.0
+          python -m playwright install --with-deps chromium
+      - name: Probe contest pages
+        env:
+          KILLERSPORTS_USER: ${{ secrets.KILLERSPORTS_USER }}
+          KILLERSPORTS_PASS: ${{ secrets.KILLERSPORTS_PASS }}
+        run: python scripts/killersports_probe.py
+      - name: Upload page dumps
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: killersports-probe
+          path: ks_probe/
+          retention-days: 3
