@@ -8,7 +8,7 @@
 | W2 SEA@ARI | play | play | spread | HOME | standard | Selector isolated spread HOME; Signals: sharp, team_rating; Value-gap alignment conflicts with the side; WARPS fair-line prior conflicts toward AWAY |
 | W4 GB@TB | play | play | spread | HOME | standard | Selector isolated spread HOME; Signals: sharp, team_rating, injury; Value-gap alignment supports the side; WARPS fair-line prior agrees with the spread side |
 | W6 NO@NYG | play | play | total | OVER | standard | Selector isolated total OVER; Signals: sharp, ref_weather_context |
-| W15 BAL@PIT | play | play | spread | HOME | standard | Selector isolated spread HOME; Signals: sharp, team_rating, injury; Value-gap alignment supports the side; WARPS fair-line prior agrees with the spread side (+1.1 pts); WARPS moneyline overlay: HOME +2.9% EV |
+| W15 BAL@PIT | play | play | spread | HOME | standard | Selector isolated spread HOME; Signals: sharp, team_rating, injury; Value-gap alignment supports the side; WARPS fair-line prior agrees with the spread side (+1.1 pts); WARPS moneyline overlay: HOME +3.5% EV |
 | W2 JAX@DEN | play | play | spread | AWAY | standard | Selector isolated spread AWAY; Signals: sharp, team_rating; Value-gap alignment supports the side; WARPS fair-line prior agrees with the spread side |
 | W2 WAS@DAL | play | play | spread | AWAY | standard | Selector isolated spread AWAY; Signals: sharp, team_rating; Value-gap alignment supports the side; WARPS fair-line prior conflicts toward HOME |
 | W3 CIN@PIT | play | play | spread | AWAY | standard | Selector isolated spread AWAY; Signals: sharp, team_rating; Value-gap alignment supports the side; WARPS fair-line prior conflicts toward HOME; Source warning: source_health_status=DEGRADED, data_quality_status=DEGRADED |
@@ -18,6 +18,7 @@
 | WPRE3 SEA@KC | play | play | spread | AWAY | standard | Selector isolated spread AWAY; Signals: sharp; Source warning: source_health_status=DEGRADED, data_quality_status=DEGRADED |
 | W5 LV@NE | play | play | spread | AWAY | standard | Selector isolated spread AWAY; Signals: sharp, team_rating; Value-gap alignment supports the side; WARPS fair-line prior conflicts toward HOME |
 | W9 NYG@PHI | play | play | total | UNDER | standard | Selector isolated total UNDER; Signals: sharp |
+| W15 CHI@BUF | play | play | total | OVER | standard | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: HOME -2.7% EV |
 | WPRE3 ATL@MIA | pass | pass |  |  | none | No isolated selector edge |
 | W12 KC@BUF | pass | pass |  |  | none | No isolated selector edge |
 | W4 ARI@NYG | pass | pass |  |  | none | No isolated selector edge |
@@ -79,6 +80,5 @@
 | W13 DET@ATL | lean | watch |  |  | watch | Signals: team_rating |
 | W13 WAS@TEN | lean | watch |  |  | watch | Signals: sharp, injury |
 | W14 IND@PHI | lean | watch |  |  | watch | Signals: sharp, injury |
-| W15 DAL@LAR | lean | watch |  |  | watch | Signals: sharp; WARPS moneyline overlay: HOME +0.8% EV |
-| W15 IND@TEN | pass | pass |  |  | none | WARPS moneyline overlay: AWAY -0.9% EV |
-| W15 SEA@PHI | lean | watch |  |  | watch | Signals: sharp, team_rating, injury; WARPS moneyline overlay: HOME +98.1% EV |
+| W15 DAL@LAR | lean | watch |  |  | watch | Signals: sharp; WARPS moneyline overlay: HOME +0.0% EV |
+| W15 IND@TEN | pass | pass |  |  | none | WARPS moneyline overlay: AWAY -3.3% EV |

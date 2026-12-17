@@ -17,29 +17,28 @@
 ## Betting Card
 
 - Plays: 1
-- Watch: 5
-- Passes: 10
+- Watch: 4
+- Passes: 11
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
 | BAL@PIT | play | spread | HOME | 5.0 |
+| CHI@BUF | watch | total | OVER | 3.0 |
 | DAL@LAR | watch | n/a | n/a | 2.0 |
-| IND@TEN | watch | n/a | n/a | 2.0 |
+| NE@KC | watch | n/a | n/a | 2.0 |
 | SEA@PHI | watch | n/a | n/a | 2.0 |
-| NE@KC | watch | n/a | n/a | 1.0 |
-| ATL@WAS | watch | n/a | n/a | n/a |
 
 ## Survivor
 
-- Primary: GB vs MIA (78.6%)
-- Safest: GB vs MIA (78.6%)
-- Path pick: GB vs MIA (78.6%)
+- Primary: GB vs MIA (78.3%)
+- Safest: GB vs MIA (78.3%)
+- Path pick: GB vs MIA (78.3%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | GB vs MIA (78.6%) | GB vs MIA (78.6%) | GB vs MIA (78.6%) |
-| 100 | GB vs MIA (78.6%) | GB vs MIA (78.6%) | GB vs MIA (78.6%) |
-| 500 | GB vs MIA (78.6%) | GB vs MIA (78.6%) | GB vs MIA (78.6%) |
+| 25 | GB vs MIA (78.3%) | GB vs MIA (78.3%) | GB vs MIA (78.3%) |
+| 100 | GB vs MIA (78.3%) | GB vs MIA (78.3%) | GB vs MIA (78.3%) |
+| 500 | GB vs MIA (78.3%) | GB vs MIA (78.3%) | GB vs MIA (78.3%) |
 
 ## WARPS Watch
 

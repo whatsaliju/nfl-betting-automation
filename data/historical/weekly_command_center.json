@@ -27,8 +27,8 @@
   "betting_card": {
     "available": true,
     "plays": 1,
-    "watch": 5,
-    "passes": 10,
+    "watch": 4,
+    "passes": 11,
     "top_cards": [
       {
         "key": "2026:15:BAL@PIT",
@@ -47,7 +47,7 @@
         "classification": "\ud83c\udfaf TARGETED PLAY",
         "recommendation": "\ud83c\udfaf TARGETED PLAY: Pittsburgh Steelers -2.5",
         "required_line": "Prefer HOME at a better number than WARPS fair -3.6",
-        "current_line": "+2.5 (-105) | -2.5 (-115)",
+        "current_line": "+2.5 (-105) | -2.5 (-113)",
         "warps_alignment": "aligned",
         "warps_side": "HOME",
         "source_health": "OK",
@@ -108,10 +108,18 @@
             "market": "total",
             "side": "UNDER",
             "status": "lean",
-            "score": 0.0,
+            "score": 1.0,
             "threshold": 3.0,
             "blockers": [],
-            "signals": [],
+            "signals": [
+              {
+                "impact": 1,
+                "score": -1,
+                "side": "UNDER",
+                "source": "sharp",
+                "status": "aligned"
+              }
+            ],
             "conflicts": [],
             "warps_alignment": null,
             "warps_side": null,
@@ -123,7 +131,7 @@
             "side": "HOME",
             "status": "research_only",
             "promotion_status": "not_promoted",
-            "score": 4.2,
+            "score": 4.4,
             "threshold": 5.0,
             "blockers": [
               "moneyline selector not promoted"
@@ -133,11 +141,131 @@
             "warps_alignment": "research_only",
             "warps_side": "HOME",
             "warps_team": "PIT",
-            "edge_value": 0.029
+            "edge_value": 0.035
           }
         ],
         "referee": "Alex Moore",
         "referee_stats": null
+      },
+      {
+        "key": "2026:15:CHI@BUF",
+        "season": 2026,
+        "season_type": "REG",
+        "week": "15",
+        "matchup_key": "CHI@BUF",
+        "away_tla": "CHI",
+        "home_tla": "BUF",
+        "action": "watch",
+        "market": "total",
+        "side": "OVER",
+        "pick_label": "OVER 56.5",
+        "confidence": "none",
+        "selector_score": 3.0,
+        "classification": "\ud83d\udcca LEAN",
+        "recommendation": "\ud83d\udc40 LEAN: OVER 56.5",
+        "required_line": "Require current total to still match selector side before betting",
+        "current_line": "o56.5 (-110) | u56.5 (-109)",
+        "warps_alignment": "no_spread_pick",
+        "warps_side": "HOME",
+        "source_health": "OK",
+        "data_quality": "OK",
+        "quality_gate": "clear",
+        "main_reasons": [
+          "WARPS moneyline overlay: HOME -2.7% EV"
+        ],
+        "risk_flags": [],
+        "market_status": "playable",
+        "spread_status": "blocked",
+        "total_status": "playable",
+        "moneyline_status": "research_only",
+        "moneyline_promotion_status": "not_promoted",
+        "route_selected_market": "total",
+        "route_reason": "total routed as best available market with status playable",
+        "market_options": [
+          {
+            "market": "spread",
+            "side": "HOME",
+            "status": "blocked",
+            "score": 0.0,
+            "threshold": 5.0,
+            "blockers": [
+              "team-rating conflict"
+            ],
+            "signals": [
+              {
+                "impact": 2,
+                "score": -2,
+                "side": "HOME",
+                "source": "sharp",
+                "status": "aligned"
+              }
+            ],
+            "conflicts": [
+              {
+                "score": 1,
+                "side": "AWAY",
+                "source": "team_rating",
+                "status": "conflict"
+              }
+            ],
+            "warps_alignment": "no_spread_pick",
+            "warps_side": "HOME",
+            "warps_team": "BUF",
+            "edge_value": 0.0
+          },
+          {
+            "market": "total",
+            "side": "OVER",
+            "status": "playable",
+            "score": 3.0,
+            "threshold": 3.0,
+            "blockers": [],
+            "signals": [
+              {
+                "impact": 3,
+                "score": 3,
+                "side": "OVER",
+                "source": "sharp",
+                "status": "aligned"
+              }
+            ],
+            "conflicts": [],
+            "warps_alignment": null,
+            "warps_side": null,
+            "warps_team": null,
+            "edge_value": null
+          },
+          {
+            "market": "moneyline",
+            "side": "HOME",
+            "status": "research_only",
+            "promotion_status": "not_promoted",
+            "score": 1.0,
+            "threshold": 5.0,
+            "blockers": [
+              "ML edge below lean threshold (need >=2% on a favorite)",
+              "moneyline selector not promoted"
+            ],
+            "signals": [],
+            "conflicts": [],
+            "warps_alignment": "research_only",
+            "warps_side": "HOME",
+            "warps_team": "BUF",
+            "edge_value": -0.0272
+          }
+        ],
+        "referee": "Carl Cheffers",
+        "referee_stats": {
+          "su_record": "34-15",
+          "su_pct": 69.4,
+          "ats_record": "27-22",
+          "ats_pct": 55.1,
+          "ou_record": "23-26",
+          "ou_pct": 46.9,
+          "sample_size": 49,
+          "game_type": "NDIV",
+          "favorite": "HF"
+        }
       },
       {
         "key": "2026:15:DAL@LAR",
@@ -155,8 +283,8 @@
         "selector_score": 2.0,
         "classification": "\ud83c\udfaf WATCH",
         "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
-        "required_line": "Spread ref: +3.5 (-116) | -3.5 (-104)",
-        "current_line": "+3.5 (-116) | -3.5 (-104)",
+        "required_line": "Spread ref: +3.5 (-117) | -3.5 (-104)",
+        "current_line": "+3.5 (-117) | -3.5 (-104)",
         "warps_alignment": "no_spread_pick",
         "warps_side": "HOME",
         "source_health": "OK",
@@ -164,7 +292,7 @@
         "quality_gate": "clear",
         "main_reasons": [
           "Signals: sharp",
-          "WARPS moneyline overlay: HOME -0.3% EV"
+          "WARPS moneyline overlay: HOME +0.8% EV"
         ],
         "risk_flags": [],
         "market_status": null,
@@ -209,18 +337,10 @@
             "market": "total",
             "side": "OVER",
             "status": "lean",
-            "score": 2.0,
+            "score": 0.0,
             "threshold": 3.0,
             "blockers": [],
-            "signals": [
-              {
-                "impact": 2,
-                "score": 2,
-                "side": "OVER",
-                "source": "sharp",
-                "status": "aligned"
-              }
-            ],
+            "signals": [],
             "conflicts": [],
             "warps_alignment": null,
             "warps_side": null,
@@ -232,7 +352,7 @@
             "side": "HOME",
             "status": "research_only",
             "promotion_status": "not_promoted",
-            "score": 3.0,
+            "score": 2.6,
             "threshold": 5.0,
             "blockers": [
               "moneyline selector not promoted"
@@ -242,7 +362,7 @@
             "warps_alignment": "research_only",
             "warps_side": "HOME",
             "warps_team": "LAR",
-            "edge_value": 0.0077
+            "edge_value": 0.0004
           }
         ],
         "referee": "Land Clark",
@@ -259,36 +379,36 @@
         }
       },
       {
-        "key": "2026:15:IND@TEN",
+        "key": "2026:15:NE@KC",
         "season": 2026,
         "season_type": "REG",
         "week": "15",
-        "matchup_key": "IND@TEN",
-        "away_tla": "IND",
-        "home_tla": "TEN",
+        "matchup_key": "NE@KC",
+        "away_tla": "NE",
+        "home_tla": "KC",
         "action": "watch",
         "market": null,
         "side": null,
         "pick_label": null,
         "confidence": "watch",
         "selector_score": 2.0,
-        "classification": "\u26a0\ufe0f PASS",
-        "recommendation": "\u26a0\ufe0f PASS: Mixed signals, no clear edge identified",
-        "required_line": "Spread ref: -1.5 (-101) | +1.5 (-119)",
-        "current_line": "-1.5 (-101) | +1.5 (-119)",
+        "classification": "\ud83d\udcca WATCH",
+        "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
+        "required_line": "Spread ref: +10.5 (-110) | -10.5 (-110)",
+        "current_line": "+10.5 (-110) | -10.5 (-110)",
         "warps_alignment": "no_spread_pick",
-        "warps_side": "HOME",
+        "warps_side": "AWAY",
         "source_health": "OK",
         "data_quality": "OK",
         "quality_gate": "clear",
         "main_reasons": [
-          "Signals: sharp, team_rating",
-          "WARPS moneyline overlay: AWAY +1.4% EV"
+          "Signals: team_rating, injury",
+          "WARPS moneyline overlay: AWAY +104.9% EV"
         ],
         "risk_flags": [],
         "market_status": null,
         "spread_status": "blocked",
-        "total_status": "blocked",
+        "total_status": "lean",
         "moneyline_status": "research_only",
         "moneyline_promotion_status": "not_promoted",
         "route_selected_market": null,
@@ -296,30 +416,52 @@
         "market_options": [
           {
             "market": "spread",
-            "side": null,
+            "side": "AWAY",
             "status": "blocked",
-            "score": null,
-            "threshold": null,
+            "score": 0.0,
+            "threshold": 5.0,
             "blockers": [
-              "candidate unavailable"
+              "sharp spread edge required",
+              "week 15 AWAY: 43.0% WR, -14.6% ROI, 1/11 seasons positive \u2014 hard block"
             ],
-            "signals": [],
+            "signals": [
+              {
+                "impact": 2,
+                "score": 2,
+                "side": "AWAY",
+                "source": "team_rating",
+                "status": "aligned"
+              },
+              {
+                "impact": 0,
+                "score": 2.0,
+                "side": "AWAY",
+                "source": "injury",
+                "status": "aligned"
+              }
+            ],
             "conflicts": [],
             "warps_alignment": "no_spread_pick",
-            "warps_side": "HOME",
-            "warps_team": "TEN",
-            "edge_value": 0.9
+            "warps_side": "AWAY",
+            "warps_team": "NE",
+            "edge_value": 6.2
           },
           {
             "market": "total",
-            "side": null,
-            "status": "blocked",
-            "score": null,
-            "threshold": null,
-            "blockers": [
-              "candidate unavailable"
+            "side": "UNDER",
+            "status": "lean",
+            "score": 2.0,
+            "threshold": 3.0,
+            "blockers": [],
+            "signals": [
+              {
+                "impact": 2,
+                "score": -2,
+                "side": "UNDER",
+                "source": "sharp",
+                "status": "aligned"
+              }
             ],
-            "signals": [],
             "conflicts": [],
             "warps_alignment": null,
             "warps_side": null,
@@ -331,22 +473,32 @@
             "side": "AWAY",
             "status": "research_only",
             "promotion_status": "not_promoted",
-            "score": 1.5,
+            "score": 19.8,
             "threshold": 5.0,
             "blockers": [
-              "ML edge below lean threshold (need >=2% on a favorite)",
-              "moneyline selector not promoted"
+              "moneyline selector not promoted",
+              "underdog ML not predictive (32% win rate historically, all edge levels)"
             ],
             "signals": [],
             "conflicts": [],
             "warps_alignment": "research_only",
             "warps_side": "AWAY",
-            "warps_team": "IND",
-            "edge_value": -0.0088
+            "warps_team": "NE",
+            "edge_value": 1.0493
           }
         ],
-        "referee": "Alan Eck",
-        "referee_stats": null
+        "referee": "Shawn Smith",
+        "referee_stats": {
+          "su_record": "29-10",
+          "su_pct": 74.4,
+          "ats_record": "21-16-2",
+          "ats_pct": 56.8,
+          "ou_record": "20-18-1",
+          "ou_pct": 52.6,
+          "sample_size": 39,
+          "game_type": "C",
+          "favorite": "HF"
+        }
       },
       {
         "key": "2026:15:SEA@PHI",
@@ -364,8 +516,8 @@
         "selector_score": 2.0,
         "classification": "\ud83c\udfaf WATCH",
         "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
-        "required_line": "Spread ref: -11.5 (-108) | +11.5 (-111)",
-        "current_line": "-11.5 (-108) | +11.5 (-111)",
+        "required_line": "Spread ref: -11.5 (-108) | +11.5 (-110)",
+        "current_line": "-11.5 (-108) | +11.5 (-110)",
         "warps_alignment": "no_spread_pick",
         "warps_side": "HOME",
         "source_health": "OK",
@@ -449,7 +601,7 @@
             "side": "HOME",
             "status": "research_only",
             "promotion_status": "not_promoted",
-            "score": 16.9,
+            "score": 16.7,
             "threshold": 5.0,
             "blockers": [
               "moneyline selector not promoted",
@@ -460,7 +612,7 @@
             "warps_alignment": "research_only",
             "warps_side": "HOME",
             "warps_team": "PHI",
-            "edge_value": 0.9812
+            "edge_value": 0.9482
           }
         ],
         "referee": "Brad Allen",
@@ -474,228 +626,6 @@
           "sample_size": 31,
           "game_type": "C",
           "favorite": "AF"
-        }
-      },
-      {
-        "key": "2026:15:NE@KC",
-        "season": 2026,
-        "season_type": "REG",
-        "week": "15",
-        "matchup_key": "NE@KC",
-        "away_tla": "NE",
-        "home_tla": "KC",
-        "action": "watch",
-        "market": null,
-        "side": null,
-        "pick_label": null,
-        "confidence": "watch",
-        "selector_score": 1.0,
-        "classification": "\ud83d\udcca WATCH",
-        "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
-        "required_line": "Spread ref: +10.5 (-110) | -10.5 (-110)",
-        "current_line": "+10.5 (-110) | -10.5 (-110)",
-        "warps_alignment": "no_spread_pick",
-        "warps_side": "AWAY",
-        "source_health": "OK",
-        "data_quality": "OK",
-        "quality_gate": "clear",
-        "main_reasons": [
-          "Signals: team_rating, injury",
-          "WARPS moneyline overlay: AWAY +104.9% EV"
-        ],
-        "risk_flags": [],
-        "market_status": null,
-        "spread_status": "blocked",
-        "total_status": "lean",
-        "moneyline_status": "research_only",
-        "moneyline_promotion_status": "not_promoted",
-        "route_selected_market": null,
-        "route_reason": "Watchlist only; no final market selected.",
-        "market_options": [
-          {
-            "market": "spread",
-            "side": "AWAY",
-            "status": "blocked",
-            "score": 0.0,
-            "threshold": 5.0,
-            "blockers": [
-              "sharp spread edge required",
-              "week 15 AWAY: 43.0% WR, -14.6% ROI, 1/11 seasons positive \u2014 hard block"
-            ],
-            "signals": [
-              {
-                "impact": 2,
-                "score": 2,
-                "side": "AWAY",
-                "source": "team_rating",
-                "status": "aligned"
-              },
-              {
-                "impact": 0,
-                "score": 2.0,
-                "side": "AWAY",
-                "source": "injury",
-                "status": "aligned"
-              }
-            ],
-            "conflicts": [],
-            "warps_alignment": "no_spread_pick",
-            "warps_side": "AWAY",
-            "warps_team": "NE",
-            "edge_value": 6.2
-          },
-          {
-            "market": "total",
-            "side": "UNDER",
-            "status": "lean",
-            "score": 1.0,
-            "threshold": 3.0,
-            "blockers": [],
-            "signals": [
-              {
-                "impact": 1,
-                "score": -1,
-                "side": "UNDER",
-                "source": "sharp",
-                "status": "aligned"
-              }
-            ],
-            "conflicts": [],
-            "warps_alignment": null,
-            "warps_side": null,
-            "warps_team": null,
-            "edge_value": null
-          },
-          {
-            "market": "moneyline",
-            "side": "AWAY",
-            "status": "research_only",
-            "promotion_status": "not_promoted",
-            "score": 19.8,
-            "threshold": 5.0,
-            "blockers": [
-              "moneyline selector not promoted",
-              "underdog ML not predictive (32% win rate historically, all edge levels)"
-            ],
-            "signals": [],
-            "conflicts": [],
-            "warps_alignment": "research_only",
-            "warps_side": "AWAY",
-            "warps_team": "NE",
-            "edge_value": 1.0493
-          }
-        ],
-        "referee": "Shawn Smith",
-        "referee_stats": {
-          "su_record": "29-10",
-          "su_pct": 74.4,
-          "ats_record": "21-16-2",
-          "ats_pct": 56.8,
-          "ou_record": "20-18-1",
-          "ou_pct": 52.6,
-          "sample_size": 39,
-          "game_type": "C",
-          "favorite": "HF"
-        }
-      },
-      {
-        "key": "2026:15:ATL@WAS",
-        "season": 2026,
-        "season_type": "REG",
-        "week": "15",
-        "matchup_key": "ATL@WAS",
-        "away_tla": "ATL",
-        "home_tla": "WAS",
-        "action": "watch",
-        "market": null,
-        "side": null,
-        "pick_label": null,
-        "confidence": "watch",
-        "selector_score": null,
-        "classification": "\u26a0\ufe0f PASS",
-        "recommendation": "\u26a0\ufe0f PASS: Mixed signals, no clear edge identified",
-        "required_line": "Spread ref: +5.5 (-111) | -5.5 (-108)",
-        "current_line": "+5.5 (-111) | -5.5 (-108)",
-        "warps_alignment": "no_spread_pick",
-        "warps_side": "AWAY",
-        "source_health": "OK",
-        "data_quality": "OK",
-        "quality_gate": "clear",
-        "main_reasons": [
-          "Signals: sharp, injury",
-          "WARPS moneyline overlay: AWAY +22.5% EV"
-        ],
-        "risk_flags": [],
-        "market_status": null,
-        "spread_status": "blocked",
-        "total_status": "blocked",
-        "moneyline_status": "research_only",
-        "moneyline_promotion_status": "not_promoted",
-        "route_selected_market": null,
-        "route_reason": "Watchlist only; no final market selected.",
-        "market_options": [
-          {
-            "market": "spread",
-            "side": null,
-            "status": "blocked",
-            "score": null,
-            "threshold": null,
-            "blockers": [
-              "candidate unavailable"
-            ],
-            "signals": [],
-            "conflicts": [],
-            "warps_alignment": "no_spread_pick",
-            "warps_side": "AWAY",
-            "warps_team": "ATL",
-            "edge_value": 2.2
-          },
-          {
-            "market": "total",
-            "side": null,
-            "status": "blocked",
-            "score": null,
-            "threshold": null,
-            "blockers": [
-              "candidate unavailable"
-            ],
-            "signals": [],
-            "conflicts": [],
-            "warps_alignment": null,
-            "warps_side": null,
-            "warps_team": null,
-            "edge_value": null
-          },
-          {
-            "market": "moneyline",
-            "side": "AWAY",
-            "status": "research_only",
-            "promotion_status": "not_promoted",
-            "score": 8.7,
-            "threshold": 5.0,
-            "blockers": [
-              "moneyline selector not promoted",
-              "underdog ML not predictive (32% win rate historically, all edge levels)"
-            ],
-            "signals": [],
-            "conflicts": [],
-            "warps_alignment": "research_only",
-            "warps_side": "AWAY",
-            "warps_team": "ATL",
-            "edge_value": 0.2249
-          }
-        ],
-        "referee": "Craig Wrolstad",
-        "referee_stats": {
-          "su_record": "35-21",
-          "su_pct": 62.5,
-          "ats_record": "24-32",
-          "ats_pct": 42.9,
-          "ou_record": "24-32",
-          "ou_pct": 42.9,
-          "sample_size": 56,
-          "game_type": "C",
-          "favorite": "HF"
         }
       }
     ]
@@ -760,32 +690,42 @@
             "injury context aligns"
           ],
           "status": "playable",
-          "line": "+2.5 (-105) | -2.5 (-115)"
+          "line": "+2.5 (-105) | -2.5 (-113)"
         },
         "total": {
           "market": "total",
           "side": "UNDER",
-          "score": 0.0,
+          "score": 1.0,
           "threshold": 3.0,
           "cleared_threshold": false,
           "blocked": false,
           "blockers": [],
-          "signals": [],
+          "signals": [
+            {
+              "impact": 1,
+              "score": -1,
+              "side": "UNDER",
+              "source": "sharp",
+              "status": "aligned"
+            }
+          ],
           "conflicts": [],
-          "reasons": [],
+          "reasons": [
+            "sharp total edge"
+          ],
           "status": "lean",
-          "line": "o39.5 (-111) | u39.5 (-109)"
+          "line": "o39.5 (-112) | u39.5 (-110)"
         },
         "moneyline": {
           "market": "moneyline",
           "side": "HOME",
-          "score": 4.2,
+          "score": 4.4,
           "threshold": 5.0,
           "cleared_threshold": false,
           "status": "lean",
           "promotion_status": "not_promoted",
           "blockers": [],
-          "line": "+120 | -144",
+          "line": "+120 | -142",
           "reason": "WARPS ML: fav >=2% edge lean"
         }
       },
@@ -814,6 +754,13 @@
           "status": "aligned"
         },
         {
+          "market": "total",
+          "source": "sharp",
+          "side": "UNDER",
+          "impact": 1,
+          "status": "aligned"
+        },
+        {
           "market": "spread",
           "source": "WARPS fair-line prior",
           "side": "HOME",
@@ -839,7 +786,7 @@
         "away_fair_moneyline": "+155",
         "market_home_spread": -2.5,
         "market_away_spread": 2.5,
-        "market_home_moneyline": -144.0,
+        "market_home_moneyline": -142.0,
         "market_away_moneyline": 120.0,
         "spread_side": "HOME",
         "spread_team": "PIT",
@@ -848,8 +795,8 @@
         "fair_spread_side": "HOME",
         "ml_side": "HOME",
         "ml_team": "PIT",
-        "ml_edge_prob": 0.0424,
-        "ml_ev": 0.029,
+        "ml_edge_prob": 0.0438,
+        "ml_ev": 0.035,
         "ml_pick_alignment": "research_only"
       },
       "schedule_context": {
@@ -968,6 +915,270 @@
         "result": "",
         "margin_to_line": ""
       }
+    },
+    {
+      "season": 2026,
+      "season_type": "REG",
+      "week": "15",
+      "matchup_key": "CHI@BUF",
+      "game": "Chicago Bears @ Buffalo Bills",
+      "away_team": "Chicago Bears",
+      "home_team": "Buffalo Bills",
+      "away_tla": "CHI",
+      "home_tla": "BUF",
+      "stage": "update",
+      "analysis_available": true,
+      "best_edge": {
+        "market": "total",
+        "side": "OVER",
+        "score": 3.0,
+        "label": "\ud83d\udcca LEAN",
+        "recommendation": "\ud83d\udc40 LEAN: OVER 56.5",
+        "status": "play"
+      },
+      "markets": {
+        "spread": {
+          "market": "spread",
+          "side": "HOME",
+          "score": 0.0,
+          "threshold": 5.0,
+          "cleared_threshold": false,
+          "blocked": true,
+          "blockers": [
+            "team-rating conflict"
+          ],
+          "signals": [
+            {
+              "impact": 2,
+              "score": -2,
+              "side": "HOME",
+              "source": "sharp",
+              "status": "aligned"
+            }
+          ],
+          "conflicts": [
+            {
+              "score": 1,
+              "side": "AWAY",
+              "source": "team_rating",
+              "status": "conflict"
+            }
+          ],
+          "reasons": [
+            "sharp spread edge",
+            "team-rating edge conflicts"
+          ],
+          "status": "blocked",
+          "line": "+3 (-117) | -3 (-105)"
+        },
+        "total": {
+          "market": "total",
+          "side": "OVER",
+          "score": 3.0,
+          "threshold": 3.0,
+          "cleared_threshold": true,
+          "blocked": false,
+          "blockers": [],
+          "signals": [
+            {
+              "impact": 3,
+              "score": 3,
+              "side": "OVER",
+              "source": "sharp",
+              "status": "aligned"
+            }
+          ],
+          "conflicts": [],
+          "reasons": [
+            "sharp total edge"
+          ],
+          "status": "playable",
+          "line": "o56.5 (-110) | u56.5 (-109)"
+        },
+        "moneyline": {
+          "market": "moneyline",
+          "side": "HOME",
+          "score": 1.0,
+          "threshold": 5.0,
+          "cleared_threshold": false,
+          "status": "not_priced",
+          "promotion_status": "not_promoted",
+          "blockers": [
+            "ML edge below lean threshold (need >=2% on a favorite)"
+          ],
+          "line": "+128 | -154",
+          "reason": "WARPS ML EV"
+        }
+      },
+      "referee": "Carl Cheffers",
+      "referee_stats": {
+        "su_record": "34-15",
+        "su_pct": 69.4,
+        "ats_record": "27-22",
+        "ats_pct": 55.1,
+        "ou_record": "23-26",
+        "ou_pct": 46.9,
+        "sample_size": 49,
+        "game_type": "NDIV",
+        "favorite": "HF"
+      },
+      "factor_summary": [
+        {
+          "market": "spread",
+          "source": "sharp",
+          "side": "HOME",
+          "impact": 2,
+          "status": "aligned"
+        },
+        {
+          "market": "total",
+          "source": "sharp",
+          "side": "OVER",
+          "impact": 3,
+          "status": "aligned"
+        }
+      ],
+      "warps_market_overlay": {
+        "available": true,
+        "status": "priced",
+        "source": "WARPS v2.3 game prior + master sharp lines (update)",
+        "recommendation_policy": "overlay_only_until_weekly_engine_confirmation",
+        "historical_policy": "WARPS game priors are context/fair-line inputs; spread-only backtests were slightly negative after vig, and ML remains research-only.",
+        "away_tla": "CHI",
+        "home_tla": "BUF",
+        "away_warps_wins": 10.28,
+        "home_warps_wins": 11.1,
+        "fair_home_spread": -3.0,
+        "fair_away_spread": 3.0,
+        "home_win_prob": 0.5898,
+        "away_win_prob": 0.4102,
+        "home_fair_moneyline": "-144",
+        "away_fair_moneyline": "+144",
+        "market_home_spread": -3.0,
+        "market_away_spread": 3.0,
+        "market_home_moneyline": -154.0,
+        "market_away_moneyline": 128.0,
+        "spread_side": "HOME",
+        "spread_team": "BUF",
+        "spread_edge_points": 0.0,
+        "spread_pick_alignment": "no_spread_pick",
+        "fair_spread_side": "HOME",
+        "ml_side": "HOME",
+        "ml_team": "BUF",
+        "ml_edge_prob": 0.0096,
+        "ml_ev": -0.0272,
+        "ml_pick_alignment": "research_only"
+      },
+      "schedule_context": {
+        "division_game": false,
+        "conference_game": false,
+        "away_division": "NFC North",
+        "home_division": "AFC East"
+      },
+      "expectation_context": {
+        "away_team": "CHI",
+        "home_team": "BUF",
+        "away": {
+          "team": "CHI",
+          "conference": "NFC",
+          "division": "NFC North",
+          "games_tracked": 14,
+          "actual_wins": 11,
+          "actual_losses": 2,
+          "points_for": 357.0,
+          "points_against": 264.0,
+          "vegas_win_total": 9.5,
+          "actual_win_pct": 0.7857,
+          "pythagorean_exponent": 2.37,
+          "pythagorean_win_pct": 0.6716,
+          "pythagorean_wins_tracked": 9.4,
+          "pythagorean_wins_17_game_pace": 11.42,
+          "actual_vs_pythagorean": 1.6,
+          "pythagorean_pace_vs_vegas": 1.92,
+          "actual_pace_vs_vegas": 3.86,
+          "expectation_band": "overperforming"
+        },
+        "home": {
+          "team": "BUF",
+          "conference": "AFC",
+          "division": "AFC East",
+          "games_tracked": 14,
+          "actual_wins": 11,
+          "actual_losses": 2,
+          "points_for": 390.0,
+          "points_against": 281.0,
+          "vegas_win_total": 10.5,
+          "actual_win_pct": 0.7857,
+          "pythagorean_exponent": 2.37,
+          "pythagorean_win_pct": 0.685,
+          "pythagorean_wins_tracked": 9.59,
+          "pythagorean_wins_17_game_pace": 11.65,
+          "actual_vs_pythagorean": 1.41,
+          "pythagorean_pace_vs_vegas": 1.15,
+          "actual_pace_vs_vegas": 2.86,
+          "expectation_band": "overperforming"
+        },
+        "games_tracked_min": 14,
+        "pythagorean_wins_delta": -0.23,
+        "vegas_win_total_delta": -1.0,
+        "pythagorean_vs_vegas_delta": 0.77,
+        "actual_vs_pythagorean_delta": 0.19,
+        "pythagorean_side": "NEUTRAL",
+        "market_expectation_side": "HOME",
+        "value_gap_side": "AWAY",
+        "overperformance_side": "NEUTRAL",
+        "sample_warning": false
+      },
+      "source_health_status": "OK",
+      "data_quality_status": "OK",
+      "result": {
+        "away_score": 0,
+        "home_score": 0,
+        "final_margin": 0,
+        "final_total": 0
+      },
+      "explanation": {
+        "key": "CHI@BUF:update",
+        "season": "2026",
+        "season_type": "REG",
+        "week": "15",
+        "matchup_key": "CHI@BUF",
+        "away_tla": "CHI",
+        "home_tla": "BUF",
+        "stage": "update",
+        "raw_action": "pass",
+        "quality_action": "pass",
+        "quality_gate": "clear",
+        "confidence": "none",
+        "market": "",
+        "side": "",
+        "selector_score": "",
+        "label": "\u26a0\ufe0f PASS",
+        "recommendation": "\u26a0\ufe0f PASS: Mixed signals, no clear edge identified",
+        "source_health_status": "OK",
+        "data_quality_status": "OK",
+        "promoted_matches": [],
+        "source_blockers": [],
+        "source_warnings": [],
+        "market_signals": [],
+        "market_conflicts": [],
+        "market_blockers": [
+          "candidate unavailable"
+        ],
+        "alignment": {
+          "pythagorean": "no_pick",
+          "market_expectation": "no_pick",
+          "value_gap": "no_pick",
+          "overperformance": "no_pick",
+          "warps_spread": "no_spread_pick",
+          "warps_moneyline": "research_only"
+        },
+        "reasons": [
+          "WARPS moneyline overlay: HOME -2.7% EV"
+        ],
+        "result": "",
+        "margin_to_line": ""
+      }
     }
   ],
   "survivor": {
@@ -983,7 +1194,7 @@
       "game_key": "15:MIA@GB",
       "home_away": "home",
       "day": "Sun",
-      "win_probability": 0.785815,
+      "win_probability": 0.783215,
       "warps_win_probability": 0.6356,
       "fair_moneyline": "-174",
       "warps_wins": 8.87,
@@ -998,25 +1209,26 @@
       "future_value_cost": 0.0,
       "volatility_penalty": 0.0,
       "line_move_penalty": 0.0,
-      "safety_score": 78.58,
-      "survivor_score": 78.58,
+      "safety_score": 78.32,
+      "survivor_score": 78.32,
       "risk_band": "premium",
       "tier": "primary",
-      "engine_pass": false,
-      "live_win_probability": 0.8667,
+      "engine_pass": true,
+      "live_win_probability": 0.8627,
       "win_probability_source_status": "warps_market_blend",
       "live_win_probability_source_status": "market_moneyline",
       "reasons": [
-        "WARPS 63.6% blended with market 86.7% \u2192 78.6%",
+        "WARPS 63.6% blended with market 86.3% \u2192 78.3%",
+        "\u26a0\ufe0f Engine issued PASS on this game",
         "Home-field survivor spot",
         "Low future opportunity cost"
       ],
       "public_pick_source_status": "estimated",
-      "public_pick_pct_25": 18.82,
-      "public_pick_pct_100": 20.32,
-      "pool_ev_25_top_heavy": 75.95,
-      "pool_ev_100_top_heavy": 78.19,
-      "pool_ev_500_top_heavy": 91.25
+      "public_pick_pct_25": 18.66,
+      "public_pick_pct_100": 20.16,
+      "pool_ev_25_top_heavy": 75.72,
+      "pool_ev_100_top_heavy": 77.97,
+      "pool_ev_500_top_heavy": 91.08
     },
     "safest": {
       "season": 2026,
@@ -1027,7 +1239,7 @@
       "game_key": "15:MIA@GB",
       "home_away": "home",
       "day": "Sun",
-      "win_probability": 0.785815,
+      "win_probability": 0.783215,
       "warps_win_probability": 0.6356,
       "fair_moneyline": "-174",
       "warps_wins": 8.87,
@@ -1042,25 +1254,26 @@
       "future_value_cost": 0.0,
       "volatility_penalty": 0.0,
       "line_move_penalty": 0.0,
-      "safety_score": 78.58,
-      "survivor_score": 78.58,
+      "safety_score": 78.32,
+      "survivor_score": 78.32,
       "risk_band": "premium",
       "tier": "primary",
-      "engine_pass": false,
-      "live_win_probability": 0.8667,
+      "engine_pass": true,
+      "live_win_probability": 0.8627,
       "win_probability_source_status": "warps_market_blend",
       "live_win_probability_source_status": "market_moneyline",
       "reasons": [
-        "WARPS 63.6% blended with market 86.7% \u2192 78.6%",
+        "WARPS 63.6% blended with market 86.3% \u2192 78.3%",
+        "\u26a0\ufe0f Engine issued PASS on this game",
         "Home-field survivor spot",
         "Low future opportunity cost"
       ],
       "public_pick_source_status": "estimated",
-      "public_pick_pct_25": 18.82,
-      "public_pick_pct_100": 20.32,
-      "pool_ev_25_top_heavy": 75.95,
-      "pool_ev_100_top_heavy": 78.19,
-      "pool_ev_500_top_heavy": 91.25
+      "public_pick_pct_25": 18.66,
+      "public_pick_pct_100": 20.16,
+      "pool_ev_25_top_heavy": 75.72,
+      "pool_ev_100_top_heavy": 77.97,
+      "pool_ev_500_top_heavy": 91.08
     },
     "pool_cards": [
       {
@@ -1076,23 +1289,24 @@
           "week": 15,
           "matchup_key": "MIA@GB",
           "home_away": "home",
-          "win_probability": 0.785815,
-          "survivor_score": 78.58,
+          "win_probability": 0.783215,
+          "survivor_score": 78.32,
           "future_value_cost": 0.0,
           "volatility_penalty": 0.0,
           "risk_band": "premium",
           "tier": "primary",
           "division_game": false,
-          "public_pick_pct": 18.82,
+          "public_pick_pct": 18.66,
           "public_pick_source_status": "estimated",
           "expected_entries_eliminated": 1.01,
-          "live_win_probability": 0.8667,
+          "live_win_probability": 0.8627,
           "live_win_probability_source_status": "market_moneyline",
-          "safe_score": 78.58,
-          "balanced_score": 75.95,
-          "leverage_score": 76.45,
+          "safe_score": 78.32,
+          "balanced_score": 75.72,
+          "leverage_score": 76.23,
           "reasons": [
-            "WARPS 63.6% blended with market 86.7% \u2192 78.6%",
+            "WARPS 63.6% blended with market 86.3% \u2192 78.3%",
+            "\u26a0\ufe0f Engine issued PASS on this game",
             "Home-field survivor spot",
             "Low future opportunity cost"
           ]
@@ -1106,23 +1320,24 @@
           "week": 15,
           "matchup_key": "MIA@GB",
           "home_away": "home",
-          "win_probability": 0.785815,
-          "survivor_score": 78.58,
+          "win_probability": 0.783215,
+          "survivor_score": 78.32,
           "future_value_cost": 0.0,
           "volatility_penalty": 0.0,
           "risk_band": "premium",
           "tier": "primary",
           "division_game": false,
-          "public_pick_pct": 18.82,
+          "public_pick_pct": 18.66,
           "public_pick_source_status": "estimated",
           "expected_entries_eliminated": 1.01,
-          "live_win_probability": 0.8667,
+          "live_win_probability": 0.8627,
           "live_win_probability_source_status": "market_moneyline",
-          "safe_score": 78.58,
-          "balanced_score": 75.95,
-          "leverage_score": 76.45,
+          "safe_score": 78.32,
+          "balanced_score": 75.72,
+          "leverage_score": 76.23,
           "reasons": [
-            "WARPS 63.6% blended with market 86.7% \u2192 78.6%",
+            "WARPS 63.6% blended with market 86.3% \u2192 78.3%",
+            "\u26a0\ufe0f Engine issued PASS on this game",
             "Home-field survivor spot",
             "Low future opportunity cost"
           ]
@@ -1136,23 +1351,24 @@
           "week": 15,
           "matchup_key": "MIA@GB",
           "home_away": "home",
-          "win_probability": 0.785815,
-          "survivor_score": 78.58,
+          "win_probability": 0.783215,
+          "survivor_score": 78.32,
           "future_value_cost": 0.0,
           "volatility_penalty": 0.0,
           "risk_band": "premium",
           "tier": "primary",
           "division_game": false,
-          "public_pick_pct": 18.82,
+          "public_pick_pct": 18.66,
           "public_pick_source_status": "estimated",
           "expected_entries_eliminated": 1.01,
-          "live_win_probability": 0.8667,
+          "live_win_probability": 0.8627,
           "live_win_probability_source_status": "market_moneyline",
-          "safe_score": 78.58,
-          "balanced_score": 75.95,
-          "leverage_score": 76.45,
+          "safe_score": 78.32,
+          "balanced_score": 75.72,
+          "leverage_score": 76.23,
           "reasons": [
-            "WARPS 63.6% blended with market 86.7% \u2192 78.6%",
+            "WARPS 63.6% blended with market 86.3% \u2192 78.3%",
+            "\u26a0\ufe0f Engine issued PASS on this game",
             "Home-field survivor spot",
             "Low future opportunity cost"
           ]
@@ -1171,23 +1387,24 @@
           "week": 15,
           "matchup_key": "MIA@GB",
           "home_away": "home",
-          "win_probability": 0.785815,
-          "survivor_score": 78.58,
+          "win_probability": 0.783215,
+          "survivor_score": 78.32,
           "future_value_cost": 0.0,
           "volatility_penalty": 0.0,
           "risk_band": "premium",
           "tier": "primary",
           "division_game": false,
-          "public_pick_pct": 20.32,
+          "public_pick_pct": 20.16,
           "public_pick_source_status": "estimated",
-          "expected_entries_eliminated": 4.35,
-          "live_win_probability": 0.8667,
+          "expected_entries_eliminated": 4.37,
+          "live_win_probability": 0.8627,
           "live_win_probability_source_status": "market_moneyline",
-          "safe_score": 78.58,
-          "balanced_score": 78.19,
-          "leverage_score": 80.36,
+          "safe_score": 78.32,
+          "balanced_score": 77.97,
+          "leverage_score": 80.16,
           "reasons": [
-            "WARPS 63.6% blended with market 86.7% \u2192 78.6%",
+            "WARPS 63.6% blended with market 86.3% \u2192 78.3%",
+            "\u26a0\ufe0f Engine issued PASS on this game",
             "Home-field survivor spot",
             "Low future opportunity cost"
           ]
@@ -1201,23 +1418,24 @@
           "week": 15,
           "matchup_key": "MIA@GB",
           "home_away": "home",
-          "win_probability": 0.785815,
-          "survivor_score": 78.58,
+          "win_probability": 0.783215,
+          "survivor_score": 78.32,
           "future_value_cost": 0.0,
           "volatility_penalty": 0.0,
           "risk_band": "premium",
           "tier": "primary",
           "division_game": false,
-          "public_pick_pct": 20.32,
+          "public_pick_pct": 20.16,
           "public_pick_source_status": "estimated",
-          "expected_entries_eliminated": 4.35,
-          "live_win_probability": 0.8667,
+          "expected_entries_eliminated": 4.37,
+          "live_win_probability": 0.8627,
           "live_win_probability_source_status": "market_moneyline",
-          "safe_score": 78.58,
-          "balanced_score": 78.19,
-          "leverage_score": 80.36,
+          "safe_score": 78.32,
+          "balanced_score": 77.97,
+          "leverage_score": 80.16,
           "reasons": [
-            "WARPS 63.6% blended with market 86.7% \u2192 78.6%",
+            "WARPS 63.6% blended with market 86.3% \u2192 78.3%",
+            "\u26a0\ufe0f Engine issued PASS on this game",
             "Home-field survivor spot",
             "Low future opportunity cost"
           ]
@@ -1231,23 +1449,24 @@
           "week": 15,
           "matchup_key": "MIA@GB",
           "home_away": "home",
-          "win_probability": 0.785815,
-          "survivor_score": 78.58,
+          "win_probability": 0.783215,
+          "survivor_score": 78.32,
           "future_value_cost": 0.0,
           "volatility_penalty": 0.0,
           "risk_band": "premium",
           "tier": "primary",
           "division_game": false,
-          "public_pick_pct": 20.32,
+          "public_pick_pct": 20.16,
           "public_pick_source_status": "estimated",
-          "expected_entries_eliminated": 4.35,
-          "live_win_probability": 0.8667,
+          "expected_entries_eliminated": 4.37,
+          "live_win_probability": 0.8627,
           "live_win_probability_source_status": "market_moneyline",
-          "safe_score": 78.58,
-          "balanced_score": 78.19,
-          "leverage_score": 80.36,
+          "safe_score": 78.32,
+          "balanced_score": 77.97,
+          "leverage_score": 80.16,
           "reasons": [
-            "WARPS 63.6% blended with market 86.7% \u2192 78.6%",
+            "WARPS 63.6% blended with market 86.3% \u2192 78.3%",
+            "\u26a0\ufe0f Engine issued PASS on this game",
             "Home-field survivor spot",
             "Low future opportunity cost"
           ]
@@ -1266,23 +1485,24 @@
           "week": 15,
           "matchup_key": "MIA@GB",
           "home_away": "home",
-          "win_probability": 0.785815,
-          "survivor_score": 78.58,
+          "win_probability": 0.783215,
+          "survivor_score": 78.32,
           "future_value_cost": 0.0,
           "volatility_penalty": 0.0,
           "risk_band": "premium",
           "tier": "primary",
           "division_game": false,
-          "public_pick_pct": 20.32,
+          "public_pick_pct": 20.16,
           "public_pick_source_status": "estimated",
-          "expected_entries_eliminated": 21.76,
-          "live_win_probability": 0.8667,
+          "expected_entries_eliminated": 21.85,
+          "live_win_probability": 0.8627,
           "live_win_probability_source_status": "market_moneyline",
-          "safe_score": 78.58,
-          "balanced_score": 91.25,
-          "leverage_score": 102.13,
+          "safe_score": 78.32,
+          "balanced_score": 91.08,
+          "leverage_score": 102.01,
           "reasons": [
-            "WARPS 63.6% blended with market 86.7% \u2192 78.6%",
+            "WARPS 63.6% blended with market 86.3% \u2192 78.3%",
+            "\u26a0\ufe0f Engine issued PASS on this game",
             "Home-field survivor spot",
             "Low future opportunity cost"
           ]
@@ -1296,23 +1516,24 @@
           "week": 15,
           "matchup_key": "MIA@GB",
           "home_away": "home",
-          "win_probability": 0.785815,
-          "survivor_score": 78.58,
+          "win_probability": 0.783215,
+          "survivor_score": 78.32,
           "future_value_cost": 0.0,
           "volatility_penalty": 0.0,
           "risk_band": "premium",
           "tier": "primary",
           "division_game": false,
-          "public_pick_pct": 20.32,
+          "public_pick_pct": 20.16,
           "public_pick_source_status": "estimated",
-          "expected_entries_eliminated": 21.76,
-          "live_win_probability": 0.8667,
+          "expected_entries_eliminated": 21.85,
+          "live_win_probability": 0.8627,
           "live_win_probability_source_status": "market_moneyline",
-          "safe_score": 78.58,
-          "balanced_score": 91.25,
-          "leverage_score": 102.13,
+          "safe_score": 78.32,
+          "balanced_score": 91.08,
+          "leverage_score": 102.01,
           "reasons": [
-            "WARPS 63.6% blended with market 86.7% \u2192 78.6%",
+            "WARPS 63.6% blended with market 86.3% \u2192 78.3%",
+            "\u26a0\ufe0f Engine issued PASS on this game",
             "Home-field survivor spot",
             "Low future opportunity cost"
           ]
@@ -1326,23 +1547,24 @@
           "week": 15,
           "matchup_key": "MIA@GB",
           "home_away": "home",
-          "win_probability": 0.785815,
-          "survivor_score": 78.58,
+          "win_probability": 0.783215,
+          "survivor_score": 78.32,
           "future_value_cost": 0.0,
           "volatility_penalty": 0.0,
           "risk_band": "premium",
           "tier": "primary",
           "division_game": false,
-          "public_pick_pct": 20.32,
+          "public_pick_pct": 20.16,
           "public_pick_source_status": "estimated",
-          "expected_entries_eliminated": 21.76,
-          "live_win_probability": 0.8667,
+          "expected_entries_eliminated": 21.85,
+          "live_win_probability": 0.8627,
           "live_win_probability_source_status": "market_moneyline",
-          "safe_score": 78.58,
-          "balanced_score": 91.25,
-          "leverage_score": 102.13,
+          "safe_score": 78.32,
+          "balanced_score": 91.08,
+          "leverage_score": 102.01,
           "reasons": [
-            "WARPS 63.6% blended with market 86.7% \u2192 78.6%",
+            "WARPS 63.6% blended with market 86.3% \u2192 78.3%",
+            "\u26a0\ufe0f Engine issued PASS on this game",
             "Home-field survivor spot",
             "Low future opportunity cost"
           ]
@@ -1358,7 +1580,7 @@
       "game_key": "15:MIA@GB",
       "home_away": "home",
       "day": "Sun",
-      "win_probability": 0.785815,
+      "win_probability": 0.783215,
       "warps_win_probability": 0.6356,
       "fair_moneyline": "-174",
       "warps_wins": 8.87,
@@ -1373,25 +1595,26 @@
       "future_value_cost": 0.0,
       "volatility_penalty": 0.0,
       "line_move_penalty": 0.0,
-      "safety_score": 78.58,
-      "survivor_score": 78.58,
+      "safety_score": 78.32,
+      "survivor_score": 78.32,
       "risk_band": "premium",
       "tier": "primary",
-      "engine_pass": false,
-      "live_win_probability": 0.8667,
+      "engine_pass": true,
+      "live_win_probability": 0.8627,
       "win_probability_source_status": "warps_market_blend",
       "live_win_probability_source_status": "market_moneyline",
       "reasons": [
-        "WARPS 63.6% blended with market 86.7% \u2192 78.6%",
+        "WARPS 63.6% blended with market 86.3% \u2192 78.3%",
+        "\u26a0\ufe0f Engine issued PASS on this game",
         "Home-field survivor spot",
         "Low future opportunity cost"
       ],
       "public_pick_source_status": "estimated",
-      "public_pick_pct_25": 18.82,
-      "public_pick_pct_100": 20.32,
-      "pool_ev_25_top_heavy": 75.95,
-      "pool_ev_100_top_heavy": 78.19,
-      "pool_ev_500_top_heavy": 91.25
+      "public_pick_pct_25": 18.66,
+      "public_pick_pct_100": 20.16,
+      "pool_ev_25_top_heavy": 75.72,
+      "pool_ev_100_top_heavy": 77.97,
+      "pool_ev_500_top_heavy": 91.08
     }
   },
   "warps_watch": [
