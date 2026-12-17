@@ -22,7 +22,7 @@
 | 13 | SEA | DAL@SEA | 70.9% | 64.7 | secondary | WARPS win probability 70.9%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Save risk: 1 future elite spot(s) |
 | 14 | DET | TEN@DET | 71.3% | 70.1 | primary | WARPS win probability 71.3%; ⚠️ Engine issued PASS on this game; Home-field survivor spot |
 | 15 | GB | MIA@GB | 78.3% | 78.3 | primary | WARPS 63.6% blended with market 86.3% → 78.3%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Low future opportunity cost |
-| 16 | DET | NYG@DET | 69.3% | 69.3 | primary | WARPS 66.3% blended with market 70.9% → 69.3%; Home-field survivor spot; Low future opportunity cost |
+| 16 | DET | NYG@DET | 69.2% | 69.2 | primary | WARPS 66.3% blended with market 70.8% → 69.2%; Home-field survivor spot; Low future opportunity cost |
 | 17 | JAX | WAS@JAX | 69.1% | 69.1 | primary | WARPS win probability 69.1%; Home-field survivor spot; Low future opportunity cost |
 | 18 | BUF | NYJ@BUF | 73.8% | 70.8 | primary | WARPS win probability 73.8%; Home-field survivor spot; Division game raises upset volatility; Low future opportunity cost |
 
@@ -75,9 +75,9 @@
 | 15 | 25 | top_heavy | GB (78.3%) | GB (75.7) | GB (18.7% public) |
 | 15 | 100 | top_heavy | GB (78.3%) | GB (78.0) | GB (20.2% public) |
 | 15 | 500 | top_heavy | GB (78.3%) | GB (91.1) | GB (20.2% public) |
-| 16 | 25 | top_heavy | DET (69.3%) | MIN (67.9) | MIN (10.0% public) |
-| 16 | 100 | top_heavy | DET (69.3%) | DET (70.0) | DET (15.1% public) |
-| 16 | 500 | top_heavy | DET (69.3%) | DET (83.9) | DET (15.1% public) |
+| 16 | 25 | top_heavy | DET (69.2%) | MIN (67.9) | MIN (10.0% public) |
+| 16 | 100 | top_heavy | DET (69.2%) | DET (70.0) | DET (15.0% public) |
+| 16 | 500 | top_heavy | DET (69.2%) | DET (83.8) | DET (15.0% public) |
 | 17 | 25 | top_heavy | JAX (69.1%) | JAX (67.9) | JAX (9.9% public) |
 | 17 | 100 | top_heavy | JAX (69.1%) | JAX (69.7) | JAX (11.4% public) |
 | 17 | 500 | top_heavy | JAX (69.1%) | JAX (80.3) | JAX (11.4% public) |
