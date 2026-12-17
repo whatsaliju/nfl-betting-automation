@@ -83,17 +83,21 @@ def login(page, user, pw):
 
 
 def log_open_game_markup(page):
-    """Print the HTML around the first pickable game (buttons/inputs not inside a locked card)."""
-    html = page.evaluate("""() => {
-      const ctl = [...document.querySelectorAll('button, input, select, a')].find(e =>
-        /pick|ats|spread|over|under/i.test((e.className||'') + ' ' + (e.name||'') + ' ' + (e.innerText||'') + ' ' + (e.dataset ? JSON.stringify(e.dataset) : ''))
-        && !/navbar|nav-|logout|round=/i.test((e.className||'') + (e.href||'')));
-      if (!ctl) return null;
-      let card = ctl; for (let i = 0; i < 6 && card.parentElement; i++) card = card.parentElement;
-      return card.outerHTML.slice(0, 6000);
+    """Print the first open game card (the element after the first date divider) and every
+    button/input inside it, so the pick submitter can target the real controls."""
+    info = page.evaluate("""() => {
+      const div = document.querySelector('h3.date-divider');
+      let card = div ? div.nextElementSibling : null;
+      while (card && card.tagName === 'H3') card = card.nextElementSibling;
+      if (!card) return null;
+      const ctls = [...card.querySelectorAll('button, input, select, a, form')].map(e => ({
+        tag: e.tagName, type: e.type || '', name: e.name || '', value: e.value || '', id: e.id || '',
+        cls: e.className || '', text: (e.innerText || '').trim().slice(0, 40), action: e.action || '',
+        method: e.method || '', data: Object.assign({}, e.dataset)}));
+      return {html: card.outerHTML.slice(0, 5000), controls: ctls};
     }""")
     print("\n----- first pickable game markup -----")
-    print(html or "(no pick controls on the page)")
+    print(json.dumps(info, indent=1)[:9000] if info else "(no open game card on the page)")
 
 
 def main():

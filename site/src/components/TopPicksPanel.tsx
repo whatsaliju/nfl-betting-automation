@@ -13,6 +13,7 @@ interface Pick {
   history: string | null;
   also: string[];
   expected: number;
+  model_conf?: number;
   low: number | null;
   high: number | null;
 }
@@ -20,6 +21,7 @@ interface ContestPicks {
   season: number;
   week: number;
   budget: number;
+  picks_used?: number | null;
   weeks_left: number;
   max_per_week: number;
   picks: Pick[];
@@ -32,6 +34,8 @@ const pct = (v: number) => `${(v * 100).toFixed(1)}%`;
 const signedPts = (v: number) => `${v > 0 ? "+" : ""}${v.toFixed(1)}`;
 
 function readUsed(): number {
+  // The pipeline reads the real count from the contest site; the typed-in value is only a fallback.
+  if (typeof data.picks_used === "number") return data.picks_used;
   try {
     const v = Number(localStorage.getItem(USED_KEY));
     return Number.isFinite(v) && v >= 0 ? v : 0;

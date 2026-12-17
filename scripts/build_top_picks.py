@@ -206,6 +206,7 @@ def build(season, week):
     # Model view totals (53%+), graded live from its own snapshots (scripts/grade_model_view.py).
     # Without this the tab could recommend the opposite side of the betting card.
     mv_tot = {}
+    mv_conf = {}   # matchup -> (OVER|UNDER, Model view confidence): ranks picks whose signal record ties
     try:
         mv = json.load(open(SITE_DATA / "modelView.json"))
         rec = json.load(open(SITE_DATA / "modelViewRecord.json")).get("markets", {}).get("totals", {})
@@ -216,6 +217,7 @@ def build(season, week):
         if str(mv.get("week")) == str(week):
             for g in mv.get("games", []):
                 conf = g.get("total_conf") or 0
+                mv_conf[g["matchup"]] = (str(g["total_pick"]).split()[0].upper(), conf)
                 tiers = [t for t in ("53", "55") if conf >= int(t) / 100 and f"model_view_{t}" in signal_stats]
                 if tiers:   # a 55%+ lean is also a 53%+ lean: it gets the better of the two records
                     mv_tot[g["matchup"]] = (str(g["total_pick"]).split()[0].upper(), [f"model_view_{t}" for t in tiers])
@@ -317,13 +319,28 @@ def build(season, week):
             if opts:
                 candidates.append(max(opts, key=lambda o: o["expected"]))
 
-    candidates.sort(key=lambda p: p["expected"], reverse=True)
+    def model_conf(p):
+        side, conf = mv_conf.get(p["matchup"], ("", 0.5))
+        return conf if p["market"] == "total" and p["pick"].split()[0].upper() == side else 0.5
+
+    for p in candidates:
+        p["model_conf"] = round(model_conf(p), 4)
+    # Signal records are per signal, so many picks share one expected value: break ties by
+    # the game's own Model view number.
+    candidates.sort(key=lambda p: (p["expected"], p["model_conf"]), reverse=True)
+    picks_used = None
+    try:
+        st = json.load(open(ROOT / "data" / "contest" / f"killersports_standings_{season}.json"))
+        picks_used = st.get("picks_used")
+    except (OSError, ValueError):
+        pass
     return {
         "season": season,
         "week": week,
         "generated_at": now.isoformat(timespec="seconds"),
         "contest_cutoff": cutoff.isoformat(),
         "budget": SEASON_BUDGET,
+        "picks_used": picks_used,   # from the KillerSports site (Wf 3), None until read
         "weeks_left": LAST_WEEK - week + 1,
         "max_per_week": TOP_N,
         "baseline": {k: round(lv.ev(k, 0), 4) for k in ("dog", "fav", "over", "under")},

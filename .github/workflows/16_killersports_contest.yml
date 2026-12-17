@@ -1,8 +1,9 @@
 name: 16 KillerSports Contest
 
-# Manual / test run of scripts/killersports_contest.py: signs in, reads the week's posted
-# contest lines and the standings, logs the pick-button markup. Prints only; Workflow 3
-# runs the same script every market update and commits the results.
+# Manual run: with `picks` set, enters those contest picks (only ever dispatched after Liju
+# confirms them) and verifies them; then reads the week's contest lines and standings and
+# logs the pick-button markup. Prints only; Workflow 3 reads lines/standings every market
+# update and commits them.
 
 on:
   workflow_dispatch:
@@ -11,10 +12,15 @@ on:
         description: "Week (blank = current)"
         required: false
         default: ""
+      picks:
+        description: "Picks to ENTER, confirmed by Liju: AWAY@HOME:ats:away|home or AWAY@HOME:ou:over|under, comma-separated (blank = read only)"
+        required: false
+        default: ""
   push:
     branches: [claude/warps-nfl-empirical-run-p2Nbd]
     paths:
       - scripts/killersports_contest.py
+      - scripts/killersports_submit.py
       - .github/workflows/16_killersports_contest.yml
 
 permissions:
@@ -31,6 +37,16 @@ jobs:
           python-version: "3.11"
       - name: Install Playwright
         run: pip install playwright==1.47.0
+      - name: Enter confirmed picks
+        if: ${{ github.event.inputs.picks != '' }}
+        env:
+          KILLERSPORTS_USER: ${{ secrets.KILLERSPORTS_USER }}
+          KILLERSPORTS_PASS: ${{ secrets.KILLERSPORTS_PASS }}
+          PICKS: ${{ github.event.inputs.picks }}
+          WEEK_IN: ${{ github.event.inputs.week }}
+        run: |
+          WEEK=${WEEK_IN:-$(python scripts/resolve_week.py --no-network | sed -n 's/^week=//p')}
+          python scripts/killersports_submit.py --week "$WEEK" --picks "$PICKS"
       - name: Read contest lines & standings
         env:
           KILLERSPORTS_USER: ${{ secrets.KILLERSPORTS_USER }}
