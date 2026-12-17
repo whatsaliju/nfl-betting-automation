@@ -26,8 +26,8 @@
   "warnings": [],
   "betting_card": {
     "available": true,
-    "plays": 1,
-    "watch": 4,
+    "plays": 2,
+    "watch": 3,
     "passes": 11,
     "top_cards": [
       {
@@ -155,11 +155,11 @@
         "matchup_key": "CHI@BUF",
         "away_tla": "CHI",
         "home_tla": "BUF",
-        "action": "watch",
+        "action": "play",
         "market": "total",
         "side": "OVER",
         "pick_label": "OVER 56.5",
-        "confidence": "none",
+        "confidence": "standard",
         "selector_score": 3.0,
         "classification": "\ud83d\udcca LEAN",
         "recommendation": "\ud83d\udc40 LEAN: OVER 56.5",
@@ -171,6 +171,8 @@
         "data_quality": "OK",
         "quality_gate": "clear",
         "main_reasons": [
+          "Selector isolated total OVER",
+          "Signals: sharp",
           "WARPS moneyline overlay: HOME -2.7% EV"
         ],
         "risk_flags": [],
@@ -237,21 +239,21 @@
           },
           {
             "market": "moneyline",
-            "side": "HOME",
+            "side": "AWAY",
             "status": "research_only",
             "promotion_status": "not_promoted",
-            "score": 1.0,
+            "score": 0.0,
             "threshold": 5.0,
             "blockers": [
-              "ML edge below lean threshold (need >=2% on a favorite)",
-              "moneyline selector not promoted"
+              "moneyline selector not promoted",
+              "underdog ML not predictive (32% win rate historically, all edge levels)"
             ],
             "signals": [],
             "conflicts": [],
             "warps_alignment": "research_only",
-            "warps_side": "HOME",
-            "warps_team": "BUF",
-            "edge_value": -0.0272
+            "warps_side": "AWAY",
+            "warps_team": "CHI",
+            "edge_value": -0.0401
           }
         ],
         "referee": "Carl Cheffers",
@@ -292,7 +294,7 @@
         "quality_gate": "clear",
         "main_reasons": [
           "Signals: sharp",
-          "WARPS moneyline overlay: HOME +0.8% EV"
+          "WARPS moneyline overlay: HOME +0.0% EV"
         ],
         "risk_flags": [],
         "market_status": null,
@@ -352,7 +354,7 @@
             "side": "HOME",
             "status": "research_only",
             "promotion_status": "not_promoted",
-            "score": 2.6,
+            "score": 2.5,
             "threshold": 5.0,
             "blockers": [
               "moneyline selector not promoted"
@@ -362,7 +364,7 @@
             "warps_alignment": "research_only",
             "warps_side": "HOME",
             "warps_team": "LAR",
-            "edge_value": 0.0004
+            "edge_value": -0.0049
           }
         ],
         "referee": "Land Clark",
@@ -525,7 +527,7 @@
         "quality_gate": "clear",
         "main_reasons": [
           "Signals: sharp, team_rating, injury",
-          "WARPS moneyline overlay: HOME +98.1% EV"
+          "WARPS moneyline overlay: HOME +94.8% EV"
         ],
         "risk_flags": [],
         "market_status": null,
@@ -601,7 +603,7 @@
             "side": "HOME",
             "status": "research_only",
             "promotion_status": "not_promoted",
-            "score": 16.7,
+            "score": 16.9,
             "threshold": 5.0,
             "blockers": [
               "moneyline selector not promoted",
@@ -612,7 +614,7 @@
             "warps_alignment": "research_only",
             "warps_side": "HOME",
             "warps_team": "PHI",
-            "edge_value": 0.9482
+            "edge_value": 0.9812
           }
         ],
         "referee": "Brad Allen",
@@ -771,7 +773,7 @@
       "warps_market_overlay": {
         "available": true,
         "status": "priced",
-        "source": "WARPS v2.3 game prior + master sharp lines (update)",
+        "source": "WARPS v2.3 game prior + master sharp lines (pre_tnf)",
         "recommendation_policy": "overlay_only_until_weekly_engine_confirmation",
         "historical_policy": "WARPS game priors are context/fair-line inputs; spread-only backtests were slightly negative after vig, and ML remains research-only.",
         "away_tla": "BAL",
@@ -910,7 +912,7 @@
           "Signals: sharp, team_rating, injury",
           "Value-gap alignment supports the side",
           "WARPS fair-line prior agrees with the spread side (+1.1 pts)",
-          "WARPS moneyline overlay: HOME +2.9% EV"
+          "WARPS moneyline overlay: HOME +3.5% EV"
         ],
         "result": "",
         "margin_to_line": ""
@@ -997,14 +999,14 @@
         },
         "moneyline": {
           "market": "moneyline",
-          "side": "HOME",
-          "score": 1.0,
+          "side": "AWAY",
+          "score": 0.0,
           "threshold": 5.0,
           "cleared_threshold": false,
-          "status": "not_priced",
+          "status": "blocked",
           "promotion_status": "not_promoted",
           "blockers": [
-            "ML edge below lean threshold (need >=2% on a favorite)"
+            "underdog ML not predictive (32% win rate historically, all edge levels)"
           ],
           "line": "+128 | -154",
           "reason": "WARPS ML EV"
@@ -1041,7 +1043,7 @@
       "warps_market_overlay": {
         "available": true,
         "status": "priced",
-        "source": "WARPS v2.3 game prior + master sharp lines (update)",
+        "source": "WARPS v2.3 game prior + master sharp lines (pre_tnf)",
         "recommendation_policy": "overlay_only_until_weekly_engine_confirmation",
         "historical_policy": "WARPS game priors are context/fair-line inputs; spread-only backtests were slightly negative after vig, and ML remains research-only.",
         "away_tla": "CHI",
@@ -1056,17 +1058,17 @@
         "away_fair_moneyline": "+144",
         "market_home_spread": -3.0,
         "market_away_spread": 3.0,
-        "market_home_moneyline": -154.0,
-        "market_away_moneyline": 128.0,
+        "market_home_moneyline": -160.0,
+        "market_away_moneyline": 134.0,
         "spread_side": "HOME",
         "spread_team": "BUF",
         "spread_edge_points": 0.0,
         "spread_pick_alignment": "no_spread_pick",
         "fair_spread_side": "HOME",
-        "ml_side": "HOME",
-        "ml_team": "BUF",
-        "ml_edge_prob": 0.0096,
-        "ml_ev": -0.0272,
+        "ml_side": "AWAY",
+        "ml_team": "CHI",
+        "ml_edge_prob": 0.0004,
+        "ml_ev": -0.0401,
         "ml_pick_alignment": "research_only"
       },
       "schedule_context": {
@@ -1146,34 +1148,36 @@
         "away_tla": "CHI",
         "home_tla": "BUF",
         "stage": "update",
-        "raw_action": "pass",
-        "quality_action": "pass",
+        "raw_action": "play",
+        "quality_action": "play",
         "quality_gate": "clear",
-        "confidence": "none",
-        "market": "",
-        "side": "",
-        "selector_score": "",
-        "label": "\u26a0\ufe0f PASS",
-        "recommendation": "\u26a0\ufe0f PASS: Mixed signals, no clear edge identified",
+        "confidence": "standard",
+        "market": "total",
+        "side": "OVER",
+        "selector_score": "3.0",
+        "label": "\ud83d\udcca LEAN",
+        "recommendation": "\ud83d\udc40 LEAN: OVER 56.5",
         "source_health_status": "OK",
         "data_quality_status": "OK",
         "promoted_matches": [],
         "source_blockers": [],
         "source_warnings": [],
-        "market_signals": [],
-        "market_conflicts": [],
-        "market_blockers": [
-          "candidate unavailable"
+        "market_signals": [
+          "sharp"
         ],
+        "market_conflicts": [],
+        "market_blockers": [],
         "alignment": {
-          "pythagorean": "no_pick",
-          "market_expectation": "no_pick",
-          "value_gap": "no_pick",
-          "overperformance": "no_pick",
+          "pythagorean": "non_side_pick",
+          "market_expectation": "non_side_pick",
+          "value_gap": "non_side_pick",
+          "overperformance": "non_side_pick",
           "warps_spread": "no_spread_pick",
           "warps_moneyline": "research_only"
         },
         "reasons": [
+          "Selector isolated total OVER",
+          "Signals: sharp",
           "WARPS moneyline overlay: HOME -2.7% EV"
         ],
         "result": "",
