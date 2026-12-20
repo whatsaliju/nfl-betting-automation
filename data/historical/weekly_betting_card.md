@@ -1,16 +1,16 @@
 # Weekly Betting Card
 
-- Plays: 1
-- Watch: 4
+- Plays: 0
+- Watch: 5
 - Passes: 11
 
 | Week | Game | Action | Market | Side | Confidence | Route | Reasons | Risk |
 |---:|---|---|---|---|---|---|---|---|
-| 15 | JAX@HOU | play | total | UNDER | standard | total routed as best available market with status playable | Selector isolated total UNDER; Signals: sharp; WARPS moneyline overlay: AWAY +36.7% EV |  |
-| 15 | BAL@PIT | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp, team_rating, injury; WARPS moneyline overlay: HOME +3.5% EV |  |
+| 15 | NE@KC | watch | total | UNDER | watch | total routed as best available market with status playable | Signals: sharp; WARPS moneyline overlay: AWAY +109.4% EV |  |
+| 15 | BAL@PIT | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp, team_rating, injury; WARPS moneyline overlay: HOME +2.9% EV |  |
 | 15 | SEA@PHI | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp, team_rating, injury; WARPS moneyline overlay: HOME +98.1% EV |  |
-| 15 | DAL@LAR | watch |  |  | watch | Watchlist only; no final market selected. | Signals: injury; WARPS moneyline overlay: HOME -3.1% EV |  |
-| 15 | NE@KC | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: AWAY +109.4% EV |  |
+| 15 | DAL@LAR | watch |  |  | watch | Watchlist only; no final market selected. | Signals: injury; WARPS moneyline overlay: HOME -2.3% EV |  |
+| 15 | JAX@HOU | watch |  |  | standard | Watchlist only; no final market selected. | Selector isolated total UNDER; Signals: sharp; WARPS moneyline overlay: AWAY +35.1% EV |  |
 | 15 | ATL@WAS | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
 | 15 | CHI@BUF | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
 | 15 | CIN@CAR | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |

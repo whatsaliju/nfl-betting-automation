@@ -13,9 +13,9 @@
     "message": "Current active engine context from current_week.json."
   },
   "decision_mode": "live",
-  "recommended_action": "PLAY",
-  "confidence_tier": "A",
-  "action_reason": "At least one selector play cleared the current command gate.",
+  "recommended_action": "WATCH",
+  "confidence_tier": "C",
+  "action_reason": "No plays cleared, but watchlist spots exist.",
   "source_gates": {
     "live_betting_card": "PASS",
     "preseason_dry_run": "PASS",
@@ -26,37 +26,36 @@
   "warnings": [],
   "betting_card": {
     "available": true,
-    "plays": 1,
-    "watch": 4,
+    "plays": 0,
+    "watch": 5,
     "passes": 11,
     "top_cards": [
       {
-        "key": "2026:15:JAX@HOU",
+        "key": "2026:15:NE@KC",
         "season": 2026,
         "season_type": "REG",
         "week": "15",
-        "matchup_key": "JAX@HOU",
-        "away_tla": "JAX",
-        "home_tla": "HOU",
-        "action": "play",
+        "matchup_key": "NE@KC",
+        "away_tla": "NE",
+        "home_tla": "KC",
+        "action": "watch",
         "market": "total",
         "side": "UNDER",
-        "pick_label": "UNDER 40.5",
-        "confidence": "standard",
+        "pick_label": "UNDER 37.5",
+        "confidence": "watch",
         "selector_score": 3.0,
         "classification": "\ud83d\udcca LEAN",
-        "recommendation": "\ud83d\udc40 LEAN: UNDER 40.5",
+        "recommendation": "\ud83d\udc40 LEAN: UNDER 37.5",
         "required_line": "Require current total to still match selector side before betting",
-        "current_line": "o40.5 (-108) | u40.5 (-112)",
+        "current_line": "o37.5 (-100) | u37.5 (-117)",
         "warps_alignment": "no_spread_pick",
         "warps_side": "AWAY",
         "source_health": "OK",
         "data_quality": "OK",
         "quality_gate": "clear",
         "main_reasons": [
-          "Selector isolated total UNDER",
           "Signals: sharp",
-          "WARPS moneyline overlay: AWAY +36.7% EV"
+          "WARPS moneyline overlay: AWAY +109.4% EV"
         ],
         "risk_flags": [],
         "market_status": "playable",
@@ -78,8 +77,8 @@
             ],
             "signals": [
               {
-                "impact": 2,
-                "score": -2,
+                "impact": 1,
+                "score": -1,
                 "side": "HOME",
                 "source": "sharp",
                 "status": "aligned"
@@ -91,12 +90,19 @@
                 "side": "AWAY",
                 "source": "team_rating",
                 "status": "conflict"
+              },
+              {
+                "impact": 0,
+                "score": 2.0,
+                "side": "AWAY",
+                "source": "injury",
+                "status": "conflict"
               }
             ],
             "warps_alignment": "no_spread_pick",
             "warps_side": "AWAY",
-            "warps_team": "JAX",
-            "edge_value": 3.8
+            "warps_team": "NE",
+            "edge_value": 6.2
           },
           {
             "market": "total",
@@ -125,7 +131,7 @@
             "side": "AWAY",
             "status": "research_only",
             "promotion_status": "not_promoted",
-            "score": 14.9,
+            "score": 20.2,
             "threshold": 5.0,
             "blockers": [
               "moneyline selector not promoted",
@@ -135,12 +141,22 @@
             "conflicts": [],
             "warps_alignment": "research_only",
             "warps_side": "AWAY",
-            "warps_team": "JAX",
-            "edge_value": 0.3515
+            "warps_team": "NE",
+            "edge_value": 1.094
           }
         ],
-        "referee": "Clay Martin",
-        "referee_stats": null
+        "referee": "Shawn Smith",
+        "referee_stats": {
+          "su_record": "29-10",
+          "su_pct": 74.4,
+          "ats_record": "21-16-2",
+          "ats_pct": 56.8,
+          "ou_record": "20-18-1",
+          "ou_pct": 52.6,
+          "sample_size": 39,
+          "game_type": "C",
+          "favorite": "HF"
+        }
       },
       {
         "key": "2026:15:BAL@PIT",
@@ -155,7 +171,7 @@
         "side": null,
         "pick_label": null,
         "confidence": "watch",
-        "selector_score": 3.0,
+        "selector_score": 2.0,
         "classification": "\ud83c\udfaf WATCH",
         "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
         "required_line": "Spread ref: +2.5 (-105) | -2.5 (-115)",
@@ -167,11 +183,11 @@
         "quality_gate": "clear",
         "main_reasons": [
           "Signals: sharp, team_rating, injury",
-          "WARPS moneyline overlay: HOME +3.5% EV"
+          "WARPS moneyline overlay: HOME +2.9% EV"
         ],
         "risk_flags": [],
         "market_status": null,
-        "spread_status": "lean",
+        "spread_status": "blocked",
         "total_status": "lean",
         "moneyline_status": "research_only",
         "moneyline_promotion_status": "not_promoted",
@@ -181,18 +197,13 @@
           {
             "market": "spread",
             "side": "HOME",
-            "status": "lean",
-            "score": 3.0,
+            "status": "blocked",
+            "score": 0.0,
             "threshold": 5.0,
-            "blockers": [],
+            "blockers": [
+              "sharp spread edge required"
+            ],
             "signals": [
-              {
-                "impact": 1,
-                "score": -1,
-                "side": "HOME",
-                "source": "sharp",
-                "status": "aligned"
-              },
               {
                 "impact": 2,
                 "score": 2,
@@ -218,13 +229,13 @@
             "market": "total",
             "side": "UNDER",
             "status": "lean",
-            "score": 1.0,
+            "score": 2.0,
             "threshold": 3.0,
             "blockers": [],
             "signals": [
               {
-                "impact": 1,
-                "score": -1,
+                "impact": 2,
+                "score": -2,
                 "side": "UNDER",
                 "source": "sharp",
                 "status": "aligned"
@@ -393,8 +404,8 @@
         "selector_score": 1.0,
         "classification": "\ud83d\udcca WATCH",
         "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
-        "required_line": "Spread ref: +3.5 (-106) | -3.5 (-113)",
-        "current_line": "+3.5 (-106) | -3.5 (-113)",
+        "required_line": "Spread ref: +3.5 (-107) | -3.5 (-113)",
+        "current_line": "+3.5 (-107) | -3.5 (-113)",
         "warps_alignment": "no_spread_pick",
         "warps_side": "HOME",
         "source_health": "OK",
@@ -402,7 +413,7 @@
         "quality_gate": "clear",
         "main_reasons": [
           "Signals: injury",
-          "WARPS moneyline overlay: HOME -3.1% EV"
+          "WARPS moneyline overlay: HOME -2.3% EV"
         ],
         "risk_flags": [],
         "market_status": null,
@@ -420,6 +431,7 @@
             "score": 0.0,
             "threshold": 5.0,
             "blockers": [
+              "no sharp spread side",
               "sharp spread edge required",
               "week 15 AWAY: 43.0% WR, -14.6% ROI, 1/11 seasons positive \u2014 hard block"
             ],
@@ -493,36 +505,37 @@
         }
       },
       {
-        "key": "2026:15:NE@KC",
+        "key": "2026:15:JAX@HOU",
         "season": 2026,
         "season_type": "REG",
         "week": "15",
-        "matchup_key": "NE@KC",
-        "away_tla": "NE",
-        "home_tla": "KC",
+        "matchup_key": "JAX@HOU",
+        "away_tla": "JAX",
+        "home_tla": "HOU",
         "action": "watch",
         "market": null,
         "side": null,
         "pick_label": null,
-        "confidence": "watch",
-        "selector_score": 1.0,
-        "classification": "\ud83c\udfaf WATCH",
-        "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
-        "required_line": "Spread ref: +10.5 (-110) | -10.5 (-110)",
-        "current_line": "+10.5 (-110) | -10.5 (-110)",
+        "confidence": "standard",
+        "selector_score": null,
+        "classification": "\u26a0\ufe0f PASS",
+        "recommendation": "\u26a0\ufe0f PASS: Mixed signals, no clear edge identified",
+        "required_line": "Spread ref: +4.5 (-117) | -4.5 (-103)",
+        "current_line": "+4.5 (-117) | -4.5 (-103)",
         "warps_alignment": "no_spread_pick",
         "warps_side": "AWAY",
         "source_health": "OK",
         "data_quality": "OK",
         "quality_gate": "clear",
         "main_reasons": [
+          "Selector isolated total UNDER",
           "Signals: sharp",
-          "WARPS moneyline overlay: AWAY +109.4% EV"
+          "WARPS moneyline overlay: AWAY +35.1% EV"
         ],
         "risk_flags": [],
         "market_status": null,
         "spread_status": "blocked",
-        "total_status": "lean",
+        "total_status": "blocked",
         "moneyline_status": "research_only",
         "moneyline_promotion_status": "not_promoted",
         "route_selected_market": null,
@@ -530,58 +543,30 @@
         "market_options": [
           {
             "market": "spread",
-            "side": "HOME",
+            "side": null,
             "status": "blocked",
-            "score": 0.0,
-            "threshold": 5.0,
+            "score": null,
+            "threshold": null,
             "blockers": [
-              "team-rating conflict"
+              "candidate unavailable"
             ],
-            "signals": [
-              {
-                "impact": 1,
-                "score": -1,
-                "side": "HOME",
-                "source": "sharp",
-                "status": "aligned"
-              }
-            ],
-            "conflicts": [
-              {
-                "score": 2,
-                "side": "AWAY",
-                "source": "team_rating",
-                "status": "conflict"
-              },
-              {
-                "impact": 0,
-                "score": 2.0,
-                "side": "AWAY",
-                "source": "injury",
-                "status": "conflict"
-              }
-            ],
+            "signals": [],
+            "conflicts": [],
             "warps_alignment": "no_spread_pick",
             "warps_side": "AWAY",
-            "warps_team": "NE",
-            "edge_value": 6.2
+            "warps_team": "JAX",
+            "edge_value": 4.8
           },
           {
             "market": "total",
-            "side": "UNDER",
-            "status": "lean",
-            "score": 1.0,
-            "threshold": 3.0,
-            "blockers": [],
-            "signals": [
-              {
-                "impact": 1,
-                "score": -1,
-                "side": "UNDER",
-                "source": "sharp",
-                "status": "aligned"
-              }
+            "side": null,
+            "status": "blocked",
+            "score": null,
+            "threshold": null,
+            "blockers": [
+              "candidate unavailable"
             ],
+            "signals": [],
             "conflicts": [],
             "warps_alignment": null,
             "warps_side": null,
@@ -593,7 +578,7 @@
             "side": "AWAY",
             "status": "research_only",
             "promotion_status": "not_promoted",
-            "score": 20.2,
+            "score": 16.0,
             "threshold": 5.0,
             "blockers": [
               "moneyline selector not promoted",
@@ -603,22 +588,12 @@
             "conflicts": [],
             "warps_alignment": "research_only",
             "warps_side": "AWAY",
-            "warps_team": "NE",
-            "edge_value": 1.094
+            "warps_team": "JAX",
+            "edge_value": 0.3974
           }
         ],
-        "referee": "Shawn Smith",
-        "referee_stats": {
-          "su_record": "29-10",
-          "su_pct": 74.4,
-          "ats_record": "21-16-2",
-          "ats_pct": 56.8,
-          "ou_record": "20-18-1",
-          "ou_pct": 52.6,
-          "sample_size": 39,
-          "game_type": "C",
-          "favorite": "HF"
-        }
+        "referee": "Clay Martin",
+        "referee_stats": null
       }
     ]
   },
@@ -627,20 +602,20 @@
       "season": 2026,
       "season_type": "REG",
       "week": "15",
-      "matchup_key": "JAX@HOU",
-      "game": "Jacksonville Jaguars @ Houston Texans",
-      "away_team": "Jacksonville Jaguars",
-      "home_team": "Houston Texans",
-      "away_tla": "JAX",
-      "home_tla": "HOU",
-      "stage": "lock",
+      "matchup_key": "NE@KC",
+      "game": "New England Patriots @ Kansas City Chiefs",
+      "away_team": "New England Patriots",
+      "home_team": "Kansas City Chiefs",
+      "away_tla": "NE",
+      "home_tla": "KC",
+      "stage": "final",
       "analysis_available": true,
       "best_edge": {
         "market": "total",
         "side": "UNDER",
         "score": 3.0,
         "label": "\ud83d\udcca LEAN",
-        "recommendation": "\ud83d\udc40 LEAN: UNDER 40.5",
+        "recommendation": "\ud83d\udc40 LEAN: UNDER 37.5",
         "status": "play"
       },
       "markets": {
@@ -656,8 +631,8 @@
           ],
           "signals": [
             {
-              "impact": 2,
-              "score": -2,
+              "impact": 1,
+              "score": -1,
               "side": "HOME",
               "source": "sharp",
               "status": "aligned"
@@ -669,14 +644,22 @@
               "side": "AWAY",
               "source": "team_rating",
               "status": "conflict"
+            },
+            {
+              "impact": 0,
+              "score": 2.0,
+              "side": "AWAY",
+              "source": "injury",
+              "status": "conflict"
             }
           ],
           "reasons": [
             "sharp spread edge",
-            "team-rating edge conflicts"
+            "team-rating edge conflicts",
+            "injury context conflicts"
           ],
           "status": "blocked",
-          "line": "+3.5 (-104) | -3.5 (-117)"
+          "line": "+10.5 (-110) | -10.5 (-110)"
         },
         "total": {
           "market": "total",
@@ -700,12 +683,12 @@
             "sharp total edge"
           ],
           "status": "playable",
-          "line": "o40.5 (-108) | u40.5 (-112)"
+          "line": "o37.5 (-100) | u37.5 (-117)"
         },
         "moneyline": {
           "market": "moneyline",
           "side": "AWAY",
-          "score": 14.9,
+          "score": 20.2,
           "threshold": 5.0,
           "cleared_threshold": false,
           "status": "blocked",
@@ -713,18 +696,28 @@
           "blockers": [
             "underdog ML not predictive (32% win rate historically, all edge levels)"
           ],
-          "line": "+165 | -200",
+          "line": "+462 | -625",
           "reason": "WARPS ML EV"
         }
       },
-      "referee": "Clay Martin",
-      "referee_stats": null,
+      "referee": "Shawn Smith",
+      "referee_stats": {
+        "su_record": "29-10",
+        "su_pct": 74.4,
+        "ats_record": "21-16-2",
+        "ats_pct": 56.8,
+        "ou_record": "20-18-1",
+        "ou_pct": 52.6,
+        "sample_size": 39,
+        "game_type": "C",
+        "favorite": "HF"
+      },
       "factor_summary": [
         {
           "market": "spread",
           "source": "sharp",
           "side": "HOME",
-          "impact": 2,
+          "impact": 1,
           "status": "aligned"
         },
         {
@@ -738,91 +731,91 @@
       "warps_market_overlay": {
         "available": true,
         "status": "priced",
-        "source": "WARPS v2.3 game prior + master sharp lines (lock)",
+        "source": "WARPS v2.3 game prior + master sharp lines (final)",
         "recommendation_policy": "overlay_only_until_weekly_engine_confirmation",
         "historical_policy": "WARPS game priors are context/fair-line inputs; spread-only backtests were slightly negative after vig, and ML remains research-only.",
-        "away_tla": "JAX",
-        "home_tla": "HOU",
-        "away_warps_wins": 11.95,
-        "home_warps_wins": 10.09,
-        "fair_home_spread": 0.3,
-        "fair_away_spread": -0.3,
-        "home_win_prob": 0.49,
-        "away_win_prob": 0.51,
-        "home_fair_moneyline": "+104",
-        "away_fair_moneyline": "-104",
-        "market_home_spread": -3.5,
-        "market_away_spread": 3.5,
-        "market_home_moneyline": -200.0,
-        "market_away_moneyline": 165.0,
+        "away_tla": "NE",
+        "home_tla": "KC",
+        "away_warps_wins": 9.19,
+        "home_warps_wins": 11.07,
+        "fair_home_spread": -4.3,
+        "fair_away_spread": 4.3,
+        "home_win_prob": 0.6274,
+        "away_win_prob": 0.3726,
+        "home_fair_moneyline": "-168",
+        "away_fair_moneyline": "+168",
+        "market_home_spread": -10.5,
+        "market_away_spread": 10.5,
+        "market_home_moneyline": -625.0,
+        "market_away_moneyline": 462.0,
         "spread_side": "AWAY",
-        "spread_team": "JAX",
-        "spread_edge_points": 3.8,
+        "spread_team": "NE",
+        "spread_edge_points": 6.2,
         "spread_pick_alignment": "no_spread_pick",
-        "fair_spread_side": "NEUTRAL",
+        "fair_spread_side": "HOME",
         "ml_side": "AWAY",
-        "ml_team": "JAX",
-        "ml_edge_prob": 0.1486,
-        "ml_ev": 0.3515,
+        "ml_team": "NE",
+        "ml_edge_prob": 0.2015,
+        "ml_ev": 1.094,
         "ml_pick_alignment": "research_only"
       },
       "schedule_context": {
-        "division_game": true,
+        "division_game": false,
         "conference_game": true,
-        "away_division": "AFC South",
-        "home_division": "AFC South"
+        "away_division": "AFC East",
+        "home_division": "AFC West"
       },
       "expectation_context": {
-        "away_team": "JAX",
-        "home_team": "HOU",
+        "away_team": "NE",
+        "home_team": "KC",
         "away": {
-          "team": "JAX",
+          "team": "NE",
           "conference": "AFC",
-          "division": "AFC South",
+          "division": "AFC East",
+          "games_tracked": 14,
+          "actual_wins": 7,
+          "actual_losses": 6,
+          "points_for": 291.0,
+          "points_against": 286.0,
+          "vegas_win_total": 9.5,
+          "actual_win_pct": 0.5,
+          "pythagorean_exponent": 2.37,
+          "pythagorean_win_pct": 0.5103,
+          "pythagorean_wins_tracked": 7.14,
+          "pythagorean_wins_17_game_pace": 8.67,
+          "actual_vs_pythagorean": -0.14,
+          "pythagorean_pace_vs_vegas": -0.83,
+          "actual_pace_vs_vegas": -1.0,
+          "expectation_band": "in_line"
+        },
+        "home": {
+          "team": "KC",
+          "conference": "AFC",
+          "division": "AFC West",
           "games_tracked": 14,
           "actual_wins": 9,
           "actual_losses": 4,
-          "points_for": 360.0,
-          "points_against": 223.0,
-          "vegas_win_total": 9.5,
+          "points_for": 318.0,
+          "points_against": 216.0,
+          "vegas_win_total": 10.5,
           "actual_win_pct": 0.6429,
           "pythagorean_exponent": 2.37,
-          "pythagorean_win_pct": 0.7568,
-          "pythagorean_wins_tracked": 10.59,
-          "pythagorean_wins_17_game_pace": 12.87,
-          "actual_vs_pythagorean": -1.59,
-          "pythagorean_pace_vs_vegas": 3.37,
-          "actual_pace_vs_vegas": 1.43,
-          "expectation_band": "underperforming"
-        },
-        "home": {
-          "team": "HOU",
-          "conference": "AFC",
-          "division": "AFC South",
-          "games_tracked": 14,
-          "actual_wins": 5,
-          "actual_losses": 8,
-          "points_for": 314.0,
-          "points_against": 280.0,
-          "vegas_win_total": 9.5,
-          "actual_win_pct": 0.3571,
-          "pythagorean_exponent": 2.37,
-          "pythagorean_win_pct": 0.5675,
-          "pythagorean_wins_tracked": 7.94,
-          "pythagorean_wins_17_game_pace": 9.65,
-          "actual_vs_pythagorean": -2.94,
-          "pythagorean_pace_vs_vegas": 0.15,
-          "actual_pace_vs_vegas": -3.43,
+          "pythagorean_win_pct": 0.7144,
+          "pythagorean_wins_tracked": 10.0,
+          "pythagorean_wins_17_game_pace": 12.14,
+          "actual_vs_pythagorean": -1.0,
+          "pythagorean_pace_vs_vegas": 1.64,
+          "actual_pace_vs_vegas": 0.43,
           "expectation_band": "underperforming"
         },
         "games_tracked_min": 14,
-        "pythagorean_wins_delta": 3.22,
-        "vegas_win_total_delta": 0.0,
-        "pythagorean_vs_vegas_delta": 3.22,
-        "actual_vs_pythagorean_delta": 1.35,
-        "pythagorean_side": "AWAY",
-        "market_expectation_side": "NEUTRAL",
-        "value_gap_side": "AWAY",
+        "pythagorean_wins_delta": -3.47,
+        "vegas_win_total_delta": -1.0,
+        "pythagorean_vs_vegas_delta": -2.47,
+        "actual_vs_pythagorean_delta": 0.86,
+        "pythagorean_side": "HOME",
+        "market_expectation_side": "HOME",
+        "value_gap_side": "HOME",
         "overperformance_side": "AWAY",
         "sample_warning": false
       },
@@ -835,23 +828,23 @@
         "final_total": 0
       },
       "explanation": {
-        "key": "JAX@HOU:update",
+        "key": "NE@KC:lock",
         "season": "2026",
         "season_type": "REG",
         "week": "15",
-        "matchup_key": "JAX@HOU",
-        "away_tla": "JAX",
-        "home_tla": "HOU",
-        "stage": "update",
-        "raw_action": "play",
-        "quality_action": "play",
+        "matchup_key": "NE@KC",
+        "away_tla": "NE",
+        "home_tla": "KC",
+        "stage": "lock",
+        "raw_action": "lean",
+        "quality_action": "watch",
         "quality_gate": "clear",
-        "confidence": "standard",
-        "market": "total",
-        "side": "UNDER",
-        "selector_score": "3.0",
-        "label": "\ud83d\udcca LEAN",
-        "recommendation": "\ud83d\udc40 LEAN: UNDER 40.5",
+        "confidence": "watch",
+        "market": "",
+        "side": "",
+        "selector_score": "1.0",
+        "label": "\ud83c\udfaf WATCH",
+        "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
         "source_health_status": "OK",
         "data_quality_status": "OK",
         "promoted_matches": [],
@@ -860,20 +853,24 @@
         "market_signals": [
           "sharp"
         ],
-        "market_conflicts": [],
-        "market_blockers": [],
+        "market_conflicts": [
+          "team_rating",
+          "injury"
+        ],
+        "market_blockers": [
+          "team-rating conflict"
+        ],
         "alignment": {
-          "pythagorean": "non_side_pick",
-          "market_expectation": "non_side_pick",
-          "value_gap": "non_side_pick",
-          "overperformance": "non_side_pick",
+          "pythagorean": "no_pick",
+          "market_expectation": "no_pick",
+          "value_gap": "no_pick",
+          "overperformance": "no_pick",
           "warps_spread": "no_spread_pick",
           "warps_moneyline": "research_only"
         },
         "reasons": [
-          "Selector isolated total UNDER",
           "Signals: sharp",
-          "WARPS moneyline overlay: AWAY +36.7% EV"
+          "WARPS moneyline overlay: AWAY +109.4% EV"
         ],
         "result": "",
         "margin_to_line": ""
