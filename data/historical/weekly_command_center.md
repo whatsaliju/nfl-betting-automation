@@ -1,9 +1,9 @@
 # Weekly Command Center
 
 - Context: 2026 W15 · live
-- Recommended action: **WATCH**
-- Confidence tier: **C**
-- Reason: No plays cleared, but watchlist spots exist.
+- Recommended action: **PLAY**
+- Confidence tier: **A**
+- Reason: At least one selector play cleared the current command gate.
 
 ## Source Gates
 
@@ -16,29 +16,28 @@
 
 ## Betting Card
 
-- Plays: 0
-- Watch: 5
-- Passes: 11
+- Plays: 1
+- Watch: 3
+- Passes: 12
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
-| NE@KC | watch | total | UNDER | 3.0 |
+| NE@KC | play | total | UNDER | 3.0 |
 | BAL@PIT | watch | n/a | n/a | 2.0 |
 | SEA@PHI | watch | n/a | n/a | 2.0 |
 | DAL@LAR | watch | n/a | n/a | 1.0 |
-| JAX@HOU | watch | n/a | n/a | n/a |
 
 ## Survivor
 
-- Primary: GB vs MIA (78.9%)
-- Safest: GB vs MIA (78.9%)
-- Path pick: GB vs MIA (78.9%)
+- Primary: GB vs MIA (79.2%)
+- Safest: GB vs MIA (79.2%)
+- Path pick: GB vs MIA (79.2%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | GB vs MIA (78.9%) | GB vs MIA (78.9%) | GB vs MIA (78.9%) |
-| 100 | GB vs MIA (78.9%) | GB vs MIA (78.9%) | GB vs MIA (78.9%) |
-| 500 | GB vs MIA (78.9%) | GB vs MIA (78.9%) | GB vs MIA (78.9%) |
+| 25 | GB vs MIA (79.2%) | GB vs MIA (79.2%) | GB vs MIA (79.2%) |
+| 100 | GB vs MIA (79.2%) | GB vs MIA (79.2%) | GB vs MIA (79.2%) |
+| 500 | GB vs MIA (79.2%) | GB vs MIA (79.2%) | GB vs MIA (79.2%) |
 
 ## WARPS Watch
 
