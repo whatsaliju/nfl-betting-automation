@@ -1,9 +1,9 @@
 # Weekly Command Center
 
 - Context: 2026 W15 · live
-- Recommended action: **WATCH**
-- Confidence tier: **C**
-- Reason: No plays cleared, but watchlist spots exist.
+- Recommended action: **PLAY**
+- Confidence tier: **A**
+- Reason: At least one selector play cleared the current command gate.
 
 ## Source Gates
 
@@ -16,15 +16,14 @@
 
 ## Betting Card
 
-- Plays: 0
-- Watch: 6
-- Passes: 10
+- Plays: 1
+- Watch: 4
+- Passes: 11
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
+| JAX@HOU | play | total | UNDER | 3.0 |
 | BAL@PIT | watch | n/a | n/a | 3.0 |
-| JAX@HOU | watch | total | UNDER | 3.0 |
-| NYJ@ARI | watch | n/a | n/a | 3.0 |
 | SEA@PHI | watch | n/a | n/a | 2.0 |
 | DAL@LAR | watch | n/a | n/a | 1.0 |
 | NE@KC | watch | n/a | n/a | 1.0 |
