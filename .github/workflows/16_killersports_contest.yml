@@ -12,6 +12,10 @@ on:
         description: "Week (blank = current)"
         required: false
         default: ""
+      remove:
+        description: "Picks to CLEAR, confirmed by Liju: AWAY@HOME:ats|ou, comma-separated"
+        required: false
+        default: ""
       picks:
         description: "Picks to ENTER, confirmed by Liju: AWAY@HOME:ats:away|home or AWAY@HOME:ou:over|under, comma-separated (blank = read only)"
         required: false
@@ -38,15 +42,16 @@ jobs:
       - name: Install Playwright
         run: pip install playwright==1.47.0
       - name: Enter confirmed picks
-        if: ${{ github.event.inputs.picks != '' }}
+        if: ${{ github.event.inputs.picks != '' || github.event.inputs.remove != '' }}
         env:
           KILLERSPORTS_USER: ${{ secrets.KILLERSPORTS_USER }}
           KILLERSPORTS_PASS: ${{ secrets.KILLERSPORTS_PASS }}
           PICKS: ${{ github.event.inputs.picks }}
+          REMOVE: ${{ github.event.inputs.remove }}
           WEEK_IN: ${{ github.event.inputs.week }}
         run: |
           WEEK=${WEEK_IN:-$(python scripts/resolve_week.py --no-network | sed -n 's/^week=//p')}
-          python scripts/killersports_submit.py --week "$WEEK" --picks "$PICKS"
+          python scripts/killersports_submit.py --week "$WEEK" --picks "$PICKS" --remove "$REMOVE"
       - name: Read contest lines & standings
         env:
           KILLERSPORTS_USER: ${{ secrets.KILLERSPORTS_USER }}
