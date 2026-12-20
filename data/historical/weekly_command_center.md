@@ -17,12 +17,13 @@
 ## Betting Card
 
 - Plays: 0
-- Watch: 5
-- Passes: 11
+- Watch: 6
+- Passes: 10
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
 | BAL@PIT | watch | n/a | n/a | 3.0 |
+| JAX@HOU | watch | total | UNDER | 3.0 |
 | NYJ@ARI | watch | n/a | n/a | 3.0 |
 | SEA@PHI | watch | n/a | n/a | 2.0 |
 | DAL@LAR | watch | n/a | n/a | 1.0 |
