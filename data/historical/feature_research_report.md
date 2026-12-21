@@ -39,9 +39,9 @@
 - non_side_pick: 5 games
 
 ### overperformance_pick_alignment
-- aligned: 4 games
+- aligned: 3 games
 - conflict: 3 games
-- neutral: 1 games
+- neutral: 2 games
 - no_pick: 212 games
 - non_side_pick: 5 games
 

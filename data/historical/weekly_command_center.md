@@ -29,23 +29,23 @@
 
 ## Survivor
 
-- Primary: GB vs MIA (79.2%)
-- Safest: GB vs MIA (79.2%)
-- Path pick: GB vs MIA (79.2%)
+- Primary: KC vs NE (72.4%)
+- Safest: KC vs NE (72.4%)
+- Path pick: KC vs NE (72.4%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | GB vs MIA (79.2%) | GB vs MIA (79.2%) | GB vs MIA (79.2%) |
-| 100 | GB vs MIA (79.2%) | GB vs MIA (79.2%) | GB vs MIA (79.2%) |
-| 500 | GB vs MIA (79.2%) | GB vs MIA (79.2%) | GB vs MIA (79.2%) |
+| 25 | KC vs NE (72.4%) | KC vs NE (72.4%) | KC vs NE (72.4%) |
+| 100 | KC vs NE (72.4%) | KC vs NE (72.4%) | KC vs NE (72.4%) |
+| 500 | KC vs NE (72.4%) | KC vs NE (72.4%) | KC vs NE (72.4%) |
 
 ## WARPS Watch
 
 | Team | Game | Win Prob | Fair ML |
 |---|---|---:|---|
-| GB | vs MIA | 69.1% | -224 |
-| SEA | @ PHI | 67.0% | -203 |
-| LAR | vs DAL | 65.7% | -191 |
-| TB | vs NO | 63.4% | -173 |
-| SF | @ LAC | 63.0% | -170 |
+| GB | vs MIA | 71.2% | -247 |
+| SEA | @ PHI | 67.3% | -206 |
+| LAR | vs DAL | 66.4% | -198 |
+| SF | @ LAC | 63.4% | -173 |
 | KC | vs NE | 62.7% | -168 |
+| TB | vs NO | 61.5% | -160 |
