@@ -9,9 +9,9 @@
     "game_time": "Mon 12/21, 8:15 PM ET",
     "classification": "\ud83d\udcca LEAN",
     "classification_label": "SLIGHT EDGE",
-    "signal_classification": "\ud83d\udcca LEAN",
-    "signal_classification_label": "SLIGHT EDGE",
-    "signal_tier_score": 5,
+    "signal_classification": "\ud83c\udfaf TARGETED PLAY",
+    "signal_classification_label": "SOLID EDGE",
+    "signal_tier_score": 10,
     "recommendation": "\ud83d\udc40 LEAN: UNDER 37",
     "pick_metadata": {
       "market": "total",
@@ -49,17 +49,25 @@
               },
               {
                 "reason": "capped at the highest possible spread score (5)",
-                "delta": -2.5
+                "delta": -1.5
               }
             ],
             "cleared_threshold": false,
             "requires_sharp_edge": true,
-            "has_sharp_edge": false,
+            "has_sharp_edge": true,
             "blocked": true,
             "blockers": [
               "team-rating conflict"
             ],
-            "signals": [],
+            "signals": [
+              {
+                "source": "sharp",
+                "side": "HOME",
+                "score": -1,
+                "impact": 1,
+                "status": "aligned"
+              }
+            ],
             "conflicts": [
               {
                 "source": "team_rating",
@@ -76,6 +84,7 @@
               }
             ],
             "reasons": [
+              "sharp spread edge",
               "team-rating edge conflicts",
               "injury context conflicts"
             ]
@@ -144,17 +153,25 @@
             },
             {
               "reason": "capped at the highest possible spread score (5)",
-              "delta": -2.5
+              "delta": -1.5
             }
           ],
           "cleared_threshold": false,
           "requires_sharp_edge": true,
-          "has_sharp_edge": false,
+          "has_sharp_edge": true,
           "blocked": true,
           "blockers": [
             "team-rating conflict"
           ],
-          "signals": [],
+          "signals": [
+            {
+              "source": "sharp",
+              "side": "HOME",
+              "score": -1,
+              "impact": 1,
+              "status": "aligned"
+            }
+          ],
           "conflicts": [
             {
               "source": "team_rating",
@@ -171,6 +188,7 @@
             }
           ],
           "reasons": [
+            "sharp spread edge",
             "team-rating edge conflicts",
             "injury context conflicts"
           ]
@@ -213,34 +231,34 @@
     },
     "model_version": "2026.9",
     "tier_score": 5,
-    "total_score": 6.1,
-    "confidence": 6.1,
+    "total_score": 7.6,
+    "confidence": 7.6,
     "sharp_analysis": {
       "spread": {
-        "differential": -4.0,
-        "score": 0,
+        "differential": -6.0,
+        "score": -1,
         "direction": "HOME",
-        "bets_pct": 49.0,
-        "money_pct": 45.0,
+        "bets_pct": 47.0,
+        "money_pct": 41.0,
         "line": "+10.5 (-109) | -10.5 (-110)",
-        "description": "HOME (-4.0% edge)"
+        "description": "HOME (-6.0% edge)"
       },
       "total": {
-        "differential": -22.0,
+        "differential": -23.0,
         "score": -3,
         "direction": "UNDER",
         "bets_pct": 80.0,
-        "money_pct": 58.0,
-        "line": "o37 (-110) | u37 (-108)",
-        "description": "UNDER (-22.0% edge)"
+        "money_pct": 57.0,
+        "line": "o37 (-110) | u37 (-110)",
+        "description": "UNDER (-23.0% edge)"
       },
       "moneyline": {
         "differential": 6.0,
         "score": 1,
         "direction": "AWAY",
-        "bets_pct": 4.0,
-        "money_pct": 10.0,
-        "line": "+458 | -625",
+        "bets_pct": 5.0,
+        "money_pct": 11.0,
+        "line": "+455 | -625",
         "description": "AWAY (+6.0% edge)"
       }
     },
@@ -297,8 +315,10 @@
     },
     "game_theory_analysis": {
       "score": 0,
-      "factors": [],
-      "description": "Standard market dynamics"
+      "factors": [
+        "Market mispricing possible (-6.0% edge)"
+      ],
+      "description": "Market mispricing possible (-6.0% edge)"
     },
     "schedule_analysis": {
       "score": -2,
@@ -309,7 +329,7 @@
     },
     "sharp_stories": [
       "\u26a0\ufe0f DIVERGENCE: Sharps on home team but UNDER - expect defensive grind",
-      "\u26a0\ufe0f SHARP CONFLICT: -22.0% sharp money on UNDER"
+      "\u26a0\ufe0f SHARP CONFLICT: -23.0% sharp money on UNDER"
     ],
     "season_type": "REG",
     "data_quality": {
@@ -346,7 +366,7 @@
         "action_injuries": {
           "name": "action_injuries",
           "path": "data/action_injuries_2026-12-20_.csv",
-          "rows": 104,
+          "rows": 103,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
@@ -385,7 +405,7 @@
     "home": "Houston Texans",
     "away_tla": "JAX",
     "home_tla": "HOU",
-    "game_time": "Sun 12/20, 1:00 PM ET",
+    "game_time": "Final",
     "classification": "\u26a0\ufe0f PASS",
     "classification_label": "PASS",
     "signal_classification": "\u26a0\ufe0f LANDMINE",
@@ -464,7 +484,7 @@
         "direction": "HOME",
         "bets_pct": 40.0,
         "money_pct": 36.0,
-        "line": "+144 | -172",
+        "line": "+168 | -205",
         "description": "HOME (-4.0% edge)"
       }
     },
@@ -563,7 +583,7 @@
         "action_injuries": {
           "name": "action_injuries",
           "path": "data/action_injuries_2026-12-20_.csv",
-          "rows": 104,
+          "rows": 103,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
@@ -658,31 +678,31 @@
     "confidence": 4.2,
     "sharp_analysis": {
       "spread": {
-        "differential": -3.0,
+        "differential": 2.0,
         "score": 0,
-        "direction": "HOME",
-        "bets_pct": 79.0,
-        "money_pct": 76.0,
-        "line": "+3.5 (-110) | -3.5 (-110)",
-        "description": "HOME (-3.0% edge)"
+        "direction": "AWAY",
+        "bets_pct": 77.0,
+        "money_pct": 79.0,
+        "line": "+3.5 (-108) | -3.5 (-111)",
+        "description": "AWAY (+2.0% edge)"
       },
       "total": {
-        "differential": 0.0,
+        "differential": 2.0,
         "score": 0,
-        "direction": "NEUTRAL",
+        "direction": "OVER",
         "bets_pct": 72.0,
-        "money_pct": 72.0,
-        "line": "o45.5 (-114) | u45.5 (-108)",
-        "description": "NEUTRAL (+0.0% edge)"
+        "money_pct": 74.0,
+        "line": "o46.5 (-110) | u46.5 (-110)",
+        "description": "OVER (+2.0% edge)"
       },
       "moneyline": {
-        "differential": 35.0,
+        "differential": 50.0,
         "score": 3,
         "direction": "AWAY",
         "bets_pct": 37.0,
-        "money_pct": 72.0,
-        "line": "+160 | -190",
-        "description": "AWAY (+35.0% edge)"
+        "money_pct": 87.0,
+        "line": "+162 | -194",
+        "description": "AWAY (+50.0% edge)"
       }
     },
     "weather_analysis": {
@@ -742,7 +762,7 @@
       "description": "HOME rest advantage (+3 days)"
     },
     "sharp_stories": [
-      "Sharp action relatively balanced across markets"
+      "\ud83d\udcc8 DIVERGENCE: Sharps on away team + OVER - expect shootout with road team prevailing"
     ],
     "season_type": "REG",
     "data_quality": {
@@ -779,7 +799,7 @@
         "action_injuries": {
           "name": "action_injuries",
           "path": "data/action_injuries_2026-12-20_.csv",
-          "rows": 104,
+          "rows": 103,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
@@ -818,7 +838,7 @@
     "home": "Washington Commanders",
     "away_tla": "ATL",
     "home_tla": "WAS",
-    "game_time": "Sun 12/20, 1:00 PM ET",
+    "game_time": "Final",
     "classification": "\u26a0\ufe0f PASS",
     "classification_label": "PASS",
     "signal_classification": "\u26a0\ufe0f LANDMINE",
@@ -874,13 +894,13 @@
     "confidence": 3.2,
     "sharp_analysis": {
       "spread": {
-        "differential": 0.0,
+        "differential": 2.0,
         "score": 0,
-        "direction": "NEUTRAL",
-        "bets_pct": 0.0,
-        "money_pct": 0.0,
-        "line": "+5.5 (-112) | -5.5 (-110)",
-        "description": "NEUTRAL (+0.0% edge)"
+        "direction": "AWAY",
+        "bets_pct": 29.0,
+        "money_pct": 31.0,
+        "line": "+5.5 (-110) | -5.5 (-109)",
+        "description": "AWAY (+2.0% edge)"
       },
       "total": {
         "differential": 10.0,
@@ -897,7 +917,7 @@
         "direction": "HOME",
         "bets_pct": 5.0,
         "money_pct": 4.0,
-        "line": "+225 | -275",
+        "line": "+222 | -275",
         "description": "HOME (-1.0% edge)"
       }
     },
@@ -951,10 +971,8 @@
     },
     "game_theory_analysis": {
       "score": 0,
-      "factors": [
-        "Extreme public sentiment (0% on one side)"
-      ],
-      "description": "Extreme public sentiment (0% on one side)"
+      "factors": [],
+      "description": "Standard market dynamics"
     },
     "schedule_analysis": {
       "score": 0,
@@ -964,7 +982,7 @@
       "description": "Neutral schedule situation (standard rest)"
     },
     "sharp_stories": [
-      "Sharp action relatively balanced across markets"
+      "\ud83d\udcc8 DIVERGENCE: Sharps on away team + OVER - expect shootout with road team prevailing"
     ],
     "season_type": "REG",
     "data_quality": {
@@ -1001,7 +1019,7 @@
         "action_injuries": {
           "name": "action_injuries",
           "path": "data/action_injuries_2026-12-20_.csv",
-          "rows": 104,
+          "rows": 103,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
@@ -1040,7 +1058,7 @@
     "home": "Green Bay Packers",
     "away_tla": "MIA",
     "home_tla": "GB",
-    "game_time": "Sun 12/20, 1:00 PM ET",
+    "game_time": "Final",
     "classification": "\u26a0\ufe0f PASS",
     "classification_label": "PASS",
     "signal_classification": "\u26a0\ufe0f LANDMINE",
@@ -1101,17 +1119,17 @@
         "direction": "AWAY",
         "bets_pct": 18.0,
         "money_pct": 23.0,
-        "line": "+13.5 (-107) | -13.5 (-110)",
+        "line": "+14 (-110) | -14 (-108)",
         "description": "AWAY (+5.0% edge)"
       },
       "total": {
-        "differential": 0.0,
-        "score": 0,
-        "direction": "NEUTRAL",
-        "bets_pct": 0.0,
-        "money_pct": 0.0,
-        "line": "o45.5 (+100) | u45.5 (-124)",
-        "description": "NEUTRAL (+0.0% edge)"
+        "differential": 10.0,
+        "score": 2,
+        "direction": "OVER",
+        "bets_pct": 78.0,
+        "money_pct": 88.0,
+        "line": "o45.5 (-104) | u45.5 (-116)",
+        "description": "OVER (+10.0% edge)"
       },
       "moneyline": {
         "differential": 5.0,
@@ -1119,7 +1137,7 @@
         "direction": "AWAY",
         "bets_pct": 2.0,
         "money_pct": 7.0,
-        "line": "+740 | -1200",
+        "line": "+712 | -1050",
         "description": "AWAY (+5.0% edge)"
       }
     },
@@ -1159,18 +1177,18 @@
     "situational_analysis": {
       "score": -2,
       "factors": [
-        "Double-digit spread (13.5) - blowout risk",
+        "Large spread (14.0) - potential cupcake game",
         "Late season - motivation concerns"
       ],
-      "description": "Double-digit spread (13.5) - blowout risk, Late season - motivation concerns"
+      "description": "Large spread (14.0) - potential cupcake game, Late season - motivation concerns"
     },
     "statistical_analysis": {
       "score": 1,
       "factors": [
-        "Modest current-season edge on away (1.8 pts; projected home margin +11.7)",
+        "Modest current-season edge on away (2.3 pts; projected home margin +11.7)",
         "Ratings: MIA -10.2, GB +0.1 (season 2026, REG pre-Week 15)"
       ],
-      "description": "Modest current-season edge on away (1.8 pts; projected home margin +11.7)"
+      "description": "Modest current-season edge on away (2.3 pts; projected home margin +11.7)"
     },
     "game_theory_analysis": {
       "score": 0,
@@ -1188,7 +1206,8 @@
       "description": "Neutral schedule situation (standard rest)"
     },
     "sharp_stories": [
-      "\ud83c\udfaf SHARP CONSENSUS: Full alignment on away team across markets"
+      "\ud83c\udfaf SHARP CONSENSUS: Full alignment on away team across markets",
+      "\ud83d\udcc8 DIVERGENCE: Sharps on away team + OVER - expect shootout with road team prevailing"
     ],
     "season_type": "REG",
     "data_quality": {
@@ -1225,7 +1244,7 @@
         "action_injuries": {
           "name": "action_injuries",
           "path": "data/action_injuries_2026-12-20_.csv",
-          "rows": 104,
+          "rows": 103,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
@@ -1264,7 +1283,7 @@
     "home": "New York Giants",
     "away_tla": "CLE",
     "home_tla": "NYG",
-    "game_time": "Sun 12/20, 1:00 PM ET",
+    "game_time": "Final",
     "classification": "\u26a0\ufe0f PASS",
     "classification_label": "PASS",
     "signal_classification": "\u26a0\ufe0f LANDMINE",
@@ -1334,7 +1353,7 @@
         "direction": "UNDER",
         "bets_pct": 78.0,
         "money_pct": 77.0,
-        "line": "o40.5 (-112) | u40.5 (-108)",
+        "line": "o40.5 (-111) | u40.5 (-108)",
         "description": "UNDER (-1.0% edge)"
       },
       "moneyline": {
@@ -1343,7 +1362,7 @@
         "direction": "HOME",
         "bets_pct": 46.0,
         "money_pct": 45.0,
-        "line": "+116 | -142",
+        "line": "+122 | -144",
         "description": "HOME (-1.0% edge)"
       }
     },
@@ -1437,7 +1456,7 @@
         "action_injuries": {
           "name": "action_injuries",
           "path": "data/action_injuries_2026-12-20_.csv",
-          "rows": 104,
+          "rows": 103,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
@@ -1476,7 +1495,7 @@
     "home": "Tennessee Titans",
     "away_tla": "IND",
     "home_tla": "TEN",
-    "game_time": "Sun 12/20, 1:00 PM ET",
+    "game_time": "Final",
     "classification": "\u26a0\ufe0f PASS",
     "classification_label": "PASS",
     "signal_classification": "\u26a0\ufe0f LANDMINE",
@@ -1541,22 +1560,22 @@
         "description": "HOME (-1.0% edge)"
       },
       "total": {
-        "differential": 0.0,
+        "differential": 1.0,
         "score": 0,
-        "direction": "NEUTRAL",
-        "bets_pct": 0.0,
-        "money_pct": 0.0,
+        "direction": "OVER",
+        "bets_pct": 75.0,
+        "money_pct": 76.0,
         "line": "o47.5 (-109) | u47.5 (-112)",
-        "description": "NEUTRAL (+0.0% edge)"
+        "description": "OVER (+1.0% edge)"
       },
       "moneyline": {
-        "differential": 0.0,
+        "differential": 3.0,
         "score": 0,
-        "direction": "NEUTRAL",
-        "bets_pct": 0.0,
-        "money_pct": 0.0,
-        "line": "+117 | -142",
-        "description": "NEUTRAL (+0.0% edge)"
+        "direction": "AWAY",
+        "bets_pct": 55.0,
+        "money_pct": 58.0,
+        "line": "+113 | -134",
+        "description": "AWAY (+3.0% edge)"
       }
     },
     "weather_analysis": {
@@ -1649,7 +1668,7 @@
         "action_injuries": {
           "name": "action_injuries",
           "path": "data/action_injuries_2026-12-20_.csv",
-          "rows": 104,
+          "rows": 103,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
@@ -1744,31 +1763,31 @@
     "confidence": 2.4,
     "sharp_analysis": {
       "spread": {
-        "differential": 2.0,
+        "differential": 0.0,
         "score": 0,
-        "direction": "AWAY",
-        "bets_pct": 53.0,
-        "money_pct": 55.0,
-        "line": "-4.5 (-108) | +4.5 (-111)",
-        "description": "AWAY (+2.0% edge)"
+        "direction": "NEUTRAL",
+        "bets_pct": 0.0,
+        "money_pct": 0.0,
+        "line": "-4.5 (-107) | +4.5 (-111)",
+        "description": "NEUTRAL (+0.0% edge)"
       },
       "total": {
-        "differential": 6.0,
-        "score": 1,
+        "differential": 10.0,
+        "score": 2,
         "direction": "OVER",
-        "bets_pct": 75.0,
-        "money_pct": 81.0,
-        "line": "o43.5 (-103) | u43.5 (-116)",
-        "description": "OVER (+6.0% edge)"
+        "bets_pct": 74.0,
+        "money_pct": 84.0,
+        "line": "o43.5 (-104) | u43.5 (-116)",
+        "description": "OVER (+10.0% edge)"
       },
       "moneyline": {
-        "differential": -1.0,
+        "differential": 3.0,
         "score": 0,
-        "direction": "HOME",
+        "direction": "AWAY",
         "bets_pct": 83.0,
-        "money_pct": 82.0,
-        "line": "-225 | +182",
-        "description": "HOME (-1.0% edge)"
+        "money_pct": 86.0,
+        "line": "-221 | +180",
+        "description": "AWAY (+3.0% edge)"
       }
     },
     "weather_analysis": {
@@ -1815,8 +1834,10 @@
     },
     "game_theory_analysis": {
       "score": 0,
-      "factors": [],
-      "description": "Standard market dynamics"
+      "factors": [
+        "Extreme public sentiment (0% on one side)"
+      ],
+      "description": "Extreme public sentiment (0% on one side)"
     },
     "schedule_analysis": {
       "score": 2,
@@ -1826,7 +1847,7 @@
       "description": "HOME rest advantage (+7 days)"
     },
     "sharp_stories": [
-      "\ud83d\udcc8 DIVERGENCE: Sharps on away team + OVER - expect shootout with road team prevailing"
+      "Sharp action relatively balanced across markets"
     ],
     "season_type": "REG",
     "data_quality": {
@@ -1863,7 +1884,224 @@
         "action_injuries": {
           "name": "action_injuries",
           "path": "data/action_injuries_2026-12-20_.csv",
-          "rows": 104,
+          "rows": 103,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-20"
+        },
+        "action_weather": {
+          "name": "action_weather",
+          "path": "data/action_weather_2026-12-20_.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-20"
+        },
+        "rotowire": {
+          "name": "rotowire",
+          "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+          "rows": 4,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-01-18",
+          "fetched_date": "2026-01-18"
+        }
+      },
+      "warnings": [],
+      "critical_warnings": [],
+      "degraded_sources": [],
+      "unsafe_sources": []
+    }
+  },
+  {
+    "matchup": "Denver Broncos @ Las Vegas Raiders",
+    "matchup_key": "DEN@LV",
+    "away": "Denver Broncos",
+    "home": "Las Vegas Raiders",
+    "away_tla": "DEN",
+    "home_tla": "LV",
+    "game_time": "Sun 12/20, 4:25 PM ET",
+    "classification": "\u26a0\ufe0f PASS",
+    "classification_label": "PASS",
+    "signal_classification": "\u26a0\ufe0f LANDMINE",
+    "signal_classification_label": "PASS",
+    "signal_tier_score": 3,
+    "recommendation": "\u26a0\ufe0f PASS: Mixed signals, no clear edge identified",
+    "pick_metadata": {
+      "market": "none",
+      "reason": "landmine classification",
+      "spread_score": null,
+      "total_score": null,
+      "signal_classification": null,
+      "trace": {
+        "selector_version": "2026.9",
+        "market_candidates": {
+          "spread": {},
+          "total": {}
+        },
+        "final_decision": {
+          "market": "none",
+          "side": null,
+          "reason": "signal classification was LANDMINE"
+        },
+        "source_policy": {
+          "status": "OK",
+          "blocked": false,
+          "unsafe_sources": [],
+          "critical_warnings": []
+        }
+      }
+    },
+    "recommendation_trace": {
+      "selector_version": "2026.9",
+      "market_candidates": {
+        "spread": {},
+        "total": {}
+      },
+      "final_decision": {
+        "market": "none",
+        "side": null,
+        "reason": "signal classification was LANDMINE"
+      },
+      "source_policy": {
+        "status": "OK",
+        "blocked": false,
+        "unsafe_sources": [],
+        "critical_warnings": []
+      }
+    },
+    "model_version": "2026.9",
+    "tier_score": 3,
+    "total_score": 2.3,
+    "confidence": 2.3,
+    "sharp_analysis": {
+      "spread": {
+        "differential": -7.0,
+        "score": -1,
+        "direction": "HOME",
+        "bets_pct": 73.0,
+        "money_pct": 66.0,
+        "line": "-6.5 (-114) | +6.5 (-103)",
+        "description": "HOME (-7.0% edge)"
+      },
+      "total": {
+        "differential": 0.0,
+        "score": 0,
+        "direction": "NEUTRAL",
+        "bets_pct": 0.0,
+        "money_pct": 0.0,
+        "line": "o44.5 (-112) | u44.5 (-109)",
+        "description": "NEUTRAL (+0.0% edge)"
+      },
+      "moneyline": {
+        "differential": 0.0,
+        "score": 0,
+        "direction": "NEUTRAL",
+        "bets_pct": 0.0,
+        "money_pct": 0.0,
+        "line": "-245 | +195",
+        "description": "NEUTRAL (+0.0% edge)"
+      }
+    },
+    "weather_analysis": {
+      "score": 0,
+      "factors": [
+        "Dome"
+      ],
+      "description": "Dome - no weather impact"
+    },
+    "referee_analysis": {
+      "ats_pct": 56.2,
+      "ou_pct": 46.7,
+      "ats_score": 2,
+      "ou_score": 0,
+      "ats_tendency": "STRONG FAVORITE COVERAGE",
+      "ou_tendency": "NEUTRAL TOTAL",
+      "referee": "Bill Vinovich",
+      "factors": []
+    },
+    "injury_analysis": {
+      "away_injuries": [],
+      "home_injuries": [],
+      "away_impact": 0,
+      "home_impact": 0,
+      "score": 0,
+      "edge": "NO EDGE",
+      "description": "Found 0 high-impact injuries",
+      "factors": []
+    },
+    "situational_analysis": {
+      "score": -1,
+      "factors": [
+        "Late season - motivation concerns"
+      ],
+      "description": "Late season - motivation concerns"
+    },
+    "statistical_analysis": {
+      "score": 1,
+      "factors": [
+        "Modest current-season edge on away (1.5 pts; projected home margin -8.0)",
+        "Ratings: DEN +3.4, LV -6.1 (season 2026, REG pre-Week 15)"
+      ],
+      "description": "Modest current-season edge on away (1.5 pts; projected home margin -8.0)"
+    },
+    "game_theory_analysis": {
+      "score": 0,
+      "factors": [
+        "Market mispricing possible (-7.0% edge)",
+        "High contrarian value (fade the public)"
+      ],
+      "description": "Market mispricing possible (-7.0% edge), High contrarian value (fade the public)"
+    },
+    "schedule_analysis": {
+      "score": 0,
+      "factors": [
+        "Neutral schedule situation (standard rest)"
+      ],
+      "description": "Neutral schedule situation (standard rest)"
+    },
+    "sharp_stories": [
+      "Sharp action relatively balanced across markets"
+    ],
+    "season_type": "REG",
+    "data_quality": {
+      "status": "OK",
+      "target_date": "",
+      "sources": {
+        "queries": {
+          "name": "queries",
+          "path": "data/week15/week15_queries.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "file_week": 15
+        },
+        "referee_trends": {
+          "name": "referee_trends",
+          "path": "data/historical/sdql_results.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": []
+        },
+        "action_markets": {
+          "name": "action_markets",
+          "path": "data/action_all_markets_2026-12-20_.csv",
+          "rows": 48,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-20",
+          "fetched_date": "2026-12-20"
+        },
+        "action_injuries": {
+          "name": "action_injuries",
+          "path": "data/action_injuries_2026-12-20_.csv",
+          "rows": 103,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
@@ -2077,7 +2315,7 @@
         "action_injuries": {
           "name": "action_injuries",
           "path": "data/action_injuries_2026-12-20_.csv",
-          "rows": 104,
+          "rows": 103,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
@@ -2116,7 +2354,7 @@
     "home": "Tampa Bay Buccaneers",
     "away_tla": "NO",
     "home_tla": "TB",
-    "game_time": "Sun 12/20, 1:00 PM ET",
+    "game_time": "Final",
     "classification": "\u26a0\ufe0f PASS",
     "classification_label": "PASS",
     "signal_classification": "\u26a0\ufe0f LANDMINE",
@@ -2177,17 +2415,17 @@
         "direction": "NEUTRAL",
         "bets_pct": 38.0,
         "money_pct": 38.0,
-        "line": "+6.5 (-108) | -6.5 (-112)",
+        "line": "+6.5 (-108) | -6.5 (-111)",
         "description": "NEUTRAL (+0.0% edge)"
       },
       "total": {
-        "differential": 0.0,
+        "differential": 2.0,
         "score": 0,
-        "direction": "NEUTRAL",
-        "bets_pct": 0.0,
-        "money_pct": 0.0,
-        "line": "o43.5 (-106) | u43.5 (-114)",
-        "description": "NEUTRAL (+0.0% edge)"
+        "direction": "OVER",
+        "bets_pct": 80.0,
+        "money_pct": 82.0,
+        "line": "o43.5 (-107) | u43.5 (-114)",
+        "description": "OVER (+2.0% edge)"
       },
       "moneyline": {
         "differential": 3.0,
@@ -2195,7 +2433,7 @@
         "direction": "AWAY",
         "bets_pct": 5.0,
         "money_pct": 8.0,
-        "line": "+257 | -330",
+        "line": "+241 | -295",
         "description": "AWAY (+3.0% edge)"
       }
     },
@@ -2286,7 +2524,7 @@
         "action_injuries": {
           "name": "action_injuries",
           "path": "data/action_injuries_2026-12-20_.csv",
-          "rows": 104,
+          "rows": 103,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
@@ -2325,7 +2563,7 @@
     "home": "Carolina Panthers",
     "away_tla": "CIN",
     "home_tla": "CAR",
-    "game_time": "Sun 12/20, 1:00 PM ET",
+    "game_time": "Final",
     "classification": "\u26a0\ufe0f PASS",
     "classification_label": "PASS",
     "signal_classification": "\u26a0\ufe0f LANDMINE",
@@ -2386,7 +2624,7 @@
         "direction": "NEUTRAL",
         "bets_pct": 67.0,
         "money_pct": 67.0,
-        "line": "-3.5 (-106) | +3.5 (-114)",
+        "line": "-3.5 (-106) | +3.5 (-113)",
         "description": "NEUTRAL (+0.0% edge)"
       },
       "total": {
@@ -2404,7 +2642,7 @@
         "direction": "HOME",
         "bets_pct": 90.0,
         "money_pct": 70.0,
-        "line": "-168 | +141",
+        "line": "-212 | +176",
         "description": "HOME (-20.0% edge)"
       }
     },
@@ -2498,223 +2736,7 @@
         "action_injuries": {
           "name": "action_injuries",
           "path": "data/action_injuries_2026-12-20_.csv",
-          "rows": 104,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-20"
-        },
-        "action_weather": {
-          "name": "action_weather",
-          "path": "data/action_weather_2026-12-20_.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-20"
-        },
-        "rotowire": {
-          "name": "rotowire",
-          "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
-          "rows": 4,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-01-18",
-          "fetched_date": "2026-01-18"
-        }
-      },
-      "warnings": [],
-      "critical_warnings": [],
-      "degraded_sources": [],
-      "unsafe_sources": []
-    }
-  },
-  {
-    "matchup": "Denver Broncos @ Las Vegas Raiders",
-    "matchup_key": "DEN@LV",
-    "away": "Denver Broncos",
-    "home": "Las Vegas Raiders",
-    "away_tla": "DEN",
-    "home_tla": "LV",
-    "game_time": "Sun 12/20, 4:25 PM ET",
-    "classification": "\u26a0\ufe0f PASS",
-    "classification_label": "PASS",
-    "signal_classification": "\u26a0\ufe0f LANDMINE",
-    "signal_classification_label": "PASS",
-    "signal_tier_score": 3,
-    "recommendation": "\u26a0\ufe0f PASS: Mixed signals, no clear edge identified",
-    "pick_metadata": {
-      "market": "none",
-      "reason": "landmine classification",
-      "spread_score": null,
-      "total_score": null,
-      "signal_classification": null,
-      "trace": {
-        "selector_version": "2026.9",
-        "market_candidates": {
-          "spread": {},
-          "total": {}
-        },
-        "final_decision": {
-          "market": "none",
-          "side": null,
-          "reason": "signal classification was LANDMINE"
-        },
-        "source_policy": {
-          "status": "OK",
-          "blocked": false,
-          "unsafe_sources": [],
-          "critical_warnings": []
-        }
-      }
-    },
-    "recommendation_trace": {
-      "selector_version": "2026.9",
-      "market_candidates": {
-        "spread": {},
-        "total": {}
-      },
-      "final_decision": {
-        "market": "none",
-        "side": null,
-        "reason": "signal classification was LANDMINE"
-      },
-      "source_policy": {
-        "status": "OK",
-        "blocked": false,
-        "unsafe_sources": [],
-        "critical_warnings": []
-      }
-    },
-    "model_version": "2026.9",
-    "tier_score": 3,
-    "total_score": 0.8,
-    "confidence": 0.8,
-    "sharp_analysis": {
-      "spread": {
-        "differential": 1.0,
-        "score": 0,
-        "direction": "AWAY",
-        "bets_pct": 73.0,
-        "money_pct": 74.0,
-        "line": "-6.5 (-113) | +6.5 (-105)",
-        "description": "AWAY (+1.0% edge)"
-      },
-      "total": {
-        "differential": 1.0,
-        "score": 0,
-        "direction": "OVER",
-        "bets_pct": 75.0,
-        "money_pct": 76.0,
-        "line": "o44.5 (-108) | u44.5 (-114)",
-        "description": "OVER (+1.0% edge)"
-      },
-      "moneyline": {
-        "differential": 1.0,
-        "score": 0,
-        "direction": "AWAY",
-        "bets_pct": 97.0,
-        "money_pct": 98.0,
-        "line": "-300 | +240",
-        "description": "AWAY (+1.0% edge)"
-      }
-    },
-    "weather_analysis": {
-      "score": 0,
-      "factors": [
-        "Dome"
-      ],
-      "description": "Dome - no weather impact"
-    },
-    "referee_analysis": {
-      "ats_pct": 56.2,
-      "ou_pct": 46.7,
-      "ats_score": 2,
-      "ou_score": 0,
-      "ats_tendency": "STRONG FAVORITE COVERAGE",
-      "ou_tendency": "NEUTRAL TOTAL",
-      "referee": "Bill Vinovich",
-      "factors": []
-    },
-    "injury_analysis": {
-      "away_injuries": [],
-      "home_injuries": [],
-      "away_impact": 0,
-      "home_impact": 0,
-      "score": 0,
-      "edge": "NO EDGE",
-      "description": "Found 0 high-impact injuries",
-      "factors": []
-    },
-    "situational_analysis": {
-      "score": -1,
-      "factors": [
-        "Late season - motivation concerns"
-      ],
-      "description": "Late season - motivation concerns"
-    },
-    "statistical_analysis": {
-      "score": 1,
-      "factors": [
-        "Modest current-season edge on away (1.5 pts; projected home margin -8.0)",
-        "Ratings: DEN +3.4, LV -6.1 (season 2026, REG pre-Week 15)"
-      ],
-      "description": "Modest current-season edge on away (1.5 pts; projected home margin -8.0)"
-    },
-    "game_theory_analysis": {
-      "score": 0,
-      "factors": [
-        "High contrarian value (fade the public)"
-      ],
-      "description": "High contrarian value (fade the public)"
-    },
-    "schedule_analysis": {
-      "score": 0,
-      "factors": [
-        "Neutral schedule situation (standard rest)"
-      ],
-      "description": "Neutral schedule situation (standard rest)"
-    },
-    "sharp_stories": [
-      "\ud83d\udcc8 DIVERGENCE: Sharps on away team + OVER - expect shootout with road team prevailing"
-    ],
-    "season_type": "REG",
-    "data_quality": {
-      "status": "OK",
-      "target_date": "",
-      "sources": {
-        "queries": {
-          "name": "queries",
-          "path": "data/week15/week15_queries.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "file_week": 15
-        },
-        "referee_trends": {
-          "name": "referee_trends",
-          "path": "data/historical/sdql_results.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": []
-        },
-        "action_markets": {
-          "name": "action_markets",
-          "path": "data/action_all_markets_2026-12-20_.csv",
-          "rows": 48,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-20",
-          "fetched_date": "2026-12-20"
-        },
-        "action_injuries": {
-          "name": "action_injuries",
-          "path": "data/action_injuries_2026-12-20_.csv",
-          "rows": 104,
+          "rows": 103,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
@@ -2753,7 +2775,7 @@
     "home": "Pittsburgh Steelers",
     "away_tla": "BAL",
     "home_tla": "PIT",
-    "game_time": "Sun 12/20, 1:00 PM ET",
+    "game_time": "Final",
     "classification": "\ud83c\udfaf WATCH",
     "classification_label": "STRONG SIGNAL \u2014 NO MARKET",
     "signal_classification": "\ud83c\udfaf TARGETED PLAY",
@@ -2960,7 +2982,7 @@
         "direction": "HOME",
         "bets_pct": 21.0,
         "money_pct": 20.0,
-        "line": "+122 | -146",
+        "line": "+120 | -142",
         "description": "HOME (-1.0% edge)"
       }
     },
@@ -3062,7 +3084,7 @@
         "action_injuries": {
           "name": "action_injuries",
           "path": "data/action_injuries_2026-12-20_.csv",
-          "rows": 104,
+          "rows": 103,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
@@ -3406,7 +3428,7 @@
         "action_injuries": {
           "name": "action_injuries",
           "path": "data/action_injuries_2026-12-20_.csv",
-          "rows": 104,
+          "rows": 103,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
@@ -3723,7 +3745,7 @@
         "action_injuries": {
           "name": "action_injuries",
           "path": "data/action_injuries_2026-12-20_.csv",
-          "rows": 104,
+          "rows": 103,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
@@ -3802,7 +3824,6 @@
             "has_sharp_edge": false,
             "blocked": true,
             "blockers": [
-              "no sharp spread side",
               "sharp spread edge required",
               "week 15 AWAY: 43.0% WR, -14.6% ROI, 1/11 seasons positive \u2014 hard block"
             ],
@@ -3883,7 +3904,6 @@
           "has_sharp_edge": false,
           "blocked": true,
           "blockers": [
-            "no sharp spread side",
             "sharp spread edge required",
             "week 15 AWAY: 43.0% WR, -14.6% ROI, 1/11 seasons positive \u2014 hard block"
           ],
@@ -3942,31 +3962,31 @@
     "confidence": 5.4,
     "sharp_analysis": {
       "spread": {
-        "differential": 0.0,
+        "differential": 1.0,
         "score": 0,
-        "direction": "NEUTRAL",
-        "bets_pct": 53.0,
+        "direction": "AWAY",
+        "bets_pct": 52.0,
         "money_pct": 53.0,
-        "line": "+3.5 (-107) | -3.5 (-113)",
-        "description": "NEUTRAL (+0.0% edge)"
+        "line": "+3.5 (-105) | -3.5 (-113)",
+        "description": "AWAY (+1.0% edge)"
       },
       "total": {
         "differential": 9.0,
         "score": 1,
         "direction": "OVER",
-        "bets_pct": 80.0,
-        "money_pct": 89.0,
-        "line": "o51.5 (-111) | u51.5 (-109)",
+        "bets_pct": 81.0,
+        "money_pct": 90.0,
+        "line": "o51.5 (-112) | u51.5 (-108)",
         "description": "OVER (+9.0% edge)"
       },
       "moneyline": {
-        "differential": -3.0,
+        "differential": -2.0,
         "score": 0,
         "direction": "HOME",
-        "bets_pct": 17.0,
-        "money_pct": 14.0,
-        "line": "+175 | -210",
-        "description": "HOME (-3.0% edge)"
+        "bets_pct": 18.0,
+        "money_pct": 16.0,
+        "line": "+190 | -231",
+        "description": "HOME (-2.0% edge)"
       }
     },
     "weather_analysis": {
@@ -4036,7 +4056,7 @@
       "description": "AWAY rest advantage (+6 days)"
     },
     "sharp_stories": [
-      "Sharp action relatively balanced across markets"
+      "\ud83d\udcc8 DIVERGENCE: Sharps on away team + OVER - expect shootout with road team prevailing"
     ],
     "season_type": "REG",
     "data_quality": {
@@ -4073,7 +4093,7 @@
         "action_injuries": {
           "name": "action_injuries",
           "path": "data/action_injuries_2026-12-20_.csv",
-          "rows": 104,
+          "rows": 103,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
