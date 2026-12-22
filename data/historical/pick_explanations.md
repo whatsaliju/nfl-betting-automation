@@ -17,7 +17,8 @@
 | WPRE3 SEA@KC | play | play | spread | AWAY | standard | Selector isolated spread AWAY; Signals: sharp; Source warning: source_health_status=DEGRADED, data_quality_status=DEGRADED |
 | W5 LV@NE | play | play | spread | AWAY | standard | Selector isolated spread AWAY; Signals: sharp, team_rating; Value-gap alignment supports the side; WARPS fair-line prior conflicts toward HOME |
 | W9 NYG@PHI | play | play | total | UNDER | standard | Selector isolated total UNDER; Signals: sharp |
-| W15 NE@KC | play | play | total | UNDER | standard | Selector isolated total UNDER; Signals: sharp; WARPS moneyline overlay: AWAY +109.4% EV |
+| W15 NE@KC | play | play | total | UNDER | standard | Selector isolated total UNDER; Signals: sharp |
+| W16 CIN@IND | play | play | total | OVER | standard | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: HOME +84.3% EV |
 | WPRE3 ATL@MIA | pass | pass |  |  | none | No isolated selector edge |
 | W12 KC@BUF | pass | pass |  |  | none | No isolated selector edge |
 | W4 ARI@NYG | pass | pass |  |  | none | No isolated selector edge |
@@ -52,7 +53,8 @@
 | W13 GB@NO | lean | watch |  |  | watch | Signals: sharp, team_rating |
 | W14 ATL@CLE | lean | watch |  |  | watch | Signals: sharp, team_rating |
 | W14 KC@CIN | lean | watch |  |  | watch | Signals: sharp, injury |
-| W15 CHI@BUF | pass | pass |  |  | none | WARPS moneyline overlay: AWAY +1.0% EV |
+| W15 CHI@BUF | pass | pass |  |  | none | No isolated selector edge |
+| W16 LAR@SEA | lean | watch |  |  | watch | Signals: sharp; WARPS moneyline overlay: AWAY +3.4% EV |
 | WPRE2 BAL@MIN | pass | pass |  |  | none | No isolated selector edge |
 | WPRE2 DAL@ARI | pass | pass |  |  | none | No isolated selector edge |
 | W1 DEN@KC | lean | watch |  |  | watch | Signals: sharp |
@@ -80,5 +82,3 @@
 | W13 DET@ATL | lean | watch |  |  | watch | Signals: team_rating |
 | W13 WAS@TEN | lean | watch |  |  | watch | Signals: sharp, injury |
 | W14 IND@PHI | lean | watch |  |  | watch | Signals: sharp, injury |
-| W15 BAL@PIT | lean | watch |  |  | watch | Signals: team_rating, injury; WARPS moneyline overlay: HOME +2.8% EV |
-| W15 SEA@PHI | lean | watch |  |  | watch | Signals: sharp, team_rating, injury; WARPS moneyline overlay: HOME +95.9% EV |

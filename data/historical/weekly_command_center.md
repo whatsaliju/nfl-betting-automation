@@ -1,6 +1,6 @@
 # Weekly Command Center
 
-- Context: 2026 W15 · live
+- Context: 2026 W16 · live
 - Recommended action: **PLAY**
 - Confidence tier: **A**
 - Reason: At least one selector play cleared the current command gate.
@@ -17,35 +17,32 @@
 ## Betting Card
 
 - Plays: 1
-- Watch: 3
-- Passes: 12
+- Watch: 0
+- Passes: 15
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
-| NE@KC | play | total | UNDER | 3.0 |
-| BAL@PIT | watch | n/a | n/a | 2.0 |
-| SEA@PHI | watch | n/a | n/a | 2.0 |
-| DAL@LAR | watch | n/a | n/a | 1.0 |
+| CIN@IND | play | total | OVER | 3.0 |
 
 ## Survivor
 
-- Primary: KC vs NE (72.4%)
-- Safest: KC vs NE (72.4%)
-- Path pick: KC vs NE (72.4%)
+- Primary: MIN vs WAS (69.9%)
+- Safest: MIN vs WAS (69.9%)
+- Path pick: MIN vs WAS (69.9%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | KC vs NE (72.4%) | KC vs NE (72.4%) | KC vs NE (72.4%) |
-| 100 | KC vs NE (72.4%) | KC vs NE (72.4%) | KC vs NE (72.4%) |
-| 500 | KC vs NE (72.4%) | KC vs NE (72.4%) | KC vs NE (72.4%) |
+| 25 | MIN vs WAS (69.9%) | MIN vs WAS (69.9%) | MIN vs WAS (69.9%) |
+| 100 | MIN vs WAS (69.9%) | MIN vs WAS (69.9%) | MIN vs WAS (69.9%) |
+| 500 | MIN vs WAS (69.9%) | DET vs NYG (67.9%) | DET vs NYG (67.9%) |
 
 ## WARPS Watch
 
 | Team | Game | Win Prob | Fair ML |
 |---|---|---:|---|
-| GB | vs MIA | 71.2% | -247 |
-| SEA | @ PHI | 67.3% | -206 |
-| LAR | vs DAL | 66.4% | -198 |
-| SF | @ LAC | 63.4% | -173 |
-| KC | vs NE | 62.7% | -168 |
-| TB | vs NO | 61.5% | -160 |
+| DET | vs NYG | 65.8% | -193 |
+| MIN | vs WAS | 64.9% | -185 |
+| NO | vs ARI | 62.6% | -167 |
+| HOU | @ PHI | 60.7% | -154 |
+| SEA | vs LAR | 60.2% | -151 |
+| CHI | vs GB | 59.6% | -147 |
