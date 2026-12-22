@@ -1,6 +1,6 @@
 # History layer: walk-forward side and total models
 
-Generated 2026-12-16T03:38:16+00:00. Trained on 2003-2025; each test season uses only earlier seasons. Graded at the closing line; break-even at -110 is 52.4%.
+Generated 2026-12-22T15:44:24+00:00. Trained on 2003-2025; each test season uses only earlier seasons. Graded at the closing line; break-even at -110 is 52.4%.
 
 ## Sides, all inputs (home cover)
 
@@ -32,7 +32,7 @@ Pooled 2008-2025: 4567 games, log loss 0.6943 (coin flip = 0.6931).
 | 2023 | 258 | 0.6931 | 52-46 | 53.1% |
 | 2024 | 268 | 0.702 | 31-53 | 36.9% |
 | 2025 | 271 | 0.6905 | 33-31 | 51.6% |
-| **2026 to date** | 201 | 0.6908 | 30-21 | 58.8% |
+| **2026 to date** | 217 | 0.691 | 33-23 | 58.9% |
 
 Final-model weights (per standard deviation; positive pushes toward home cover):
 
@@ -77,7 +77,7 @@ Pooled 2008-2025: 4632 games, log loss 0.6926 (coin flip = 0.6931).
 | 2023 | 270 | 0.6943 | 69-60 | 53.5% |
 | 2024 | 269 | 0.6997 | 51-63 | 44.7% |
 | 2025 | 272 | 0.6911 | 63-49 | 56.2% |
-| **2026 to date** | 208 | 0.689 | 47-27 | 63.5% |
+| **2026 to date** | 224 | 0.6884 | 51-29 | 63.7% |
 
 Final-model weights (per standard deviation; positive pushes toward over):
 
@@ -123,7 +123,7 @@ Pooled 2008-2025: 4567 games, log loss 0.6925 (coin flip = 0.6931).
 | 2023 | 258 | 0.6931 | 32-37 | 46.4% |
 | 2024 | 268 | 0.6984 | 31-40 | 43.7% |
 | 2025 | 271 | 0.6914 | 22-22 | 50.0% |
-| **2026 to date** | 201 | 0.692 | 25-16 | 61.0% |
+| **2026 to date** | 217 | 0.6921 | 27-17 | 61.4% |
 
 Final-model weights (per standard deviation; positive pushes toward home cover):
 
@@ -163,7 +163,7 @@ Pooled 2008-2025: 4632 games, log loss 0.6921 (coin flip = 0.6931).
 | 2023 | 270 | 0.6932 | 60-49 | 55.0% |
 | 2024 | 269 | 0.6962 | 49-57 | 46.2% |
 | 2025 | 272 | 0.6903 | 54-43 | 55.7% |
-| **2026 to date** | 208 | 0.6866 | 32-17 | 65.3% |
+| **2026 to date** | 224 | 0.6861 | 36-18 | 66.7% |
 
 Final-model weights (per standard deviation; positive pushes toward over):
 
