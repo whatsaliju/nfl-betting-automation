@@ -13,37 +13,37 @@
 ## Factor Groups
 
 ### best_edge_market
-- NONE: 227 games
+- NONE: 228 games
 - spread: 8 games
-- total: 6 games
+- total: 5 games
 
 ### pythagorean_pick_alignment
 - aligned: 3 games
 - conflict: 4 games
 - neutral: 1 games
-- no_pick: 227 games
-- non_side_pick: 6 games
+- no_pick: 228 games
+- non_side_pick: 5 games
 
 ### value_gap_pick_alignment
 - aligned: 6 games
 - conflict: 1 games
 - neutral: 1 games
-- no_pick: 227 games
-- non_side_pick: 6 games
+- no_pick: 228 games
+- non_side_pick: 5 games
 
 ### market_expectation_pick_alignment
 - aligned: 1 games
 - conflict: 6 games
 - neutral: 1 games
-- no_pick: 227 games
-- non_side_pick: 6 games
+- no_pick: 228 games
+- non_side_pick: 5 games
 
 ### overperformance_pick_alignment
 - aligned: 2 games
 - conflict: 4 games
 - neutral: 2 games
-- no_pick: 227 games
-- non_side_pick: 6 games
+- no_pick: 228 games
+- non_side_pick: 5 games
 
 ### division_game
 - false: 166 games
