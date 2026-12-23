@@ -23,9 +23,9 @@
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
 | LAR@SEA | watch | n/a | n/a | 3.0 |
-| JAX@DAL | watch | n/a | n/a | 2.0 |
+| HOU@PHI | watch | n/a | n/a | 2.0 |
 | LAC@MIA | watch | n/a | n/a | 2.0 |
-| HOU@PHI | watch | n/a | n/a | 1.0 |
+| JAX@DAL | watch | n/a | n/a | 1.0 |
 | CLE@BAL | watch | n/a | n/a | n/a |
 
 ## Survivor

@@ -22,8 +22,8 @@
       "selector_score": 3.0,
       "classification": "\ud83c\udfaf WATCH",
       "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
-      "required_line": "Spread ref: +3.5 (-110) | -3.5 (-110)",
-      "current_line": "+3.5 (-110) | -3.5 (-110)",
+      "required_line": "Spread ref: +3.5 (-113) | -3.5 (-106)",
+      "current_line": "+3.5 (-113) | -3.5 (-106)",
       "warps_alignment": "no_spread_pick",
       "warps_side": "AWAY",
       "source_health": "OK",
@@ -31,7 +31,7 @@
       "quality_gate": "clear",
       "main_reasons": [
         "Signals: sharp",
-        "WARPS moneyline overlay: AWAY +3.4% EV"
+        "WARPS moneyline overlay: AWAY +3.8% EV"
       ],
       "risk_flags": [],
       "market_status": null,
@@ -76,14 +76,113 @@
           "market": "total",
           "side": "OVER",
           "status": "lean",
-          "score": 1.0,
+          "score": 0.0,
           "threshold": 3.0,
+          "blockers": [],
+          "signals": [],
+          "conflicts": [],
+          "warps_alignment": null,
+          "warps_side": null,
+          "warps_team": null,
+          "edge_value": null
+        },
+        {
+          "market": "moneyline",
+          "side": "AWAY",
+          "status": "research_only",
+          "promotion_status": "not_promoted",
+          "score": 2.9,
+          "threshold": 5.0,
+          "blockers": [
+            "moneyline selector not promoted",
+            "underdog ML not predictive (32% win rate historically, all edge levels)"
+          ],
+          "signals": [],
+          "conflicts": [],
+          "warps_alignment": "research_only",
+          "warps_side": "AWAY",
+          "warps_team": "LAR",
+          "edge_value": 0.0338
+        }
+      ]
+    },
+    {
+      "key": "2026:16:HOU@PHI",
+      "season": 2026,
+      "season_type": "REG",
+      "week": "16",
+      "matchup_key": "HOU@PHI",
+      "away_tla": "HOU",
+      "home_tla": "PHI",
+      "action": "watch",
+      "market": null,
+      "side": null,
+      "pick_label": null,
+      "confidence": "watch",
+      "selector_score": 2.0,
+      "classification": "\ud83c\udfaf WATCH",
+      "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
+      "required_line": "Spread ref: -7 (-113) | +7 (-108)",
+      "current_line": "-7 (-113) | +7 (-108)",
+      "warps_alignment": "no_spread_pick",
+      "warps_side": "HOME",
+      "source_health": "OK",
+      "data_quality": "OK",
+      "quality_gate": "clear",
+      "main_reasons": [
+        "Signals: sharp, injury",
+        "WARPS moneyline overlay: HOME +49.4% EV"
+      ],
+      "risk_flags": [],
+      "market_status": null,
+      "spread_status": "lean",
+      "total_status": "lean",
+      "moneyline_status": "research_only",
+      "moneyline_promotion_status": "not_promoted",
+      "route_selected_market": null,
+      "route_reason": "Watchlist only; no final market selected.",
+      "market_options": [
+        {
+          "market": "spread",
+          "side": "AWAY",
+          "status": "lean",
+          "score": 1.0,
+          "threshold": 5.0,
           "blockers": [],
           "signals": [
             {
               "impact": 1,
               "score": 1,
-              "side": "OVER",
+              "side": "AWAY",
+              "source": "sharp",
+              "status": "aligned"
+            },
+            {
+              "impact": 0,
+              "score": 5.0,
+              "side": "AWAY",
+              "source": "injury",
+              "status": "aligned"
+            }
+          ],
+          "conflicts": [],
+          "warps_alignment": "no_spread_pick",
+          "warps_side": "HOME",
+          "warps_team": "PHI",
+          "edge_value": 3.4
+        },
+        {
+          "market": "total",
+          "side": "UNDER",
+          "status": "lean",
+          "score": 2.0,
+          "threshold": 3.0,
+          "blockers": [],
+          "signals": [
+            {
+              "impact": 2,
+              "score": -2,
+              "side": "UNDER",
               "source": "sharp",
               "status": "aligned"
             }
@@ -96,10 +195,10 @@
         },
         {
           "market": "moneyline",
-          "side": "AWAY",
+          "side": "HOME",
           "status": "research_only",
           "promotion_status": "not_promoted",
-          "score": 3.0,
+          "score": 14.3,
           "threshold": 5.0,
           "blockers": [
             "moneyline selector not promoted",
@@ -108,9 +207,97 @@
           "signals": [],
           "conflicts": [],
           "warps_alignment": "research_only",
-          "warps_side": "AWAY",
-          "warps_team": "LAR",
-          "edge_value": 0.0377
+          "warps_side": "HOME",
+          "warps_team": "PHI",
+          "edge_value": 0.5099
+        }
+      ]
+    },
+    {
+      "key": "2026:16:LAC@MIA",
+      "season": 2026,
+      "season_type": "REG",
+      "week": "16",
+      "matchup_key": "LAC@MIA",
+      "away_tla": "LAC",
+      "home_tla": "MIA",
+      "action": "watch",
+      "market": null,
+      "side": null,
+      "pick_label": null,
+      "confidence": "watch",
+      "selector_score": 2.0,
+      "classification": "\u26a0\ufe0f PASS",
+      "recommendation": "\u26a0\ufe0f PASS: Mixed signals, no clear edge identified",
+      "required_line": "Spread ref: -4.5 (-106) | +4.5 (-113)",
+      "current_line": "-4.5 (-106) | +4.5 (-113)",
+      "warps_alignment": "no_spread_pick",
+      "warps_side": "HOME",
+      "source_health": "OK",
+      "data_quality": "OK",
+      "quality_gate": "clear",
+      "main_reasons": [
+        "Signals: sharp",
+        "WARPS moneyline overlay: HOME +40.0% EV"
+      ],
+      "risk_flags": [],
+      "market_status": null,
+      "spread_status": "blocked",
+      "total_status": "blocked",
+      "moneyline_status": "research_only",
+      "moneyline_promotion_status": "not_promoted",
+      "route_selected_market": null,
+      "route_reason": "Watchlist only; no final market selected.",
+      "market_options": [
+        {
+          "market": "spread",
+          "side": null,
+          "status": "blocked",
+          "score": null,
+          "threshold": null,
+          "blockers": [
+            "candidate unavailable"
+          ],
+          "signals": [],
+          "conflicts": [],
+          "warps_alignment": "no_spread_pick",
+          "warps_side": "HOME",
+          "warps_team": "MIA",
+          "edge_value": 4.6
+        },
+        {
+          "market": "total",
+          "side": null,
+          "status": "blocked",
+          "score": null,
+          "threshold": null,
+          "blockers": [
+            "candidate unavailable"
+          ],
+          "signals": [],
+          "conflicts": [],
+          "warps_alignment": null,
+          "warps_side": null,
+          "warps_team": null,
+          "edge_value": null
+        },
+        {
+          "market": "moneyline",
+          "side": "HOME",
+          "status": "research_only",
+          "promotion_status": "not_promoted",
+          "score": 16.1,
+          "threshold": 5.0,
+          "blockers": [
+            "moneyline selector not promoted",
+            "underdog ML not predictive (32% win rate historically, all edge levels)"
+          ],
+          "signals": [],
+          "conflicts": [],
+          "warps_alignment": "research_only",
+          "warps_side": "HOME",
+          "warps_team": "MIA",
+          "edge_value": 0.4095
         }
       ]
     },
@@ -127,7 +314,7 @@
       "side": null,
       "pick_label": null,
       "confidence": "watch",
-      "selector_score": 2.0,
+      "selector_score": 1.0,
       "classification": "\ud83d\udcca WATCH",
       "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
       "required_line": "Spread ref: -3.5 (-114) | +3.5 (-105)",
@@ -185,13 +372,13 @@
           "market": "total",
           "side": "OVER",
           "status": "lean",
-          "score": 2.0,
+          "score": 1.0,
           "threshold": 3.0,
           "blockers": [],
           "signals": [
             {
-              "impact": 2,
-              "score": 2,
+              "impact": 1,
+              "score": 1,
               "side": "OVER",
               "source": "sharp",
               "status": "aligned"
@@ -219,222 +406,7 @@
           "warps_alignment": "research_only",
           "warps_side": "HOME",
           "warps_team": "DAL",
-          "edge_value": 0.1157
-        }
-      ]
-    },
-    {
-      "key": "2026:16:LAC@MIA",
-      "season": 2026,
-      "season_type": "REG",
-      "week": "16",
-      "matchup_key": "LAC@MIA",
-      "away_tla": "LAC",
-      "home_tla": "MIA",
-      "action": "watch",
-      "market": null,
-      "side": null,
-      "pick_label": null,
-      "confidence": "watch",
-      "selector_score": 2.0,
-      "classification": "\ud83d\udcca WATCH",
-      "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
-      "required_line": "Spread ref: -4.5 (-106) | +4.5 (-114)",
-      "current_line": "-4.5 (-106) | +4.5 (-114)",
-      "warps_alignment": "no_spread_pick",
-      "warps_side": "HOME",
-      "source_health": "OK",
-      "data_quality": "OK",
-      "quality_gate": "clear",
-      "main_reasons": [
-        "Signals: sharp",
-        "WARPS moneyline overlay: HOME +41.5% EV"
-      ],
-      "risk_flags": [],
-      "market_status": null,
-      "spread_status": "lean",
-      "total_status": "lean",
-      "moneyline_status": "research_only",
-      "moneyline_promotion_status": "not_promoted",
-      "route_selected_market": null,
-      "route_reason": "Watchlist only; no final market selected.",
-      "market_options": [
-        {
-          "market": "spread",
-          "side": "HOME",
-          "status": "lean",
-          "score": 2.0,
-          "threshold": 5.0,
-          "blockers": [],
-          "signals": [
-            {
-              "impact": 2,
-              "score": -2,
-              "side": "HOME",
-              "source": "sharp",
-              "status": "aligned"
-            }
-          ],
-          "conflicts": [
-            {
-              "impact": 0,
-              "score": 1.5,
-              "side": "AWAY",
-              "source": "injury",
-              "status": "conflict"
-            }
-          ],
-          "warps_alignment": "no_spread_pick",
-          "warps_side": "HOME",
-          "warps_team": "MIA",
-          "edge_value": 4.6
-        },
-        {
-          "market": "total",
-          "side": "OVER",
-          "status": "lean",
-          "score": 1.0,
-          "threshold": 3.0,
-          "blockers": [],
-          "signals": [
-            {
-              "impact": 1,
-              "score": 1,
-              "side": "OVER",
-              "source": "sharp",
-              "status": "aligned"
-            }
-          ],
-          "conflicts": [],
-          "warps_alignment": null,
-          "warps_side": null,
-          "warps_team": null,
-          "edge_value": null
-        },
-        {
-          "market": "moneyline",
-          "side": "HOME",
-          "status": "research_only",
-          "promotion_status": "not_promoted",
-          "score": 15.9,
-          "threshold": 5.0,
-          "blockers": [
-            "moneyline selector not promoted",
-            "underdog ML not predictive (32% win rate historically, all edge levels)"
-          ],
-          "signals": [],
-          "conflicts": [],
-          "warps_alignment": "research_only",
-          "warps_side": "HOME",
-          "warps_team": "MIA",
-          "edge_value": 0.3995
-        }
-      ]
-    },
-    {
-      "key": "2026:16:HOU@PHI",
-      "season": 2026,
-      "season_type": "REG",
-      "week": "16",
-      "matchup_key": "HOU@PHI",
-      "away_tla": "HOU",
-      "home_tla": "PHI",
-      "action": "watch",
-      "market": null,
-      "side": null,
-      "pick_label": null,
-      "confidence": "watch",
-      "selector_score": 1.0,
-      "classification": "\ud83c\udfaf WATCH",
-      "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
-      "required_line": "Spread ref: -7 (-111) | +7 (-109)",
-      "current_line": "-7 (-111) | +7 (-109)",
-      "warps_alignment": "no_spread_pick",
-      "warps_side": "HOME",
-      "source_health": "OK",
-      "data_quality": "OK",
-      "quality_gate": "clear",
-      "main_reasons": [
-        "Signals: sharp, injury",
-        "WARPS moneyline overlay: HOME +51.0% EV"
-      ],
-      "risk_flags": [],
-      "market_status": null,
-      "spread_status": "lean",
-      "total_status": "lean",
-      "moneyline_status": "research_only",
-      "moneyline_promotion_status": "not_promoted",
-      "route_selected_market": null,
-      "route_reason": "Watchlist only; no final market selected.",
-      "market_options": [
-        {
-          "market": "spread",
-          "side": "AWAY",
-          "status": "lean",
-          "score": 1.0,
-          "threshold": 5.0,
-          "blockers": [],
-          "signals": [
-            {
-              "impact": 1,
-              "score": 1,
-              "side": "AWAY",
-              "source": "sharp",
-              "status": "aligned"
-            },
-            {
-              "impact": 0,
-              "score": 5.0,
-              "side": "AWAY",
-              "source": "injury",
-              "status": "aligned"
-            }
-          ],
-          "conflicts": [],
-          "warps_alignment": "no_spread_pick",
-          "warps_side": "HOME",
-          "warps_team": "PHI",
-          "edge_value": 3.4
-        },
-        {
-          "market": "total",
-          "side": "UNDER",
-          "status": "lean",
-          "score": 1.0,
-          "threshold": 3.0,
-          "blockers": [],
-          "signals": [
-            {
-              "impact": 1,
-              "score": -1,
-              "side": "UNDER",
-              "source": "sharp",
-              "status": "aligned"
-            }
-          ],
-          "conflicts": [],
-          "warps_alignment": null,
-          "warps_side": null,
-          "warps_team": null,
-          "edge_value": null
-        },
-        {
-          "market": "moneyline",
-          "side": "HOME",
-          "status": "research_only",
-          "promotion_status": "not_promoted",
-          "score": 14.0,
-          "threshold": 5.0,
-          "blockers": [
-            "moneyline selector not promoted",
-            "underdog ML not predictive (32% win rate historically, all edge levels)"
-          ],
-          "signals": [],
-          "conflicts": [],
-          "warps_alignment": "research_only",
-          "warps_side": "HOME",
-          "warps_team": "PHI",
-          "edge_value": 0.4942
+          "edge_value": 0.1116
         }
       ]
     },
@@ -454,8 +426,8 @@
       "selector_score": 0.0,
       "classification": "\ud83c\udfaf WATCH",
       "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
-      "required_line": "Spread ref: +2.5 (-104) | -2.5 (-117)",
-      "current_line": "+2.5 (-104) | -2.5 (-117)",
+      "required_line": "Spread ref: +3 (-108) | -3 (-111)",
+      "current_line": "+3 (-108) | -3 (-111)",
       "warps_alignment": "no_spread_pick",
       "warps_side": "AWAY",
       "source_health": "OK",
@@ -463,7 +435,7 @@
       "quality_gate": "clear",
       "main_reasons": [
         "Signals: sharp",
-        "WARPS moneyline overlay: AWAY -3.8% EV"
+        "WARPS moneyline overlay: AWAY -3.3% EV"
       ],
       "risk_flags": [],
       "market_status": null,
@@ -476,41 +448,34 @@
       "market_options": [
         {
           "market": "spread",
-          "side": "HOME",
+          "side": "AWAY",
           "status": "blocked",
           "score": 0.0,
           "threshold": 5.0,
           "blockers": [
-            "team-rating conflict"
+            "sharp spread edge required"
           ],
           "signals": [
             {
-              "impact": 1,
-              "score": -1,
-              "side": "HOME",
-              "source": "sharp",
-              "status": "aligned"
-            }
-          ],
-          "conflicts": [
-            {
+              "impact": 2,
               "score": 2,
               "side": "AWAY",
               "source": "team_rating",
-              "status": "conflict"
+              "status": "aligned"
             },
             {
               "impact": 0,
               "score": 5.0,
               "side": "AWAY",
               "source": "injury",
-              "status": "conflict"
+              "status": "aligned"
             }
           ],
+          "conflicts": [],
           "warps_alignment": "no_spread_pick",
           "warps_side": "AWAY",
           "warps_team": "CLE",
-          "edge_value": 0.2
+          "edge_value": 0.7
         },
         {
           "market": "total",
@@ -531,7 +496,7 @@
           "side": "AWAY",
           "status": "research_only",
           "promotion_status": "not_promoted",
-          "score": 0.2,
+          "score": 2.5,
           "threshold": 5.0,
           "blockers": [
             "moneyline selector not promoted",
@@ -542,7 +507,7 @@
           "warps_alignment": "research_only",
           "warps_side": "AWAY",
           "warps_team": "CLE",
-          "edge_value": -0.0334
+          "edge_value": 0.0183
         }
       ]
     },
@@ -563,7 +528,7 @@
       "classification": null,
       "recommendation": null,
       "required_line": "No bet",
-      "current_line": "+6.5 (-113) | -6.5 (-107)",
+      "current_line": "+6.5 (-114) | -6.5 (-105)",
       "warps_alignment": "no_spread_pick",
       "warps_side": "AWAY",
       "source_health": "OK",
@@ -618,7 +583,7 @@
           "side": "AWAY",
           "status": "research_only",
           "promotion_status": "not_promoted",
-          "score": 8.1,
+          "score": 7.9,
           "threshold": 5.0,
           "blockers": [
             "moneyline selector not promoted",
@@ -629,7 +594,7 @@
           "warps_alignment": "research_only",
           "warps_side": "AWAY",
           "warps_team": "ARI",
-          "edge_value": 0.228
+          "edge_value": 0.2168
         }
       ]
     },
@@ -650,7 +615,7 @@
       "classification": null,
       "recommendation": null,
       "required_line": "No bet",
-      "current_line": "-3 (-115) | +3 (-104)",
+      "current_line": "-3 (-115) | +3 (-105)",
       "warps_alignment": "no_spread_pick",
       "warps_side": "HOME",
       "source_health": "OK",
@@ -705,7 +670,7 @@
           "side": "HOME",
           "status": "research_only",
           "promotion_status": "not_promoted",
-          "score": 11.5,
+          "score": 11.4,
           "threshold": 5.0,
           "blockers": [
             "moneyline selector not promoted",
@@ -824,7 +789,7 @@
       "classification": null,
       "recommendation": null,
       "required_line": "No bet",
-      "current_line": "-7.5 (-104) | +7.5 (-117)",
+      "current_line": "-7.5 (-102) | +7.5 (-120)",
       "warps_alignment": "no_spread_pick",
       "warps_side": "HOME",
       "source_health": "OK",
@@ -911,7 +876,7 @@
       "classification": null,
       "recommendation": null,
       "required_line": "No bet",
-      "current_line": "+3.5 (-112) | -3.5 (-107)",
+      "current_line": "+3.5 (-115) | -3.5 (-105)",
       "warps_alignment": "no_spread_pick",
       "warps_side": "AWAY",
       "source_health": "OK",
@@ -998,7 +963,7 @@
       "classification": null,
       "recommendation": null,
       "required_line": "No bet",
-      "current_line": "+2.5 (-112) | -2.5 (-108)",
+      "current_line": "+2.5 (-112) | -2.5 (-109)",
       "warps_alignment": "no_spread_pick",
       "warps_side": "AWAY",
       "source_health": "OK",
@@ -1018,14 +983,29 @@
       "market_options": [
         {
           "market": "spread",
-          "side": null,
+          "side": "AWAY",
           "status": "blocked",
-          "score": null,
-          "threshold": null,
+          "score": 3.0,
+          "threshold": 5.0,
           "blockers": [
-            "candidate unavailable"
+            "late-season AWAY overconfidence (3.7pt edge, wk16): 35.5% WR, -28.9% ROI, 1/11 seasons positive \u2014 hard block"
           ],
-          "signals": [],
+          "signals": [
+            {
+              "impact": 2,
+              "score": 2,
+              "side": "AWAY",
+              "source": "sharp",
+              "status": "aligned"
+            },
+            {
+              "impact": 1,
+              "score": 1,
+              "side": "AWAY",
+              "source": "team_rating",
+              "status": "aligned"
+            }
+          ],
           "conflicts": [],
           "warps_alignment": "no_spread_pick",
           "warps_side": "AWAY",
@@ -1034,12 +1014,12 @@
         },
         {
           "market": "total",
-          "side": null,
+          "side": "NEUTRAL",
           "status": "blocked",
-          "score": null,
-          "threshold": null,
+          "score": 0.0,
+          "threshold": 3.0,
           "blockers": [
-            "candidate unavailable"
+            "no sharp total side"
           ],
           "signals": [],
           "conflicts": [],
@@ -1085,7 +1065,7 @@
       "classification": null,
       "recommendation": null,
       "required_line": "No bet",
-      "current_line": "+5.5 (-108) | -5.5 (-110)",
+      "current_line": "+5.5 (-108) | -5.5 (-112)",
       "warps_alignment": "no_spread_pick",
       "warps_side": "AWAY",
       "source_health": "OK",
@@ -1140,7 +1120,7 @@
           "side": "AWAY",
           "status": "research_only",
           "promotion_status": "not_promoted",
-          "score": 3.8,
+          "score": 4.0,
           "threshold": 5.0,
           "blockers": [
             "moneyline selector not promoted",
@@ -1151,7 +1131,7 @@
           "warps_alignment": "research_only",
           "warps_side": "AWAY",
           "warps_team": "NYG",
-          "edge_value": 0.0764
+          "edge_value": 0.0866
         }
       ]
     },
@@ -1401,7 +1381,7 @@
           "side": "AWAY",
           "status": "research_only",
           "promotion_status": "not_promoted",
-          "score": 0.1,
+          "score": 0.3,
           "threshold": 5.0,
           "blockers": [
             "moneyline selector not promoted",
@@ -1412,7 +1392,7 @@
           "warps_alignment": "research_only",
           "warps_side": "AWAY",
           "warps_team": "TEN",
-          "edge_value": -0.0381
+          "edge_value": -0.0339
         }
       ]
     },
@@ -1433,7 +1413,7 @@
       "classification": null,
       "recommendation": null,
       "required_line": "No bet",
-      "current_line": "+6.5 () | -6.5 (-120)",
+      "current_line": "+6.5 (-102) | -6.5 (-120)",
       "warps_alignment": "no_spread_pick",
       "warps_side": "AWAY",
       "source_health": "OK",
@@ -1488,7 +1468,7 @@
           "side": "AWAY",
           "status": "research_only",
           "promotion_status": "not_promoted",
-          "score": 8.5,
+          "score": 8.4,
           "threshold": 5.0,
           "blockers": [
             "moneyline selector not promoted",

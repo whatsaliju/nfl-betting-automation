@@ -6,11 +6,11 @@
 
 | Week | Game | Action | Market | Side | Confidence | Route | Reasons | Risk |
 |---:|---|---|---|---|---|---|---|---|
-| 16 | LAR@SEA | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: AWAY +3.4% EV |  |
+| 16 | LAR@SEA | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: AWAY +3.8% EV |  |
+| 16 | HOU@PHI | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp, injury; WARPS moneyline overlay: HOME +49.4% EV |  |
+| 16 | LAC@MIA | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: HOME +40.0% EV |  |
 | 16 | JAX@DAL | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: HOME +11.6% EV |  |
-| 16 | LAC@MIA | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: HOME +41.5% EV |  |
-| 16 | HOU@PHI | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp, injury; WARPS moneyline overlay: HOME +51.0% EV |  |
-| 16 | CLE@BAL | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: AWAY -3.8% EV |  |
+| 16 | CLE@BAL | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: AWAY -3.3% EV |  |
 | 16 | ARI@NO | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
 | 16 | BUF@DEN | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
 | 16 | CAR@PIT | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
