@@ -17,14 +17,13 @@
 ## Betting Card
 
 - Plays: 0
-- Watch: 5
-- Passes: 11
+- Watch: 4
+- Passes: 12
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
-| LAR@SEA | watch | n/a | n/a | 3.0 |
 | HOU@PHI | watch | n/a | n/a | 2.0 |
-| LAC@MIA | watch | n/a | n/a | 2.0 |
+| LAR@SEA | watch | n/a | n/a | 2.0 |
 | JAX@DAL | watch | n/a | n/a | 1.0 |
 | CLE@BAL | watch | n/a | n/a | n/a |
 
@@ -38,7 +37,7 @@
 |---:|---|---|---|
 | 25 | MIN vs WAS (69.9%) | MIN vs WAS (69.9%) | MIN vs WAS (69.9%) |
 | 100 | MIN vs WAS (69.9%) | MIN vs WAS (69.9%) | MIN vs WAS (69.9%) |
-| 500 | MIN vs WAS (69.9%) | DET vs NYG (67.9%) | DET vs NYG (67.9%) |
+| 500 | MIN vs WAS (69.9%) | DET vs NYG (68.1%) | DET vs NYG (68.1%) |
 
 ## WARPS Watch
 
