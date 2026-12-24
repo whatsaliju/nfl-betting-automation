@@ -1,0 +1,179 @@
+{
+  "week": 16,
+  "season_type": "REG",
+  "model_version": "2026.9",
+  "generated_at": "2026-12-24T21:25:32.013875+00:00",
+  "analysis_reference_time": "2026-12-24T21:25:32.013894+00:00",
+  "analysis_target_date": "",
+  "output_dir": "data/week16",
+  "game_count": 16,
+  "play_count": 1,
+  "pass_count": 15,
+  "data_quality": {
+    "status": "OK",
+    "target_date": "",
+    "sources": {
+      "queries": {
+        "name": "queries",
+        "path": "data/week16/week16_queries.csv",
+        "rows": 16,
+        "status": "OK",
+        "warnings": [],
+        "critical_warnings": [],
+        "file_week": 16
+      },
+      "referee_trends": {
+        "name": "referee_trends",
+        "path": "data/historical/sdql_results.csv",
+        "rows": 16,
+        "status": "OK",
+        "warnings": [],
+        "critical_warnings": []
+      },
+      "action_markets": {
+        "name": "action_markets",
+        "path": "data/action_all_markets_2026-12-24_.csv",
+        "rows": 48,
+        "status": "OK",
+        "warnings": [],
+        "critical_warnings": [],
+        "filename_date": "2026-12-24",
+        "fetched_date": "2026-12-24"
+      },
+      "action_injuries": {
+        "name": "action_injuries",
+        "path": "data/action_injuries_2026-12-24_.csv",
+        "rows": 113,
+        "status": "OK",
+        "warnings": [],
+        "critical_warnings": [],
+        "filename_date": "2026-12-24"
+      },
+      "action_weather": {
+        "name": "action_weather",
+        "path": "data/action_weather_2026-12-24_.csv",
+        "rows": 16,
+        "status": "OK",
+        "warnings": [],
+        "critical_warnings": [],
+        "filename_date": "2026-12-24"
+      },
+      "rotowire": {
+        "name": "rotowire",
+        "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+        "rows": 4,
+        "status": "OK",
+        "warnings": [],
+        "critical_warnings": [],
+        "filename_date": "2026-01-18",
+        "fetched_date": "2026-01-18"
+      }
+    },
+    "warnings": [],
+    "critical_warnings": [],
+    "degraded_sources": [],
+    "unsafe_sources": []
+  },
+  "input_files": {
+    "queries": {
+      "path": "data/week16/week16_queries.csv",
+      "exists": true,
+      "size_bytes": 1919,
+      "modified_at": "2026-12-24T21:25:22.275383+00:00",
+      "sha256": "ad8b45f1760eab395ece35c8ab4597f15af20ca6bad81d8a37ec7a69dc1be5e9"
+    },
+    "referee_trends": {
+      "path": "data/historical/sdql_results.csv",
+      "exists": true,
+      "size_bytes": 2474,
+      "modified_at": "2026-12-24T21:25:22.220384+00:00",
+      "sha256": "9e4acbd6db9d4114e26fe5b02d59c8bce3a7cdf7e9048221e13d81c571d99a1c"
+    },
+    "action_markets": {
+      "path": "data/action_all_markets_2026-12-24_.csv",
+      "exists": true,
+      "size_bytes": 5361,
+      "modified_at": "2026-12-24T21:25:22.163383+00:00",
+      "sha256": "96895b9203415b82be28b77fde188d90adc59e1442ccebe07c0c96aa471ce36d"
+    },
+    "action_injuries": {
+      "path": "data/action_injuries_2026-12-24_.csv",
+      "exists": true,
+      "size_bytes": 9331,
+      "modified_at": "2026-12-24T21:25:22.170383+00:00",
+      "sha256": "4ad4eb278a4624504b5881888d8fa248e7dd214bbc0dab19c8259263950c892f"
+    },
+    "action_weather": {
+      "path": "data/action_weather_2026-12-24_.csv",
+      "exists": true,
+      "size_bytes": 988,
+      "modified_at": "2026-12-24T21:25:22.176383+00:00",
+      "sha256": "63837e96cc5f5dc5b40bfaa4d44c8b2bb22b51485a721b10b216f4a68912fda2"
+    },
+    "rotowire": {
+      "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+      "exists": true,
+      "size_bytes": 622,
+      "modified_at": "2026-12-24T21:25:22.252383+00:00",
+      "sha256": "4c75edc0dbd1324ca1c0314fe322ad1aecbf24aba35bdf404fe915daa7466bf7"
+    },
+    "model_config": {
+      "path": "config/model_config.json",
+      "exists": true,
+      "size_bytes": 2090,
+      "modified_at": "2026-12-24T21:25:22.156721+00:00",
+      "sha256": "006c3c25166437eaed4829a601757dfe0f7012b972f0701c10067b86bce5e54f"
+    }
+  },
+  "config": {
+    "factor_weights": {
+      "sharp_consensus_score": 1.5,
+      "referee_ou_score": 0.0,
+      "weather_score": 0.5,
+      "injury_score": 1.2,
+      "situational_score": 1.0,
+      "statistical_score": 1.8,
+      "game_theory_score": 0.0,
+      "schedule_score": 0.8,
+      "referee_ats_score": 0.0
+    },
+    "selector": {
+      "spread_threshold_strong_signal": 3,
+      "spread_threshold_default": 4,
+      "total_threshold": 3,
+      "targeted_score": 4,
+      "strong_score": 6,
+      "require_sharp_spread_edge": true,
+      "block_spread_on_team_rating_conflict": true,
+      "injury_spread_mode": "context",
+      "model_confidence_override_threshold": 10,
+      "injury_context_threshold_bump": 1,
+      "max_spread_score": 5
+    },
+    "source_quality": {
+      "max_age_days": 4,
+      "critical_sources": [
+        "queries",
+        "action_markets",
+        "referee_trends"
+      ],
+      "supporting_sources": [
+        "action_injuries",
+        "action_weather",
+        "rotowire"
+      ],
+      "strict_sources": false,
+      "block_picks_on_unsafe": true
+    }
+  },
+  "environment": {
+    "NFL_SEASON": "2026",
+    "NFL_SEASON_TYPE": "REG",
+    "NFL_MODEL_CONFIG": "config/model_config.json",
+    "ACTION_MARKETS_FILE": "data/action_all_markets_2026-12-24_.csv",
+    "ACTION_INJURIES_FILE": "data/action_injuries_2026-12-24_.csv",
+    "ACTION_WEATHER_FILE": "data/action_weather_2026-12-24_.csv",
+    "ROTOWIRE_FILE": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+    "REFEREE_TRENDS_FILE": "data/historical/sdql_results.csv"
+  }
+}

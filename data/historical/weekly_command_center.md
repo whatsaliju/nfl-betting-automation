@@ -29,15 +29,15 @@
 
 ## Survivor
 
-- Primary: MIN vs WAS (69.9%)
-- Safest: MIN vs WAS (69.9%)
-- Path pick: MIN vs WAS (69.9%)
+- Primary: MIN vs WAS (70.4%)
+- Safest: MIN vs WAS (70.4%)
+- Path pick: MIN vs WAS (70.4%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | MIN vs WAS (69.9%) | MIN vs WAS (69.9%) | MIN vs WAS (69.9%) |
-| 100 | MIN vs WAS (69.9%) | MIN vs WAS (69.9%) | MIN vs WAS (69.9%) |
-| 500 | MIN vs WAS (69.9%) | DET vs NYG (68.1%) | DET vs NYG (68.1%) |
+| 25 | MIN vs WAS (70.4%) | MIN vs WAS (70.4%) | MIN vs WAS (70.4%) |
+| 100 | MIN vs WAS (70.4%) | MIN vs WAS (70.4%) | DET vs NYG (69.1%) |
+| 500 | MIN vs WAS (70.4%) | DET vs NYG (69.1%) | DET vs NYG (69.1%) |
 
 ## WARPS Watch
 
