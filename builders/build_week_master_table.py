@@ -465,6 +465,10 @@ def build_week_master(season: int, week, season_type: str = None):
             if col.startswith(tuple(f"{st}_" for st in STAGES)):
                 df[col] = df[col].astype(object)
         df = freeze_started_games(df, existing)
+        # Results always come from this run's ESPN read: an unfinished game must stay blank
+        # even if an older master (written before the completed-only check) carried 0-0.
+        result_cols = ["away_score", "home_score", "final_margin", "final_total"]
+        fresh_results = df.set_index("matchup_key")[result_cols].astype(object)
         df = (
             df.set_index("matchup_key")
               .combine_first(
@@ -472,6 +476,7 @@ def build_week_master(season: int, week, season_type: str = None):
               )
               .reset_index()
         )
+        df[result_cols] = fresh_results.reindex(df["matchup_key"]).to_numpy()
     df = df.sort_values("matchup_key").reset_index(drop=True)
     df.to_csv(out_path, index=False)
     df.to_json(out_json_path, orient="records", indent=2)
