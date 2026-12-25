@@ -6,10 +6,10 @@
 
 | Week | Game | Action | Market | Side | Confidence | Route | Reasons | Risk |
 |---:|---|---|---|---|---|---|---|---|
-| 16 | HOU@PHI | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp, injury; WARPS moneyline overlay: HOME +35.6% EV |  |
-| 16 | LAR@SEA | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: AWAY +5.4% EV |  |
+| 16 | HOU@PHI | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp, injury; WARPS moneyline overlay: HOME +31.7% EV |  |
+| 16 | CLE@BAL | watch |  |  | watch | Watchlist only; no final market selected. | Signals: team_rating, injury; WARPS moneyline overlay: AWAY +1.8% EV |  |
 | 16 | JAX@DAL | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: HOME +11.2% EV |  |
-| 16 | CLE@BAL | watch |  |  | watch | Watchlist only; no final market selected. | Signals: team_rating, injury; WARPS moneyline overlay: AWAY +1.0% EV |  |
+| 16 | LAR@SEA | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: AWAY +5.0% EV |  |
 | 16 | ARI@NO | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
 | 16 | BUF@DEN | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
 | 16 | CAR@PIT | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
