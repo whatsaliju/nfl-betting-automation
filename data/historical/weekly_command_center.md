@@ -35,8 +35,8 @@
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
 | 25 | MIN vs WAS (70.4%) | MIN vs WAS (70.4%) | MIN vs WAS (70.4%) |
-| 100 | MIN vs WAS (70.4%) | MIN vs WAS (70.4%) | DET vs NYG (69.1%) |
-| 500 | MIN vs WAS (70.4%) | DET vs NYG (69.1%) | DET vs NYG (69.1%) |
+| 100 | MIN vs WAS (70.4%) | MIN vs WAS (70.4%) | DET vs NYG (69.0%) |
+| 500 | MIN vs WAS (70.4%) | DET vs NYG (69.0%) | DET vs NYG (69.0%) |
 
 ## WARPS Watch
 
