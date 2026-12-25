@@ -17,14 +17,13 @@
 ## Betting Card
 
 - Plays: 0
-- Watch: 4
-- Passes: 12
+- Watch: 3
+- Passes: 13
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
 | HOU@PHI | watch | n/a | n/a | 2.0 |
 | CLE@BAL | watch | n/a | n/a | 1.0 |
-| JAX@DAL | watch | n/a | n/a | 1.0 |
 | LAR@SEA | watch | n/a | n/a | 1.0 |
 
 ## Survivor
