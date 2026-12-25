@@ -23,8 +23,8 @@
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
 | HOU@PHI | watch | n/a | n/a | 2.0 |
+| LAR@SEA | watch | n/a | n/a | 2.0 |
 | CLE@BAL | watch | n/a | n/a | 1.0 |
-| LAR@SEA | watch | n/a | n/a | 1.0 |
 
 ## Survivor
 
