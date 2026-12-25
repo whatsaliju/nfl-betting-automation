@@ -251,3 +251,27 @@ def test_yahoo_fade_takes_the_side_the_crowd_did_not():
     yahoo = {(5, frozenset({"LAR", "SF"})): {"fav": "LAR", "dog": "SF", "fav_pct": "60", "spread": "3.5"}}
     p = [x for x in ta.plays([g], ta.team_form([g]), yahoo, {}) if x["angle"] == "yahoo_crowd_fade"]
     assert p[0]["bet"].startswith("SF") and p[0]["result"] is True        # crowd on LAR -3.5, fade SF +3.5
+
+
+def test_unfinished_games_get_no_score(monkeypatch):
+    """Dec 24 2026: ESPN returns score "0" for scheduled games; the site showed all of Week 16 as 0-0 finals."""
+    import pandas as pd
+
+    def ev(away, home, a, h, completed):
+        return {"competitions": [{"status": {"type": {"completed": completed}}, "competitors": [
+            {"homeAway": "away", "team": {"abbreviation": away}, "score": a},
+            {"homeAway": "home", "team": {"abbreviation": home}, "score": h}]}]}
+
+    class Resp:
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return {"events": [ev("HOU", "PHI", "0", "0", False), ev("SF", "LAC", "31", "21", True)]}
+
+    monkeypatch.setattr(master.requests, "get", lambda *a, **k: Resp())
+    df = pd.DataFrame({"matchup_key": ["HOU@PHI", "SF@LAC"]})
+    out = master.attach_results(df, 2026, 16, "REG")
+    hou, sf = out.iloc[0], out.iloc[1]
+    assert hou["away_score"] is None and hou["home_score"] is None
+    assert (sf["away_score"], sf["home_score"], sf["final_total"]) == (31, 21, 52)
