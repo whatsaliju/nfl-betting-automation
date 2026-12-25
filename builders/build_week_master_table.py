@@ -312,6 +312,12 @@ def attach_results(df, season, week, season_type: str = None):
 
         key = normalize_matchup_key(away["team"]["abbreviation"] + "@" + home["team"]["abbreviation"])
 
+        # ESPN reports score "0" for games that haven't kicked off or are in progress;
+        # only a finished game has a result (Dec 2026: every Week 16 game showed "0-0").
+        status = (competition.get("status") or event.get("status") or {}).get("type") or {}
+        if not status.get("completed"):
+            continue
+
         score_map[key] = {
             "away_score": int(away.get("score", 0)),
             "home_score": int(home.get("score", 0))
