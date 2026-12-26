@@ -64,6 +64,11 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KH
            "Chrome/124.0 Safari/537.36", "Accept": "application/json",
            "Referer": "https://www.actionnetwork.com/nfl/odds"}
 
+# Angle plays dropped after live grading at real lines (grade_period_angles.py still grades
+# them, so a recovery would show): Dec 26 2026, Weeks 12-16 — primetime Q1 Under 6-8,
+# primetime 1H Under 7-7 (books already shade those lines), big-favorite Q4 Under 7-6.
+RETIRED = {("primetime", "Q1"), ("primetime", "1H"), ("big_fav", "Q4")}
+
 # Angle definitions (period, side) and the football reason, shown with each play.
 ANGLE_RULES = [
     ("primetime", lambda g: g["primetime"], [("1H", "Under"), ("Q1", "Under")],
@@ -313,6 +318,8 @@ def build_angles(week_games, lines, season, week):
             if not rule(g):
                 continue
             for period, side in bets:
+                if (name, period) in RETIRED:
+                    continue
                 ln = lines.get((mk, period))
                 plays.append({"matchup_key": mk, "kickoff": g["kickoff"].isoformat(), "angle": name,
                               "period": period, "side": side,
