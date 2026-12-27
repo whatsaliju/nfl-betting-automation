@@ -17,26 +17,27 @@
 ## Betting Card
 
 - Plays: 0
-- Watch: 3
-- Passes: 13
+- Watch: 4
+- Passes: 12
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
 | HOU@PHI | watch | n/a | n/a | 2.0 |
+| JAX@DAL | watch | n/a | n/a | 1.0 |
 | LAR@SEA | watch | n/a | n/a | 1.0 |
 | CLE@BAL | watch | n/a | n/a | n/a |
 
 ## Survivor
 
-- Primary: MIN vs WAS (70.9%)
-- Safest: MIN vs WAS (70.9%)
-- Path pick: MIN vs WAS (70.9%)
+- Primary: DET vs NYG (69.6%)
+- Safest: DET vs NYG (69.6%)
+- Path pick: NO vs ARI (64.8%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | MIN vs WAS (70.9%) | MIN vs WAS (70.9%) | MIN vs WAS (70.9%) |
-| 100 | MIN vs WAS (70.9%) | MIN vs WAS (70.9%) | MIN vs WAS (70.9%) |
-| 500 | MIN vs WAS (70.9%) | DET vs NYG (68.9%) | DET vs NYG (68.9%) |
+| 25 | DET vs NYG (69.6%) | DET vs NYG (69.6%) | DET vs NYG (69.6%) |
+| 100 | DET vs NYG (69.6%) | DET vs NYG (69.6%) | DET vs NYG (69.6%) |
+| 500 | DET vs NYG (69.6%) | DET vs NYG (69.6%) | DET vs NYG (69.6%) |
 
 ## WARPS Watch
 
