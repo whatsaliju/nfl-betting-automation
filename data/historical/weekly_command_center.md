@@ -29,23 +29,23 @@
 
 ## Survivor
 
-- Primary: DET vs NYG (69.6%)
-- Safest: DET vs NYG (69.6%)
-- Path pick: NO vs ARI (64.8%)
+- Primary: DET vs NYG (71.0%)
+- Safest: DET vs NYG (71.0%)
+- Path pick: BAL vs CLE (65.8%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | DET vs NYG (69.6%) | DET vs NYG (69.6%) | DET vs NYG (69.6%) |
-| 100 | DET vs NYG (69.6%) | DET vs NYG (69.6%) | DET vs NYG (69.6%) |
-| 500 | DET vs NYG (69.6%) | DET vs NYG (69.6%) | DET vs NYG (69.6%) |
+| 25 | DET vs NYG (71.0%) | DET vs NYG (71.0%) | DET vs NYG (71.0%) |
+| 100 | DET vs NYG (71.0%) | DET vs NYG (71.0%) | DET vs NYG (71.0%) |
+| 500 | DET vs NYG (71.0%) | DET vs NYG (71.0%) | DET vs NYG (71.0%) |
 
 ## WARPS Watch
 
 | Team | Game | Win Prob | Fair ML |
 |---|---|---:|---|
 | DET | vs NYG | 65.8% | -193 |
-| MIN | vs WAS | 64.9% | -185 |
-| NO | vs ARI | 62.6% | -167 |
-| HOU | @ PHI | 60.7% | -154 |
-| SEA | vs LAR | 60.2% | -151 |
-| CHI | vs GB | 59.6% | -147 |
+| NO | vs ARI | 65.0% | -186 |
+| MIN | vs WAS | 63.6% | -175 |
+| SEA | vs LAR | 61.1% | -157 |
+| HOU | @ PHI | 61.0% | -156 |
+| CHI | vs GB | 59.7% | -148 |
