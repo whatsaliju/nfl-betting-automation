@@ -1,15 +1,15 @@
 # Weekly Command Center
 
-- Context: 2026 W16 · live
-- Recommended action: **WATCH**
-- Confidence tier: **C**
-- Reason: No plays cleared, but watchlist spots exist.
+- Context: 2026 W17 · live
+- Recommended action: **NO BET - DATA INCOMPLETE**
+- Confidence tier: **X**
+- Reason: Live betting inputs are not published for this context.
 
 ## Source Gates
 
 | Gate | Status |
 |---|---|
-| live betting card | PASS |
+| live betting card | BLOCKED |
 | preseason dry run | PASS |
 | warps priors | PASS |
 | survivor recommendations | PASS |
@@ -17,35 +17,33 @@
 ## Betting Card
 
 - Plays: 0
-- Watch: 4
-- Passes: 12
-
-| Game | Action | Market | Side | Score |
-|---|---|---|---|---:|
-| HOU@PHI | watch | n/a | n/a | 2.0 |
-| JAX@DAL | watch | n/a | n/a | 1.0 |
-| LAR@SEA | watch | n/a | n/a | 1.0 |
-| CLE@BAL | watch | n/a | n/a | n/a |
+- Watch: 0
+- Passes: 0
 
 ## Survivor
 
-- Primary: DET vs NYG (71.0%)
-- Safest: DET vs NYG (71.0%)
-- Path pick: BAL vs CLE (65.8%)
+- Primary: SF vs PHI (78.3%)
+- Safest: BUF vs MIA (78.7%)
+- Path pick: SF vs PHI (78.3%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | DET vs NYG (71.0%) | DET vs NYG (71.0%) | DET vs NYG (71.0%) |
-| 100 | DET vs NYG (71.0%) | DET vs NYG (71.0%) | DET vs NYG (71.0%) |
-| 500 | DET vs NYG (71.0%) | DET vs NYG (71.0%) | DET vs NYG (71.0%) |
+| 25 | SF vs PHI (78.3%) | SF vs PHI (78.3%) | SF vs PHI (78.3%) |
+| 100 | SF vs PHI (78.3%) | SF vs PHI (78.3%) | SF vs PHI (78.3%) |
+| 500 | SF vs PHI (78.3%) | SF vs PHI (78.3%) | SF vs PHI (78.3%) |
 
 ## WARPS Watch
 
 | Team | Game | Win Prob | Fair ML |
 |---|---|---:|---|
-| DET | vs NYG | 65.8% | -193 |
-| NO | vs ARI | 65.0% | -186 |
-| MIN | vs WAS | 63.6% | -175 |
-| SEA | vs LAR | 61.1% | -157 |
-| HOU | @ PHI | 61.0% | -156 |
-| CHI | vs GB | 59.7% | -148 |
+| SF | vs PHI | 75.4% | -306 |
+| JAX | vs WAS | 70.8% | -243 |
+| BUF | @ MIA | 66.8% | -202 |
+| CIN | vs BAL | 62.1% | -164 |
+| KC | @ LAC | 61.7% | -161 |
+| CLE | vs IND | 57.1% | -133 |
+
+## Warnings
+
+- No live betting card is published for the current context.
+- No actionable betting plays or watchlist spots are active.
