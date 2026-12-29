@@ -18,6 +18,10 @@
 | W5 LV@NE | play | play | spread | AWAY | standard | Selector isolated spread AWAY; Signals: sharp, team_rating; Value-gap alignment supports the side; WARPS fair-line prior conflicts toward HOME |
 | W9 NYG@PHI | play | play | total | UNDER | standard | Selector isolated total UNDER; Signals: sharp |
 | W15 NE@KC | play | play | total | UNDER | standard | Selector isolated total UNDER; Signals: sharp |
+| W17 BAL@CIN | play | play | total | OVER | standard | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: AWAY +76.3% EV |
+| W17 MIN@NYJ | play | play | total | OVER | standard | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: HOME +29.9% EV |
+| W17 NO@ATL | play | play | total | OVER | standard | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: HOME +21.4% EV |
+| W17 WAS@JAX | play | play | total | OVER | standard | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: AWAY -1.9% EV |
 | WPRE3 ATL@MIA | pass | pass |  |  | none | No isolated selector edge |
 | W12 KC@BUF | pass | pass |  |  | none | No isolated selector edge |
 | W4 ARI@NYG | pass | pass |  |  | none | No isolated selector edge |
@@ -78,7 +82,3 @@
 | W12 BAL@HOU | lean | watch |  |  | watch | Signals: team_rating, injury, model_confidence |
 | W12 WAS@ARI | lean | watch |  |  | watch | Signals: team_rating |
 | W13 DET@ATL | lean | watch |  |  | watch | Signals: team_rating |
-| W13 WAS@TEN | lean | watch |  |  | watch | Signals: sharp, injury |
-| W14 IND@PHI | lean | watch |  |  | watch | Signals: sharp, injury |
-| W15 BAL@PIT | lean | watch |  |  | watch | Signals: team_rating, injury |
-| W15 SEA@PHI | lean | watch |  |  | watch | Signals: sharp, team_rating, injury |

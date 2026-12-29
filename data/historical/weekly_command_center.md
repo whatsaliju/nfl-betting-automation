@@ -1,24 +1,31 @@
 # Weekly Command Center
 
 - Context: 2026 W17 · live
-- Recommended action: **NO BET - DATA INCOMPLETE**
-- Confidence tier: **X**
-- Reason: Live betting inputs are not published for this context.
+- Recommended action: **PLAY**
+- Confidence tier: **A**
+- Reason: At least one selector play cleared the current command gate.
 
 ## Source Gates
 
 | Gate | Status |
 |---|---|
-| live betting card | BLOCKED |
+| live betting card | PASS |
 | preseason dry run | PASS |
 | warps priors | PASS |
 | survivor recommendations | PASS |
 
 ## Betting Card
 
-- Plays: 0
+- Plays: 4
 - Watch: 0
-- Passes: 0
+- Passes: 12
+
+| Game | Action | Market | Side | Score |
+|---|---|---|---|---:|
+| BAL@CIN | play | total | OVER | 3.0 |
+| MIN@NYJ | play | total | OVER | 3.0 |
+| NO@ATL | play | total | OVER | 3.0 |
+| WAS@JAX | play | total | OVER | 3.0 |
 
 ## Survivor
 
@@ -42,8 +49,3 @@
 | CIN | vs BAL | 62.1% | -164 |
 | KC | @ LAC | 61.7% | -161 |
 | CLE | vs IND | 57.1% | -133 |
-
-## Warnings
-
-- No live betting card is published for the current context.
-- No actionable betting plays or watchlist spots are active.
