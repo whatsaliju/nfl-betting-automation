@@ -6,12 +6,12 @@
 
 | Week | Game | Action | Market | Side | Confidence | Route | Reasons | Risk |
 |---:|---|---|---|---|---|---|---|---|
-| 17 | BAL@CIN | play | total | OVER | standard | total routed as best available market with status playable | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: AWAY +89.6% EV |  |
-| 17 | MIN@NYJ | play | total | OVER | standard | total routed as best available market with status playable | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: HOME +29.9% EV |  |
+| 17 | BAL@CIN | play | total | OVER | standard | total routed as best available market with status playable | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: AWAY +99.1% EV |  |
+| 17 | MIN@NYJ | play | total | OVER | standard | total routed as best available market with status playable | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: HOME +27.1% EV |  |
 | 17 | NO@ATL | play | total | OVER | standard | total routed as best available market with status playable | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: HOME +22.9% EV |  |
-| 17 | WAS@JAX | play | total | OVER | standard | total routed as best available market with status playable | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: AWAY -1.6% EV |  |
+| 17 | WAS@JAX | play | total | OVER | standard | total routed as best available market with status playable | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: AWAY -1.9% EV |  |
 | 17 | DEN@NE | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: HOME +18.1% EV |  |
-| 17 | PHI@SF | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: AWAY +165.6% EV |  |
+| 17 | PHI@SF | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: AWAY +158.2% EV |  |
 | 17 | BUF@MIA | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
 | 17 | DET@CHI | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
 | 17 | HOU@GB | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
