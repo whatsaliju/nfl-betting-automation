@@ -23,7 +23,7 @@
 | 14 | DET | TEN@DET | 71.3% | 70.1 | primary | WARPS win probability 71.3%; ⚠️ Engine issued PASS on this game; Home-field survivor spot |
 | 15 | LAR | DAL@LAR | 69.7% | 67.7 | primary | WARPS win probability 69.7%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Low future opportunity cost; Opponent off bye |
 | 16 | DET | NYG@DET | 66.3% | 66.3 | primary | WARPS win probability 66.3%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Low future opportunity cost |
-| 17 | SF | PHI@SF | 78.3% | 78.3 | primary | WARPS 55.3% blended with market 90.7% → 78.3%; Home-field survivor spot; Low future opportunity cost |
+| 17 | SF | PHI@SF | 78.5% | 78.5 | primary | WARPS 55.3% blended with market 90.9% → 78.5%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Low future opportunity cost |
 | 18 | BUF | NYJ@BUF | 73.8% | 70.8 | primary | WARPS win probability 73.8%; Home-field survivor spot; Division game raises upset volatility; Low future opportunity cost |
 
 ## Pool-EV Card
@@ -78,9 +78,9 @@
 | 16 | 25 | top_heavy | DET (66.3%) | DET (65.0) | DET (11.7% public) |
 | 16 | 100 | top_heavy | DET (66.3%) | DET (67.3) | DET (13.2% public) |
 | 16 | 500 | top_heavy | DET (66.3%) | DET (80.7) | DET (13.2% public) |
-| 17 | 25 | top_heavy | SF (78.3%) | SF (75.5) | SF (20.1% public) |
-| 17 | 100 | top_heavy | SF (78.3%) | SF (77.9) | SF (21.6% public) |
-| 17 | 500 | top_heavy | SF (78.3%) | SF (92.0) | SF (21.6% public) |
+| 17 | 25 | top_heavy | SF (78.5%) | SF (75.6) | SF (20.2% public) |
+| 17 | 100 | top_heavy | SF (78.5%) | SF (78.1) | SF (21.7% public) |
+| 17 | 500 | top_heavy | SF (78.5%) | SF (92.1) | SF (21.7% public) |
 | 18 | 25 | top_heavy | BUF (73.8%) | BUF (69.3) | BUF (15.9% public) |
 | 18 | 100 | top_heavy | BUF (73.8%) | BUF (71.7) | BUF (17.4% public) |
 | 18 | 500 | top_heavy | BUF (73.8%) | BUF (85.4) | BUF (17.4% public) |
