@@ -40,12 +40,16 @@
                 "delta": 1
               },
               {
-                "reason": "market ML implies 82% win prob for pick side: overconfidence zone",
+                "reason": "large-spread pick (10.5 pts favorite): market overconfidence zone (44.3% win historically)",
+                "delta": 1.0
+              },
+              {
+                "reason": "market ML implies 85% win prob for pick side: overconfidence zone",
                 "delta": 0.5
               },
               {
                 "reason": "capped at the highest possible spread score (5)",
-                "delta": -0.5
+                "delta": -1.5
               }
             ],
             "cleared_threshold": false,
@@ -75,7 +79,7 @@
               {
                 "source": "team_rating",
                 "side": "AWAY",
-                "score": 1,
+                "score": 2,
                 "status": "conflict"
               }
             ],
@@ -140,12 +144,16 @@
               "delta": 1
             },
             {
-              "reason": "market ML implies 82% win prob for pick side: overconfidence zone",
+              "reason": "large-spread pick (10.5 pts favorite): market overconfidence zone (44.3% win historically)",
+              "delta": 1.0
+            },
+            {
+              "reason": "market ML implies 85% win prob for pick side: overconfidence zone",
               "delta": 0.5
             },
             {
               "reason": "capped at the highest possible spread score (5)",
-              "delta": -0.5
+              "delta": -1.5
             }
           ],
           "cleared_threshold": false,
@@ -175,7 +183,7 @@
             {
               "source": "team_rating",
               "side": "AWAY",
-              "score": 1,
+              "score": 2,
               "status": "conflict"
             }
           ],
@@ -223,35 +231,35 @@
     },
     "model_version": "2026.9",
     "tier_score": 5,
-    "total_score": 8.8,
-    "confidence": 8.8,
+    "total_score": 9.6,
+    "confidence": 9.6,
     "sharp_analysis": {
       "spread": {
-        "differential": -6.0,
+        "differential": -7.0,
         "score": -1,
         "direction": "HOME",
         "bets_pct": 36.0,
-        "money_pct": 30.0,
-        "line": "+8.5 (-111) | -8.5 (-109)",
-        "description": "HOME (-6.0% edge)"
+        "money_pct": 29.0,
+        "line": "+10.5 (-108) | -10.5 (-111)",
+        "description": "HOME (-7.0% edge)"
       },
       "total": {
-        "differential": 28.0,
+        "differential": 31.0,
         "score": 3,
         "direction": "OVER",
-        "bets_pct": 25.0,
-        "money_pct": 53.0,
-        "line": "o51.5 (-115) | u51.5 (-105)",
-        "description": "OVER (+28.0% edge)"
+        "bets_pct": 26.0,
+        "money_pct": 57.0,
+        "line": "o51.5 (-115) | u51.5 (-106)",
+        "description": "OVER (+31.0% edge)"
       },
       "moneyline": {
-        "differential": 0.0,
+        "differential": 2.0,
         "score": 0,
-        "direction": "NEUTRAL",
+        "direction": "AWAY",
         "bets_pct": 5.0,
-        "money_pct": 5.0,
-        "line": "+365 | -465",
-        "description": "NEUTRAL (+0.0% edge)"
+        "money_pct": 7.0,
+        "line": "+425 | -553",
+        "description": "AWAY (+2.0% edge)"
       }
     },
     "weather_analysis": {
@@ -290,367 +298,28 @@
       "factors": []
     },
     "situational_analysis": {
-      "score": -1,
+      "score": -2,
       "factors": [
+        "Double-digit spread (10.5) - blowout risk",
         "Late season - motivation concerns"
       ],
-      "description": "Late season - motivation concerns"
-    },
-    "statistical_analysis": {
-      "score": 1,
-      "factors": [
-        "Modest current-season edge on away (2.9 pts; projected home margin +5.6)",
-        "Ratings: BAL -2.0, CIN +2.1 (season 2026, REG pre-Week 17)"
-      ],
-      "description": "Modest current-season edge on away (2.9 pts; projected home margin +5.6)"
-    },
-    "game_theory_analysis": {
-      "score": 0,
-      "factors": [
-        "Market mispricing possible (-6.0% edge)",
-        "Potential steam move developing"
-      ],
-      "description": "Market mispricing possible (-6.0% edge), Potential steam move developing"
-    },
-    "schedule_analysis": {
-      "score": 0,
-      "factors": [
-        "Neutral schedule situation (standard rest)"
-      ],
-      "description": "Neutral schedule situation (standard rest)"
-    },
-    "sharp_stories": [
-      "\ud83d\udcb0 MASSIVE EDGE: +28.0% sharp money on OVER"
-    ],
-    "season_type": "REG",
-    "data_quality": {
-      "status": "OK",
-      "target_date": "",
-      "sources": {
-        "queries": {
-          "name": "queries",
-          "path": "data/week17/week17_queries.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "file_week": 17
-        },
-        "referee_trends": {
-          "name": "referee_trends",
-          "path": "data/historical/sdql_results.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": []
-        },
-        "action_markets": {
-          "name": "action_markets",
-          "path": "data/action_all_markets_2026-12-29_.csv",
-          "rows": 48,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29"
-        },
-        "action_injuries": {
-          "name": "action_injuries",
-          "path": "data/action_injuries_2026-12-29_.csv",
-          "rows": 126,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29"
-        },
-        "action_weather": {
-          "name": "action_weather",
-          "path": "data/action_weather_2026-12-29_.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29"
-        },
-        "rotowire": {
-          "name": "rotowire",
-          "path": "data/rotowire_lineups_week17_2026-12-29_210803.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29",
-          "file_week": 17
-        }
-      },
-      "warnings": [],
-      "critical_warnings": [],
-      "degraded_sources": [],
-      "unsafe_sources": []
-    }
-  },
-  {
-    "matchup": "Minnesota Vikings @ New York Jets",
-    "matchup_key": "MIN@NYJ",
-    "away": "Minnesota Vikings",
-    "home": "New York Jets",
-    "away_tla": "MIN",
-    "home_tla": "NYJ",
-    "game_time": "Sat 1/3, 1:00 PM ET",
-    "classification": "\ud83d\udcca LEAN",
-    "classification_label": "SLIGHT EDGE",
-    "signal_classification": "\ud83c\udfaf TARGETED PLAY",
-    "signal_classification_label": "SOLID EDGE",
-    "signal_tier_score": 10,
-    "recommendation": "\ud83d\udc40 LEAN: OVER 37.5",
-    "pick_metadata": {
-      "market": "total",
-      "side": "OVER",
-      "score": 3,
-      "reasons": [
-        "sharp total edge"
-      ],
-      "spread_score": 0,
-      "total_score": 3,
-      "trace": {
-        "selector_version": "2026.9",
-        "market_candidates": {
-          "spread": {
-            "market": "spread",
-            "side": "AWAY",
-            "score": 0,
-            "threshold": 4,
-            "threshold_adjustments": [
-              {
-                "reason": "late REG season (wk 15+) historically poor ATS",
-                "delta": 1
-              }
-            ],
-            "cleared_threshold": false,
-            "requires_sharp_edge": true,
-            "has_sharp_edge": true,
-            "blocked": true,
-            "blockers": [
-              "team-rating conflict"
-            ],
-            "signals": [
-              {
-                "source": "sharp",
-                "side": "AWAY",
-                "score": 3,
-                "impact": 3,
-                "status": "aligned"
-              }
-            ],
-            "conflicts": [
-              {
-                "source": "team_rating",
-                "side": "HOME",
-                "score": 2,
-                "status": "conflict"
-              }
-            ],
-            "reasons": [
-              "sharp spread edge",
-              "team-rating edge conflicts"
-            ]
-          },
-          "total": {
-            "market": "total",
-            "side": "OVER",
-            "score": 3,
-            "threshold": 3,
-            "cleared_threshold": true,
-            "blocked": false,
-            "blockers": [],
-            "signals": [
-              {
-                "source": "sharp",
-                "side": "OVER",
-                "score": 3,
-                "impact": 3,
-                "status": "aligned"
-              }
-            ],
-            "conflicts": [],
-            "reasons": [
-              "sharp total edge"
-            ]
-          }
-        },
-        "final_decision": {
-          "market": "total",
-          "side": "OVER",
-          "score": 3,
-          "reason": "total candidate cleared threshold and ranked highest"
-        },
-        "source_policy": {
-          "status": "OK",
-          "blocked": false,
-          "unsafe_sources": [],
-          "critical_warnings": []
-        }
-      }
-    },
-    "recommendation_trace": {
-      "selector_version": "2026.9",
-      "market_candidates": {
-        "spread": {
-          "market": "spread",
-          "side": "AWAY",
-          "score": 0,
-          "threshold": 4,
-          "threshold_adjustments": [
-            {
-              "reason": "late REG season (wk 15+) historically poor ATS",
-              "delta": 1
-            }
-          ],
-          "cleared_threshold": false,
-          "requires_sharp_edge": true,
-          "has_sharp_edge": true,
-          "blocked": true,
-          "blockers": [
-            "team-rating conflict"
-          ],
-          "signals": [
-            {
-              "source": "sharp",
-              "side": "AWAY",
-              "score": 3,
-              "impact": 3,
-              "status": "aligned"
-            }
-          ],
-          "conflicts": [
-            {
-              "source": "team_rating",
-              "side": "HOME",
-              "score": 2,
-              "status": "conflict"
-            }
-          ],
-          "reasons": [
-            "sharp spread edge",
-            "team-rating edge conflicts"
-          ]
-        },
-        "total": {
-          "market": "total",
-          "side": "OVER",
-          "score": 3,
-          "threshold": 3,
-          "cleared_threshold": true,
-          "blocked": false,
-          "blockers": [],
-          "signals": [
-            {
-              "source": "sharp",
-              "side": "OVER",
-              "score": 3,
-              "impact": 3,
-              "status": "aligned"
-            }
-          ],
-          "conflicts": [],
-          "reasons": [
-            "sharp total edge"
-          ]
-        }
-      },
-      "final_decision": {
-        "market": "total",
-        "side": "OVER",
-        "score": 3,
-        "reason": "total candidate cleared threshold and ranked highest"
-      },
-      "source_policy": {
-        "status": "OK",
-        "blocked": false,
-        "unsafe_sources": [],
-        "critical_warnings": []
-      }
-    },
-    "model_version": "2026.9",
-    "tier_score": 5,
-    "total_score": 7.1,
-    "confidence": 7.1,
-    "sharp_analysis": {
-      "spread": {
-        "differential": 16.0,
-        "score": 3,
-        "direction": "AWAY",
-        "bets_pct": 58.0,
-        "money_pct": 74.0,
-        "line": "-4.5 (-110) | +4.5 (-110)",
-        "description": "AWAY (+16.0% edge)"
-      },
-      "total": {
-        "differential": 23.0,
-        "score": 3,
-        "direction": "OVER",
-        "bets_pct": 35.0,
-        "money_pct": 58.0,
-        "line": "o37.5 (-112) | u37.5 (-108)",
-        "description": "OVER (+23.0% edge)"
-      },
-      "moneyline": {
-        "differential": 1.0,
-        "score": 0,
-        "direction": "AWAY",
-        "bets_pct": 90.0,
-        "money_pct": 91.0,
-        "line": "-214 | +175",
-        "description": "AWAY (+1.0% edge)"
-      }
-    },
-    "weather_analysis": {
-      "score": 0,
-      "factors": [],
-      "description": "Good conditions"
-    },
-    "referee_analysis": {
-      "ats_pct": 70.0,
-      "ou_pct": 40.0,
-      "ats_score": 3,
-      "ou_score": -2,
-      "ats_tendency": "STRONG FAVORITE COVERAGE",
-      "ou_tendency": "UNDER TENDENCY",
-      "referee": "Alan Eck",
-      "factors": []
-    },
-    "injury_analysis": {
-      "away_injuries": [],
-      "home_injuries": [],
-      "away_impact": 0,
-      "home_impact": 0,
-      "score": 0,
-      "edge": "NO EDGE",
-      "description": "Found 0 high-impact injuries",
-      "factors": []
-    },
-    "situational_analysis": {
-      "score": -1,
-      "factors": [
-        "Late season - motivation concerns"
-      ],
-      "description": "Late season - motivation concerns"
+      "description": "Double-digit spread (10.5) - blowout risk, Late season - motivation concerns"
     },
     "statistical_analysis": {
       "score": 2,
       "factors": [
-        "Current-season value on home team (+8.3 pts; projected home margin +3.8)",
-        "Ratings: MIN +2.1, NYJ +4.4 (season 2026, REG pre-Week 17)"
+        "Current-season value on away team (4.9 pts; projected home margin +5.6)",
+        "Ratings: BAL -2.0, CIN +2.1 (season 2026, REG pre-Week 17)"
       ],
-      "description": "Current-season value on home team (+8.3 pts; projected home margin +3.8)"
+      "description": "Current-season value on away team (4.9 pts; projected home margin +5.6)"
     },
     "game_theory_analysis": {
       "score": 0,
       "factors": [
-        "Market inefficiency detected (+16.0% sharp edge)"
+        "Market mispricing possible (-7.0% edge)",
+        "Potential steam move developing"
       ],
-      "description": "Market inefficiency detected (+16.0% sharp edge)"
+      "description": "Market mispricing possible (-7.0% edge), Potential steam move developing"
     },
     "schedule_analysis": {
       "score": 0,
@@ -660,10 +329,7 @@
       "description": "Neutral schedule situation (standard rest)"
     },
     "sharp_stories": [
-      "\ud83c\udfaf SHARP CONSENSUS: Full alignment on away team across markets",
-      "\ud83d\udcc8 DIVERGENCE: Sharps on away team + OVER - expect shootout with road team prevailing",
-      "\ud83d\udcb0 MASSIVE EDGE: +16.0% sharp money on AWAY team",
-      "\ud83d\udcb0 MASSIVE EDGE: +23.0% sharp money on OVER"
+      "\ud83d\udcb0 MASSIVE EDGE: +31.0% sharp money on OVER"
     ],
     "season_type": "REG",
     "data_quality": {
@@ -689,42 +355,41 @@
         },
         "action_markets": {
           "name": "action_markets",
-          "path": "data/action_all_markets_2026-12-29_.csv",
+          "path": "data/action_all_markets_2026-12-30_.csv",
           "rows": 48,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29"
+          "filename_date": "2026-12-30",
+          "fetched_date": "2026-12-30"
         },
         "action_injuries": {
           "name": "action_injuries",
-          "path": "data/action_injuries_2026-12-29_.csv",
+          "path": "data/action_injuries_2026-12-30_.csv",
           "rows": 126,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29"
+          "filename_date": "2026-12-30"
         },
         "action_weather": {
           "name": "action_weather",
-          "path": "data/action_weather_2026-12-29_.csv",
+          "path": "data/action_weather_2026-12-30_.csv",
           "rows": 16,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29"
+          "filename_date": "2026-12-30"
         },
         "rotowire": {
           "name": "rotowire",
-          "path": "data/rotowire_lineups_week17_2026-12-29_210803.csv",
-          "rows": 16,
+          "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+          "rows": 4,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29",
-          "file_week": 17
+          "filename_date": "2026-01-18",
+          "fetched_date": "2026-01-18"
         }
       },
       "warnings": [],
@@ -734,19 +399,19 @@
     }
   },
   {
-    "matchup": "Washington Commanders @ Jacksonville Jaguars",
-    "matchup_key": "WAS@JAX",
-    "away": "Washington Commanders",
-    "home": "Jacksonville Jaguars",
-    "away_tla": "WAS",
-    "home_tla": "JAX",
-    "game_time": "Fri 1/2, 4:30 PM ET",
+    "matchup": "Los Angeles Rams @ Tampa Bay Buccaneers",
+    "matchup_key": "LAR@TB",
+    "away": "Los Angeles Rams",
+    "home": "Tampa Bay Buccaneers",
+    "away_tla": "LAR",
+    "home_tla": "TB",
+    "game_time": "Sat 1/3, 1:00 PM ET",
     "classification": "\ud83d\udcca LEAN",
     "classification_label": "SLIGHT EDGE",
     "signal_classification": "\ud83d\udcca LEAN",
     "signal_classification_label": "SLIGHT EDGE",
     "signal_tier_score": 5,
-    "recommendation": "\ud83d\udc40 LEAN: OVER 45.5",
+    "recommendation": "\ud83d\udc40 LEAN: OVER 40.5",
     "pick_metadata": {
       "market": "total",
       "side": "OVER",
@@ -754,7 +419,7 @@
       "reasons": [
         "sharp total edge"
       ],
-      "spread_score": 0,
+      "spread_score": 1,
       "total_score": 3,
       "trace": {
         "selector_version": "2026.9",
@@ -762,7 +427,7 @@
           "spread": {
             "market": "spread",
             "side": "AWAY",
-            "score": 0,
+            "score": 1,
             "threshold": 5,
             "threshold_adjustments": [
               {
@@ -781,37 +446,28 @@
             "cleared_threshold": false,
             "requires_sharp_edge": true,
             "has_sharp_edge": true,
-            "blocked": true,
-            "blockers": [
-              "team-rating conflict"
-            ],
+            "blocked": false,
+            "blockers": [],
             "signals": [
               {
                 "source": "sharp",
                 "side": "AWAY",
-                "score": 2,
-                "impact": 2,
+                "score": 1,
+                "impact": 1,
                 "status": "aligned"
               }
             ],
             "conflicts": [
               {
-                "source": "team_rating",
-                "side": "HOME",
-                "score": 1,
-                "status": "conflict"
-              },
-              {
                 "source": "injury",
                 "side": "HOME",
-                "score": -2.0,
+                "score": -4.0,
                 "impact": 0,
                 "status": "conflict"
               }
             ],
             "reasons": [
               "sharp spread edge",
-              "team-rating edge conflicts",
               "injury context conflicts"
             ]
           },
@@ -858,7 +514,7 @@
         "spread": {
           "market": "spread",
           "side": "AWAY",
-          "score": 0,
+          "score": 1,
           "threshold": 5,
           "threshold_adjustments": [
             {
@@ -877,37 +533,28 @@
           "cleared_threshold": false,
           "requires_sharp_edge": true,
           "has_sharp_edge": true,
-          "blocked": true,
-          "blockers": [
-            "team-rating conflict"
-          ],
+          "blocked": false,
+          "blockers": [],
           "signals": [
             {
               "source": "sharp",
               "side": "AWAY",
-              "score": 2,
-              "impact": 2,
+              "score": 1,
+              "impact": 1,
               "status": "aligned"
             }
           ],
           "conflicts": [
             {
-              "source": "team_rating",
-              "side": "HOME",
-              "score": 1,
-              "status": "conflict"
-            },
-            {
               "source": "injury",
               "side": "HOME",
-              "score": -2.0,
+              "score": -4.0,
               "impact": 0,
               "status": "conflict"
             }
           ],
           "reasons": [
             "sharp spread edge",
-            "team-rating edge conflicts",
             "injury context conflicts"
           ]
         },
@@ -949,35 +596,35 @@
     },
     "model_version": "2026.9",
     "tier_score": 5,
-    "total_score": 6.2,
-    "confidence": 6.2,
+    "total_score": 6.1,
+    "confidence": 6.1,
     "sharp_analysis": {
       "spread": {
-        "differential": 13.0,
-        "score": 2,
-        "direction": "AWAY",
-        "bets_pct": 50.0,
-        "money_pct": 63.0,
-        "line": "+6.5 (-110) | -6.5 (-110)",
-        "description": "AWAY (+13.0% edge)"
-      },
-      "total": {
-        "differential": 18.0,
-        "score": 3,
-        "direction": "OVER",
-        "bets_pct": 30.0,
-        "money_pct": 48.0,
-        "line": "o45.5 (-106) | u45.5 (-113)",
-        "description": "OVER (+18.0% edge)"
-      },
-      "moneyline": {
         "differential": 7.0,
         "score": 1,
         "direction": "AWAY",
-        "bets_pct": 6.0,
-        "money_pct": 13.0,
-        "line": "+236 | -295",
+        "bets_pct": 72.0,
+        "money_pct": 79.0,
+        "line": "-3.5 (-115) | +3.5 (-105)",
         "description": "AWAY (+7.0% edge)"
+      },
+      "total": {
+        "differential": 32.0,
+        "score": 3,
+        "direction": "OVER",
+        "bets_pct": 33.0,
+        "money_pct": 65.0,
+        "line": "o40.5 (-108) | u40.5 (-114)",
+        "description": "OVER (+32.0% edge)"
+      },
+      "moneyline": {
+        "differential": 2.0,
+        "score": 0,
+        "direction": "AWAY",
+        "bets_pct": 89.0,
+        "money_pct": 91.0,
+        "line": "-200 | +165",
+        "description": "AWAY (+2.0% edge)"
       }
     },
     "weather_analysis": {
@@ -986,31 +633,38 @@
       "description": "Good conditions"
     },
     "referee_analysis": {
-      "ats_pct": 38.6,
-      "ou_pct": 53.3,
-      "ats_score": -2,
-      "ou_score": 0,
-      "ats_tendency": "DOG-FRIENDLY",
-      "ou_tendency": "NEUTRAL TOTAL",
-      "referee": "Scott Novak",
+      "ats_pct": 64.0,
+      "ou_pct": 40.0,
+      "ats_score": 3,
+      "ou_score": -2,
+      "ats_tendency": "STRONG FAVORITE COVERAGE",
+      "ou_tendency": "UNDER TENDENCY",
+      "referee": "Ron Torbert",
       "factors": []
     },
     "injury_analysis": {
       "away_injuries": [
         {
-          "player": "Terry McLaurin",
+          "player": "Davante Adams",
           "position": "WR",
           "status": "Out",
-          "team": "Washington Commanders",
-          "team_tla": "WAS"
+          "team": "Los Angeles Rams",
+          "team_tla": "LAR"
+        },
+        {
+          "player": "Puka Nacua",
+          "position": "WR",
+          "status": "Out",
+          "team": "Los Angeles Rams",
+          "team_tla": "LAR"
         }
       ],
       "home_injuries": [],
-      "away_impact": 2.0,
+      "away_impact": 4.0,
       "home_impact": 0,
-      "score": -2.0,
+      "score": -4.0,
       "edge": "EDGE",
-      "description": "Found 1 high-impact injuries",
+      "description": "Found 2 high-impact injuries",
       "factors": []
     },
     "situational_analysis": {
@@ -1021,31 +675,32 @@
       "description": "Late season - motivation concerns"
     },
     "statistical_analysis": {
-      "score": 1,
+      "score": 0,
       "factors": [
-        "Modest current-season edge on home (2.1 pts; projected home margin +8.6)",
-        "Ratings: WAS -0.6, JAX +6.5 (season 2026, REG pre-Week 17)"
+        "No current-season team rating yet for 2026 REG Week 17"
       ],
-      "description": "Modest current-season edge on home (2.1 pts; projected home margin +8.6)"
+      "description": "No current-season team rating yet for 2026 REG Week 17"
     },
     "game_theory_analysis": {
       "score": 0,
       "factors": [
-        "Market inefficiency detected (+13.0% sharp edge)"
+        "Market mispricing possible (+7.0% edge)",
+        "Potential steam move developing",
+        "High contrarian value (fade the public)"
       ],
-      "description": "Market inefficiency detected (+13.0% sharp edge)"
+      "description": "Market mispricing possible (+7.0% edge), Potential steam move developing, High contrarian value (fade the public)"
     },
     "schedule_analysis": {
-      "score": 0,
+      "score": -1,
       "factors": [
-        "Neutral schedule situation (standard rest)"
+        "Minor rest edge (2 days)"
       ],
-      "description": "Neutral schedule situation (standard rest)"
+      "description": "Minor rest edge (2 days)"
     },
     "sharp_stories": [
       "\ud83c\udfaf SHARP CONSENSUS: Full alignment on away team across markets",
       "\ud83d\udcc8 DIVERGENCE: Sharps on away team + OVER - expect shootout with road team prevailing",
-      "\ud83d\udcb0 MASSIVE EDGE: +18.0% sharp money on OVER"
+      "\ud83d\udcb0 MASSIVE EDGE: +32.0% sharp money on OVER"
     ],
     "season_type": "REG",
     "data_quality": {
@@ -1071,418 +726,41 @@
         },
         "action_markets": {
           "name": "action_markets",
-          "path": "data/action_all_markets_2026-12-29_.csv",
+          "path": "data/action_all_markets_2026-12-30_.csv",
           "rows": 48,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29"
+          "filename_date": "2026-12-30",
+          "fetched_date": "2026-12-30"
         },
         "action_injuries": {
           "name": "action_injuries",
-          "path": "data/action_injuries_2026-12-29_.csv",
+          "path": "data/action_injuries_2026-12-30_.csv",
           "rows": 126,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29"
+          "filename_date": "2026-12-30"
         },
         "action_weather": {
           "name": "action_weather",
-          "path": "data/action_weather_2026-12-29_.csv",
+          "path": "data/action_weather_2026-12-30_.csv",
           "rows": 16,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29"
+          "filename_date": "2026-12-30"
         },
         "rotowire": {
           "name": "rotowire",
-          "path": "data/rotowire_lineups_week17_2026-12-29_210803.csv",
-          "rows": 16,
+          "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+          "rows": 4,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29",
-          "file_week": 17
-        }
-      },
-      "warnings": [],
-      "critical_warnings": [],
-      "degraded_sources": [],
-      "unsafe_sources": []
-    }
-  },
-  {
-    "matchup": "New Orleans Saints @ Atlanta Falcons",
-    "matchup_key": "NO@ATL",
-    "away": "New Orleans Saints",
-    "home": "Atlanta Falcons",
-    "away_tla": "NO",
-    "home_tla": "ATL",
-    "game_time": "Sat 1/3, 1:00 PM ET",
-    "classification": "\ud83d\udcca LEAN",
-    "classification_label": "SLIGHT EDGE",
-    "signal_classification": "\ud83d\udea8 TRAP GAME",
-    "signal_classification_label": "FADE PUBLIC",
-    "signal_tier_score": 4,
-    "recommendation": "\ud83d\udc40 LEAN: OVER 44.5",
-    "pick_metadata": {
-      "market": "total",
-      "side": "OVER",
-      "score": 3,
-      "reasons": [
-        "sharp total edge"
-      ],
-      "spread_score": 2,
-      "total_score": 3,
-      "trace": {
-        "selector_version": "2026.9",
-        "market_candidates": {
-          "spread": {
-            "market": "spread",
-            "side": "HOME",
-            "score": 2,
-            "threshold": 5,
-            "threshold_adjustments": [
-              {
-                "reason": "injury context present",
-                "delta": 1
-              },
-              {
-                "reason": "late REG season (wk 15+) historically poor ATS",
-                "delta": 1
-              },
-              {
-                "reason": "capped at the highest possible spread score (5)",
-                "delta": -1
-              }
-            ],
-            "cleared_threshold": false,
-            "requires_sharp_edge": true,
-            "has_sharp_edge": true,
-            "blocked": false,
-            "blockers": [],
-            "signals": [
-              {
-                "source": "sharp",
-                "side": "HOME",
-                "score": -2,
-                "impact": 2,
-                "status": "aligned"
-              }
-            ],
-            "conflicts": [
-              {
-                "source": "injury",
-                "side": "AWAY",
-                "score": 2.0,
-                "impact": 0,
-                "status": "conflict"
-              }
-            ],
-            "reasons": [
-              "sharp spread edge",
-              "injury context conflicts"
-            ]
-          },
-          "total": {
-            "market": "total",
-            "side": "OVER",
-            "score": 3,
-            "threshold": 3,
-            "cleared_threshold": true,
-            "blocked": false,
-            "blockers": [],
-            "signals": [
-              {
-                "source": "sharp",
-                "side": "OVER",
-                "score": 3,
-                "impact": 3,
-                "status": "aligned"
-              }
-            ],
-            "conflicts": [],
-            "reasons": [
-              "sharp total edge"
-            ]
-          }
-        },
-        "final_decision": {
-          "market": "total",
-          "side": "OVER",
-          "score": 3,
-          "reason": "total candidate cleared threshold and ranked highest"
-        },
-        "source_policy": {
-          "status": "OK",
-          "blocked": false,
-          "unsafe_sources": [],
-          "critical_warnings": []
-        }
-      }
-    },
-    "recommendation_trace": {
-      "selector_version": "2026.9",
-      "market_candidates": {
-        "spread": {
-          "market": "spread",
-          "side": "HOME",
-          "score": 2,
-          "threshold": 5,
-          "threshold_adjustments": [
-            {
-              "reason": "injury context present",
-              "delta": 1
-            },
-            {
-              "reason": "late REG season (wk 15+) historically poor ATS",
-              "delta": 1
-            },
-            {
-              "reason": "capped at the highest possible spread score (5)",
-              "delta": -1
-            }
-          ],
-          "cleared_threshold": false,
-          "requires_sharp_edge": true,
-          "has_sharp_edge": true,
-          "blocked": false,
-          "blockers": [],
-          "signals": [
-            {
-              "source": "sharp",
-              "side": "HOME",
-              "score": -2,
-              "impact": 2,
-              "status": "aligned"
-            }
-          ],
-          "conflicts": [
-            {
-              "source": "injury",
-              "side": "AWAY",
-              "score": 2.0,
-              "impact": 0,
-              "status": "conflict"
-            }
-          ],
-          "reasons": [
-            "sharp spread edge",
-            "injury context conflicts"
-          ]
-        },
-        "total": {
-          "market": "total",
-          "side": "OVER",
-          "score": 3,
-          "threshold": 3,
-          "cleared_threshold": true,
-          "blocked": false,
-          "blockers": [],
-          "signals": [
-            {
-              "source": "sharp",
-              "side": "OVER",
-              "score": 3,
-              "impact": 3,
-              "status": "aligned"
-            }
-          ],
-          "conflicts": [],
-          "reasons": [
-            "sharp total edge"
-          ]
-        }
-      },
-      "final_decision": {
-        "market": "total",
-        "side": "OVER",
-        "score": 3,
-        "reason": "total candidate cleared threshold and ranked highest"
-      },
-      "source_policy": {
-        "status": "OK",
-        "blocked": false,
-        "unsafe_sources": [],
-        "critical_warnings": []
-      }
-    },
-    "model_version": "2026.9",
-    "tier_score": 5,
-    "total_score": 4.4,
-    "confidence": 4.4,
-    "sharp_analysis": {
-      "spread": {
-        "differential": -10.0,
-        "score": -2,
-        "direction": "HOME",
-        "bets_pct": 65.0,
-        "money_pct": 55.0,
-        "line": "-3 (-108) | +3 (-110)",
-        "description": "HOME (-10.0% edge)"
-      },
-      "total": {
-        "differential": 19.0,
-        "score": 3,
-        "direction": "OVER",
-        "bets_pct": 26.0,
-        "money_pct": 45.0,
-        "line": "o44.5 (-114) | u44.5 (-106)",
-        "description": "OVER (+19.0% edge)"
-      },
-      "moneyline": {
-        "differential": 10.0,
-        "score": 2,
-        "direction": "AWAY",
-        "bets_pct": 77.0,
-        "money_pct": 87.0,
-        "line": "-161 | +135",
-        "description": "AWAY (+10.0% edge)"
-      }
-    },
-    "weather_analysis": {
-      "score": 0,
-      "factors": [
-        "Dome"
-      ],
-      "description": "Dome - no weather impact"
-    },
-    "referee_analysis": {
-      "ats_pct": 30.0,
-      "ou_pct": 57.1,
-      "ats_score": -3,
-      "ou_score": 0,
-      "ats_tendency": "DOG-FRIENDLY",
-      "ou_tendency": "OVER TENDENCY",
-      "referee": "Carl Cheffers",
-      "factors": []
-    },
-    "injury_analysis": {
-      "away_injuries": [],
-      "home_injuries": [
-        {
-          "player": "Drake London",
-          "position": "WR",
-          "status": "Questionable",
-          "team": "Atlanta Falcons",
-          "team_tla": "ATL"
-        },
-        {
-          "player": "Bijan Robinson",
-          "position": "RB",
-          "status": "Questionable",
-          "team": "Atlanta Falcons",
-          "team_tla": "ATL"
-        },
-        {
-          "player": "B. Robinson",
-          "position": "RB",
-          "status": "Q",
-          "team": "Atlanta Falcons",
-          "team_tla": "ATL",
-          "source": "rotowire"
-        }
-      ],
-      "away_impact": 0,
-      "home_impact": 2.0,
-      "score": 2.0,
-      "edge": "EDGE",
-      "description": "Found 3 high-impact injuries",
-      "factors": []
-    },
-    "situational_analysis": {
-      "score": -1,
-      "factors": [
-        "Late season - motivation concerns"
-      ],
-      "description": "Late season - motivation concerns"
-    },
-    "statistical_analysis": {
-      "score": 0,
-      "factors": [],
-      "description": "No significant statistical edge"
-    },
-    "game_theory_analysis": {
-      "score": 0,
-      "factors": [
-        "Market inefficiency detected (-10.0% sharp edge)"
-      ],
-      "description": "Market inefficiency detected (-10.0% sharp edge)"
-    },
-    "schedule_analysis": {
-      "score": 0,
-      "factors": [
-        "Neutral schedule situation (standard rest)"
-      ],
-      "description": "Neutral schedule situation (standard rest)"
-    },
-    "sharp_stories": [
-      "\ud83d\udcb0 MASSIVE EDGE: +19.0% sharp money on OVER"
-    ],
-    "season_type": "REG",
-    "data_quality": {
-      "status": "OK",
-      "target_date": "",
-      "sources": {
-        "queries": {
-          "name": "queries",
-          "path": "data/week17/week17_queries.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "file_week": 17
-        },
-        "referee_trends": {
-          "name": "referee_trends",
-          "path": "data/historical/sdql_results.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": []
-        },
-        "action_markets": {
-          "name": "action_markets",
-          "path": "data/action_all_markets_2026-12-29_.csv",
-          "rows": 48,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29"
-        },
-        "action_injuries": {
-          "name": "action_injuries",
-          "path": "data/action_injuries_2026-12-29_.csv",
-          "rows": 126,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29"
-        },
-        "action_weather": {
-          "name": "action_weather",
-          "path": "data/action_weather_2026-12-29_.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29"
-        },
-        "rotowire": {
-          "name": "rotowire",
-          "path": "data/rotowire_lineups_week17_2026-12-29_210803.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29",
-          "file_week": 17
+          "filename_date": "2026-01-18",
+          "fetched_date": "2026-01-18"
         }
       },
       "warnings": [],
@@ -1554,31 +832,31 @@
     "confidence": 4.9,
     "sharp_analysis": {
       "spread": {
-        "differential": 3.0,
+        "differential": 2.0,
         "score": 0,
         "direction": "AWAY",
-        "bets_pct": 76.0,
-        "money_pct": 79.0,
-        "line": "+4.5 (-111) | -4.5 (-108)",
-        "description": "AWAY (+3.0% edge)"
+        "bets_pct": 80.0,
+        "money_pct": 82.0,
+        "line": "+5.5 (-110) | -5.5 (-110)",
+        "description": "AWAY (+2.0% edge)"
       },
       "total": {
-        "differential": -14.0,
-        "score": -2,
+        "differential": -9.0,
+        "score": -1,
         "direction": "UNDER",
-        "bets_pct": 44.0,
-        "money_pct": 30.0,
-        "line": "o49.5 (-111) | u49.5 (-109)",
-        "description": "UNDER (-14.0% edge)"
+        "bets_pct": 50.0,
+        "money_pct": 41.0,
+        "line": "o49.5 (-110) | u49.5 (-109)",
+        "description": "UNDER (-9.0% edge)"
       },
       "moneyline": {
-        "differential": 6.0,
-        "score": 1,
+        "differential": 29.0,
+        "score": 3,
         "direction": "AWAY",
-        "bets_pct": 19.0,
-        "money_pct": 25.0,
-        "line": "+178 | -215",
-        "description": "AWAY (+6.0% edge)"
+        "bets_pct": 23.0,
+        "money_pct": 52.0,
+        "line": "+192 | -235",
+        "description": "AWAY (+29.0% edge)"
       }
     },
     "weather_analysis": {
@@ -1624,17 +902,18 @@
     "statistical_analysis": {
       "score": 2,
       "factors": [
-        "Current-season value on away team (3.0 pts; projected home margin +1.5)",
+        "Current-season value on away team (4.0 pts; projected home margin +1.5)",
         "Ratings: DET +4.9, CHI +4.9 (season 2026, REG pre-Week 17)"
       ],
-      "description": "Current-season value on away team (3.0 pts; projected home margin +1.5)"
+      "description": "Current-season value on away team (4.0 pts; projected home margin +1.5)"
     },
     "game_theory_analysis": {
       "score": 0,
       "factors": [
+        "Extreme public sentiment (80% on one side)",
         "High contrarian value (fade the public)"
       ],
-      "description": "High contrarian value (fade the public)"
+      "description": "Extreme public sentiment (80% on one side), High contrarian value (fade the public)"
     },
     "schedule_analysis": {
       "score": 2,
@@ -1670,42 +949,265 @@
         },
         "action_markets": {
           "name": "action_markets",
-          "path": "data/action_all_markets_2026-12-29_.csv",
+          "path": "data/action_all_markets_2026-12-30_.csv",
           "rows": 48,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29"
+          "filename_date": "2026-12-30",
+          "fetched_date": "2026-12-30"
         },
         "action_injuries": {
           "name": "action_injuries",
-          "path": "data/action_injuries_2026-12-29_.csv",
+          "path": "data/action_injuries_2026-12-30_.csv",
           "rows": 126,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29"
+          "filename_date": "2026-12-30"
         },
         "action_weather": {
           "name": "action_weather",
-          "path": "data/action_weather_2026-12-29_.csv",
+          "path": "data/action_weather_2026-12-30_.csv",
           "rows": 16,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29"
+          "filename_date": "2026-12-30"
         },
         "rotowire": {
           "name": "rotowire",
-          "path": "data/rotowire_lineups_week17_2026-12-29_210803.csv",
+          "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+          "rows": 4,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-01-18",
+          "fetched_date": "2026-01-18"
+        }
+      },
+      "warnings": [],
+      "critical_warnings": [],
+      "degraded_sources": [],
+      "unsafe_sources": []
+    }
+  },
+  {
+    "matchup": "Washington Commanders @ Jacksonville Jaguars",
+    "matchup_key": "WAS@JAX",
+    "away": "Washington Commanders",
+    "home": "Jacksonville Jaguars",
+    "away_tla": "WAS",
+    "home_tla": "JAX",
+    "game_time": "Fri 1/2, 4:30 PM ET",
+    "classification": "\u26a0\ufe0f PASS",
+    "classification_label": "PASS",
+    "signal_classification": "\u26a0\ufe0f LANDMINE",
+    "signal_classification_label": "PASS",
+    "signal_tier_score": 3,
+    "recommendation": "\u26a0\ufe0f PASS: Mixed signals, no clear edge identified",
+    "pick_metadata": {
+      "market": "none",
+      "reason": "landmine classification",
+      "spread_score": null,
+      "total_score": null,
+      "signal_classification": null,
+      "trace": {
+        "selector_version": "2026.9",
+        "market_candidates": {
+          "spread": {},
+          "total": {}
+        },
+        "final_decision": {
+          "market": "none",
+          "side": null,
+          "reason": "signal classification was LANDMINE"
+        },
+        "source_policy": {
+          "status": "OK",
+          "blocked": false,
+          "unsafe_sources": [],
+          "critical_warnings": []
+        }
+      }
+    },
+    "recommendation_trace": {
+      "selector_version": "2026.9",
+      "market_candidates": {
+        "spread": {},
+        "total": {}
+      },
+      "final_decision": {
+        "market": "none",
+        "side": null,
+        "reason": "signal classification was LANDMINE"
+      },
+      "source_policy": {
+        "status": "OK",
+        "blocked": false,
+        "unsafe_sources": [],
+        "critical_warnings": []
+      }
+    },
+    "model_version": "2026.9",
+    "tier_score": 3,
+    "total_score": 4.7,
+    "confidence": 4.7,
+    "sharp_analysis": {
+      "spread": {
+        "differential": 6.0,
+        "score": 1,
+        "direction": "AWAY",
+        "bets_pct": 51.0,
+        "money_pct": 57.0,
+        "line": "+6.5 (-110) | -6.5 (-110)",
+        "description": "AWAY (+6.0% edge)"
+      },
+      "total": {
+        "differential": 15.0,
+        "score": 3,
+        "direction": "OVER",
+        "bets_pct": 35.0,
+        "money_pct": 50.0,
+        "line": "o43.5 (-111) | u43.5 (-108)",
+        "description": "OVER (+15.0% edge)"
+      },
+      "moneyline": {
+        "differential": 6.0,
+        "score": 1,
+        "direction": "AWAY",
+        "bets_pct": 6.0,
+        "money_pct": 12.0,
+        "line": "+236 | -295",
+        "description": "AWAY (+6.0% edge)"
+      }
+    },
+    "weather_analysis": {
+      "score": 0,
+      "factors": [],
+      "description": "Good conditions"
+    },
+    "referee_analysis": {
+      "ats_pct": 38.6,
+      "ou_pct": 53.3,
+      "ats_score": -2,
+      "ou_score": 0,
+      "ats_tendency": "DOG-FRIENDLY",
+      "ou_tendency": "NEUTRAL TOTAL",
+      "referee": "Scott Novak",
+      "factors": []
+    },
+    "injury_analysis": {
+      "away_injuries": [
+        {
+          "player": "Terry McLaurin",
+          "position": "WR",
+          "status": "Out",
+          "team": "Washington Commanders",
+          "team_tla": "WAS"
+        }
+      ],
+      "home_injuries": [],
+      "away_impact": 2.0,
+      "home_impact": 0,
+      "score": -2.0,
+      "edge": "EDGE",
+      "description": "Found 1 high-impact injuries",
+      "factors": []
+    },
+    "situational_analysis": {
+      "score": -1,
+      "factors": [
+        "Late season - motivation concerns"
+      ],
+      "description": "Late season - motivation concerns"
+    },
+    "statistical_analysis": {
+      "score": 1,
+      "factors": [
+        "Modest current-season edge on home (2.1 pts; projected home margin +8.6)",
+        "Ratings: WAS -0.6, JAX +6.5 (season 2026, REG pre-Week 17)"
+      ],
+      "description": "Modest current-season edge on home (2.1 pts; projected home margin +8.6)"
+    },
+    "game_theory_analysis": {
+      "score": 0,
+      "factors": [
+        "Market mispricing possible (+6.0% edge)"
+      ],
+      "description": "Market mispricing possible (+6.0% edge)"
+    },
+    "schedule_analysis": {
+      "score": 0,
+      "factors": [
+        "Neutral schedule situation (standard rest)"
+      ],
+      "description": "Neutral schedule situation (standard rest)"
+    },
+    "sharp_stories": [
+      "\ud83c\udfaf SHARP CONSENSUS: Full alignment on away team across markets",
+      "\ud83d\udcc8 DIVERGENCE: Sharps on away team + OVER - expect shootout with road team prevailing",
+      "\ud83d\udcb0 MASSIVE EDGE: +15.0% sharp money on OVER"
+    ],
+    "season_type": "REG",
+    "data_quality": {
+      "status": "OK",
+      "target_date": "",
+      "sources": {
+        "queries": {
+          "name": "queries",
+          "path": "data/week17/week17_queries.csv",
           "rows": 16,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29",
           "file_week": 17
+        },
+        "referee_trends": {
+          "name": "referee_trends",
+          "path": "data/historical/sdql_results.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": []
+        },
+        "action_markets": {
+          "name": "action_markets",
+          "path": "data/action_all_markets_2026-12-30_.csv",
+          "rows": 48,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30",
+          "fetched_date": "2026-12-30"
+        },
+        "action_injuries": {
+          "name": "action_injuries",
+          "path": "data/action_injuries_2026-12-30_.csv",
+          "rows": 126,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30"
+        },
+        "action_weather": {
+          "name": "action_weather",
+          "path": "data/action_weather_2026-12-30_.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30"
+        },
+        "rotowire": {
+          "name": "rotowire",
+          "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+          "rows": 4,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-01-18",
+          "fetched_date": "2026-01-18"
         }
       },
       "warnings": [],
@@ -1773,43 +1275,41 @@
     },
     "model_version": "2026.9",
     "tier_score": 3,
-    "total_score": 4.8,
-    "confidence": 4.8,
+    "total_score": 4.3,
+    "confidence": 4.3,
     "sharp_analysis": {
       "spread": {
-        "differential": 25.0,
+        "differential": 19.0,
         "score": 3,
         "direction": "AWAY",
-        "bets_pct": 36.0,
-        "money_pct": 61.0,
+        "bets_pct": 33.0,
+        "money_pct": 52.0,
         "line": "+3.5 (-112) | -3.5 (-107)",
-        "description": "AWAY (+25.0% edge)"
+        "description": "AWAY (+19.0% edge)"
       },
       "total": {
-        "differential": -6.0,
+        "differential": -7.0,
         "score": -1,
         "direction": "UNDER",
-        "bets_pct": 34.0,
-        "money_pct": 28.0,
+        "bets_pct": 37.0,
+        "money_pct": 30.0,
         "line": "o41.5 (-112) | u41.5 (-108)",
-        "description": "UNDER (-6.0% edge)"
+        "description": "UNDER (-7.0% edge)"
       },
       "moneyline": {
         "differential": -2.0,
         "score": 0,
         "direction": "HOME",
-        "bets_pct": 6.0,
-        "money_pct": 4.0,
-        "line": "+150 | -182",
+        "bets_pct": 7.0,
+        "money_pct": 5.0,
+        "line": "+151 | -182",
         "description": "HOME (-2.0% edge)"
       }
     },
     "weather_analysis": {
-      "score": 1,
-      "factors": [
-        "Cold weather (35\u00b0F)"
-      ],
-      "description": "Cold weather (35\u00b0F)"
+      "score": 0,
+      "factors": [],
+      "description": "Good conditions"
     },
     "referee_analysis": {
       "ats_pct": 45.0,
@@ -1846,9 +1346,9 @@
     "game_theory_analysis": {
       "score": 0,
       "factors": [
-        "Market inefficiency detected (+25.0% sharp edge)"
+        "Market inefficiency detected (+19.0% sharp edge)"
       ],
-      "description": "Market inefficiency detected (+25.0% sharp edge)"
+      "description": "Market inefficiency detected (+19.0% sharp edge)"
     },
     "schedule_analysis": {
       "score": -1,
@@ -1859,7 +1359,7 @@
     },
     "sharp_stories": [
       "\u26a0\ufe0f DIVERGENCE: Sharps on away team but UNDER - expect low-scoring road win",
-      "\ud83d\udcb0 MASSIVE EDGE: +25.0% sharp money on AWAY team"
+      "\ud83d\udcb0 MASSIVE EDGE: +19.0% sharp money on AWAY team"
     ],
     "season_type": "REG",
     "data_quality": {
@@ -1885,934 +1385,41 @@
         },
         "action_markets": {
           "name": "action_markets",
-          "path": "data/action_all_markets_2026-12-29_.csv",
+          "path": "data/action_all_markets_2026-12-30_.csv",
           "rows": 48,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29"
+          "filename_date": "2026-12-30",
+          "fetched_date": "2026-12-30"
         },
         "action_injuries": {
           "name": "action_injuries",
-          "path": "data/action_injuries_2026-12-29_.csv",
+          "path": "data/action_injuries_2026-12-30_.csv",
           "rows": 126,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29"
+          "filename_date": "2026-12-30"
         },
         "action_weather": {
           "name": "action_weather",
-          "path": "data/action_weather_2026-12-29_.csv",
+          "path": "data/action_weather_2026-12-30_.csv",
           "rows": 16,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29"
+          "filename_date": "2026-12-30"
         },
         "rotowire": {
           "name": "rotowire",
-          "path": "data/rotowire_lineups_week17_2026-12-29_210803.csv",
-          "rows": 16,
+          "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+          "rows": 4,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29",
-          "file_week": 17
-        }
-      },
-      "warnings": [],
-      "critical_warnings": [],
-      "degraded_sources": [],
-      "unsafe_sources": []
-    }
-  },
-  {
-    "matchup": "Los Angeles Rams @ Tampa Bay Buccaneers",
-    "matchup_key": "LAR@TB",
-    "away": "Los Angeles Rams",
-    "home": "Tampa Bay Buccaneers",
-    "away_tla": "LAR",
-    "home_tla": "TB",
-    "game_time": "Sat 1/3, 1:00 PM ET",
-    "classification": "\u26a0\ufe0f PASS",
-    "classification_label": "PASS",
-    "signal_classification": "\u26a0\ufe0f LANDMINE",
-    "signal_classification_label": "PASS",
-    "signal_tier_score": 3,
-    "recommendation": "\u26a0\ufe0f PASS: Mixed signals, no clear edge identified",
-    "pick_metadata": {
-      "market": "none",
-      "reason": "landmine classification",
-      "spread_score": null,
-      "total_score": null,
-      "signal_classification": null,
-      "trace": {
-        "selector_version": "2026.9",
-        "market_candidates": {
-          "spread": {},
-          "total": {}
-        },
-        "final_decision": {
-          "market": "none",
-          "side": null,
-          "reason": "signal classification was LANDMINE"
-        },
-        "source_policy": {
-          "status": "OK",
-          "blocked": false,
-          "unsafe_sources": [],
-          "critical_warnings": []
-        }
-      }
-    },
-    "recommendation_trace": {
-      "selector_version": "2026.9",
-      "market_candidates": {
-        "spread": {},
-        "total": {}
-      },
-      "final_decision": {
-        "market": "none",
-        "side": null,
-        "reason": "signal classification was LANDMINE"
-      },
-      "source_policy": {
-        "status": "OK",
-        "blocked": false,
-        "unsafe_sources": [],
-        "critical_warnings": []
-      }
-    },
-    "model_version": "2026.9",
-    "tier_score": 3,
-    "total_score": 4.6,
-    "confidence": 4.6,
-    "sharp_analysis": {
-      "spread": {
-        "differential": 4.0,
-        "score": 0,
-        "direction": "AWAY",
-        "bets_pct": 69.0,
-        "money_pct": 73.0,
-        "line": "-3.5 (-115) | +3.5 (-105)",
-        "description": "AWAY (+4.0% edge)"
-      },
-      "total": {
-        "differential": 35.0,
-        "score": 3,
-        "direction": "OVER",
-        "bets_pct": 30.0,
-        "money_pct": 65.0,
-        "line": "o40.5 (-106) | u40.5 (-115)",
-        "description": "OVER (+35.0% edge)"
-      },
-      "moneyline": {
-        "differential": 1.0,
-        "score": 0,
-        "direction": "AWAY",
-        "bets_pct": 89.0,
-        "money_pct": 90.0,
-        "line": "-200 | +165",
-        "description": "AWAY (+1.0% edge)"
-      }
-    },
-    "weather_analysis": {
-      "score": 0,
-      "factors": [],
-      "description": "Good conditions"
-    },
-    "referee_analysis": {
-      "ats_pct": 64.0,
-      "ou_pct": 40.0,
-      "ats_score": 3,
-      "ou_score": -2,
-      "ats_tendency": "STRONG FAVORITE COVERAGE",
-      "ou_tendency": "UNDER TENDENCY",
-      "referee": "Ron Torbert",
-      "factors": []
-    },
-    "injury_analysis": {
-      "away_injuries": [
-        {
-          "player": "Davante Adams",
-          "position": "WR",
-          "status": "Out",
-          "team": "Los Angeles Rams",
-          "team_tla": "LAR"
-        },
-        {
-          "player": "Puka Nacua",
-          "position": "WR",
-          "status": "Out",
-          "team": "Los Angeles Rams",
-          "team_tla": "LAR"
-        }
-      ],
-      "home_injuries": [],
-      "away_impact": 4.0,
-      "home_impact": 0,
-      "score": -4.0,
-      "edge": "EDGE",
-      "description": "Found 2 high-impact injuries",
-      "factors": []
-    },
-    "situational_analysis": {
-      "score": -1,
-      "factors": [
-        "Late season - motivation concerns"
-      ],
-      "description": "Late season - motivation concerns"
-    },
-    "statistical_analysis": {
-      "score": 0,
-      "factors": [
-        "No current-season team rating yet for 2026 REG Week 17"
-      ],
-      "description": "No current-season team rating yet for 2026 REG Week 17"
-    },
-    "game_theory_analysis": {
-      "score": 0,
-      "factors": [],
-      "description": "Standard market dynamics"
-    },
-    "schedule_analysis": {
-      "score": -1,
-      "factors": [
-        "Minor rest edge (2 days)"
-      ],
-      "description": "Minor rest edge (2 days)"
-    },
-    "sharp_stories": [
-      "\ud83d\udcc8 DIVERGENCE: Sharps on away team + OVER - expect shootout with road team prevailing",
-      "\ud83d\udcb0 MASSIVE EDGE: +35.0% sharp money on OVER"
-    ],
-    "season_type": "REG",
-    "data_quality": {
-      "status": "OK",
-      "target_date": "",
-      "sources": {
-        "queries": {
-          "name": "queries",
-          "path": "data/week17/week17_queries.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "file_week": 17
-        },
-        "referee_trends": {
-          "name": "referee_trends",
-          "path": "data/historical/sdql_results.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": []
-        },
-        "action_markets": {
-          "name": "action_markets",
-          "path": "data/action_all_markets_2026-12-29_.csv",
-          "rows": 48,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29"
-        },
-        "action_injuries": {
-          "name": "action_injuries",
-          "path": "data/action_injuries_2026-12-29_.csv",
-          "rows": 126,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29"
-        },
-        "action_weather": {
-          "name": "action_weather",
-          "path": "data/action_weather_2026-12-29_.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29"
-        },
-        "rotowire": {
-          "name": "rotowire",
-          "path": "data/rotowire_lineups_week17_2026-12-29_210803.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29",
-          "file_week": 17
-        }
-      },
-      "warnings": [],
-      "critical_warnings": [],
-      "degraded_sources": [],
-      "unsafe_sources": []
-    }
-  },
-  {
-    "matchup": "Buffalo Bills @ Miami Dolphins",
-    "matchup_key": "BUF@MIA",
-    "away": "Buffalo Bills",
-    "home": "Miami Dolphins",
-    "away_tla": "BUF",
-    "home_tla": "MIA",
-    "game_time": "Sat 1/3, 1:00 PM ET",
-    "classification": "\u26a0\ufe0f PASS",
-    "classification_label": "PASS",
-    "signal_classification": "\u26a0\ufe0f LANDMINE",
-    "signal_classification_label": "PASS",
-    "signal_tier_score": 3,
-    "recommendation": "\u26a0\ufe0f PASS: Mixed signals, no clear edge identified",
-    "pick_metadata": {
-      "market": "none",
-      "reason": "landmine classification",
-      "spread_score": null,
-      "total_score": null,
-      "signal_classification": null,
-      "trace": {
-        "selector_version": "2026.9",
-        "market_candidates": {
-          "spread": {},
-          "total": {}
-        },
-        "final_decision": {
-          "market": "none",
-          "side": null,
-          "reason": "signal classification was LANDMINE"
-        },
-        "source_policy": {
-          "status": "OK",
-          "blocked": false,
-          "unsafe_sources": [],
-          "critical_warnings": []
-        }
-      }
-    },
-    "recommendation_trace": {
-      "selector_version": "2026.9",
-      "market_candidates": {
-        "spread": {},
-        "total": {}
-      },
-      "final_decision": {
-        "market": "none",
-        "side": null,
-        "reason": "signal classification was LANDMINE"
-      },
-      "source_policy": {
-        "status": "OK",
-        "blocked": false,
-        "unsafe_sources": [],
-        "critical_warnings": []
-      }
-    },
-    "model_version": "2026.9",
-    "tier_score": 3,
-    "total_score": 3.9,
-    "confidence": 3.9,
-    "sharp_analysis": {
-      "spread": {
-        "differential": 9.0,
-        "score": 1,
-        "direction": "AWAY",
-        "bets_pct": 70.0,
-        "money_pct": 79.0,
-        "line": "-16.5 (-118) | +16.5 (-102)",
-        "description": "AWAY (+9.0% edge)"
-      },
-      "total": {
-        "differential": -9.0,
-        "score": -1,
-        "direction": "UNDER",
-        "bets_pct": 39.0,
-        "money_pct": 30.0,
-        "line": "o43.5 (-113) | u43.5 (-108)",
-        "description": "UNDER (-9.0% edge)"
-      },
-      "moneyline": {
-        "differential": -6.0,
-        "score": -1,
-        "direction": "HOME",
-        "bets_pct": 97.0,
-        "money_pct": 91.0,
-        "line": "-1620 | +942",
-        "description": "HOME (-6.0% edge)"
-      }
-    },
-    "weather_analysis": {
-      "score": 0,
-      "factors": [],
-      "description": "Good conditions"
-    },
-    "referee_analysis": {
-      "ats_pct": 56.2,
-      "ou_pct": 31.2,
-      "ats_score": 2,
-      "ou_score": -2,
-      "ats_tendency": "STRONG FAVORITE COVERAGE",
-      "ou_tendency": "UNDER TENDENCY",
-      "referee": "Shawn Hochuli",
-      "factors": []
-    },
-    "injury_analysis": {
-      "away_injuries": [],
-      "home_injuries": [
-        {
-          "player": "De'Von Achane",
-          "position": "RB",
-          "status": "Out",
-          "team": "Miami Dolphins",
-          "team_tla": "MIA"
-        }
-      ],
-      "away_impact": 0,
-      "home_impact": 1.5,
-      "score": 1.5,
-      "edge": "NO EDGE",
-      "description": "Found 1 high-impact injuries",
-      "factors": []
-    },
-    "situational_analysis": {
-      "score": -2,
-      "factors": [
-        "Large spread (16.5) - potential cupcake game",
-        "Late season - motivation concerns"
-      ],
-      "description": "Large spread (16.5) - potential cupcake game, Late season - motivation concerns"
-    },
-    "statistical_analysis": {
-      "score": 1,
-      "factors": [
-        "Modest current-season edge on home (2.5 pts; projected home margin -14.0)",
-        "Ratings: BUF +5.5, MIA -10.0 (season 2026, REG pre-Week 17)"
-      ],
-      "description": "Modest current-season edge on home (2.5 pts; projected home margin -14.0)"
-    },
-    "game_theory_analysis": {
-      "score": 0,
-      "factors": [
-        "Market mispricing possible (+9.0% edge)",
-        "STEAM MOVE: Sharps heavily against public",
-        "High contrarian value (fade the public)"
-      ],
-      "description": "Market mispricing possible (+9.0% edge), STEAM MOVE: Sharps heavily against public, High contrarian value (fade the public)"
-    },
-    "schedule_analysis": {
-      "score": -1,
-      "factors": [
-        "Minor rest edge (2 days)"
-      ],
-      "description": "Minor rest edge (2 days)"
-    },
-    "sharp_stories": [
-      "\u26a0\ufe0f DIVERGENCE: Sharps on away team but UNDER - expect low-scoring road win"
-    ],
-    "season_type": "REG",
-    "data_quality": {
-      "status": "OK",
-      "target_date": "",
-      "sources": {
-        "queries": {
-          "name": "queries",
-          "path": "data/week17/week17_queries.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "file_week": 17
-        },
-        "referee_trends": {
-          "name": "referee_trends",
-          "path": "data/historical/sdql_results.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": []
-        },
-        "action_markets": {
-          "name": "action_markets",
-          "path": "data/action_all_markets_2026-12-29_.csv",
-          "rows": 48,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29"
-        },
-        "action_injuries": {
-          "name": "action_injuries",
-          "path": "data/action_injuries_2026-12-29_.csv",
-          "rows": 126,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29"
-        },
-        "action_weather": {
-          "name": "action_weather",
-          "path": "data/action_weather_2026-12-29_.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29"
-        },
-        "rotowire": {
-          "name": "rotowire",
-          "path": "data/rotowire_lineups_week17_2026-12-29_210803.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29",
-          "file_week": 17
-        }
-      },
-      "warnings": [],
-      "critical_warnings": [],
-      "degraded_sources": [],
-      "unsafe_sources": []
-    }
-  },
-  {
-    "matchup": "Kansas City Chiefs @ Los Angeles Chargers",
-    "matchup_key": "KC@LAC",
-    "away": "Kansas City Chiefs",
-    "home": "Los Angeles Chargers",
-    "away_tla": "KC",
-    "home_tla": "LAC",
-    "game_time": "Fri 1/2, 8:00 PM ET",
-    "classification": "\u26a0\ufe0f PASS",
-    "classification_label": "PASS",
-    "signal_classification": "\u26a0\ufe0f LANDMINE",
-    "signal_classification_label": "PASS",
-    "signal_tier_score": 3,
-    "recommendation": "\u26a0\ufe0f PASS: Mixed signals, no clear edge identified",
-    "pick_metadata": {
-      "market": "none",
-      "reason": "landmine classification",
-      "spread_score": null,
-      "total_score": null,
-      "signal_classification": null,
-      "trace": {
-        "selector_version": "2026.9",
-        "market_candidates": {
-          "spread": {},
-          "total": {}
-        },
-        "final_decision": {
-          "market": "none",
-          "side": null,
-          "reason": "signal classification was LANDMINE"
-        },
-        "source_policy": {
-          "status": "OK",
-          "blocked": false,
-          "unsafe_sources": [],
-          "critical_warnings": []
-        }
-      }
-    },
-    "recommendation_trace": {
-      "selector_version": "2026.9",
-      "market_candidates": {
-        "spread": {},
-        "total": {}
-      },
-      "final_decision": {
-        "market": "none",
-        "side": null,
-        "reason": "signal classification was LANDMINE"
-      },
-      "source_policy": {
-        "status": "OK",
-        "blocked": false,
-        "unsafe_sources": [],
-        "critical_warnings": []
-      }
-    },
-    "model_version": "2026.9",
-    "tier_score": 3,
-    "total_score": 2.9,
-    "confidence": 2.9,
-    "sharp_analysis": {
-      "spread": {
-        "differential": 5.0,
-        "score": 1,
-        "direction": "AWAY",
-        "bets_pct": 78.0,
-        "money_pct": 83.0,
-        "line": "-7.5 (-105) | +7.5 (-115)",
-        "description": "AWAY (+5.0% edge)"
-      },
-      "total": {
-        "differential": 24.0,
-        "score": 3,
-        "direction": "OVER",
-        "bets_pct": 32.0,
-        "money_pct": 56.0,
-        "line": "o43.5 (-108) | u43.5 (-111)",
-        "description": "OVER (+24.0% edge)"
-      },
-      "moneyline": {
-        "differential": 1.0,
-        "score": 0,
-        "direction": "AWAY",
-        "bets_pct": 97.0,
-        "money_pct": 98.0,
-        "line": "-385 | +310",
-        "description": "AWAY (+1.0% edge)"
-      }
-    },
-    "weather_analysis": {
-      "score": 0,
-      "factors": [],
-      "description": "Good conditions"
-    },
-    "referee_analysis": {
-      "ats_pct": 42.9,
-      "ou_pct": 50.0,
-      "ats_score": 0,
-      "ou_score": 0,
-      "ats_tendency": "DOG-FRIENDLY",
-      "ou_tendency": "NEUTRAL TOTAL",
-      "referee": "Land Clark",
-      "factors": []
-    },
-    "injury_analysis": {
-      "away_injuries": [
-        {
-          "player": "Patrick Mahomes",
-          "position": "QB",
-          "status": "Questionable",
-          "team": "Kansas City Chiefs",
-          "team_tla": "KC"
-        }
-      ],
-      "home_injuries": [],
-      "away_impact": 2.0,
-      "home_impact": 0,
-      "score": -2.0,
-      "edge": "EDGE",
-      "description": "Found 1 high-impact injuries",
-      "factors": []
-    },
-    "situational_analysis": {
-      "score": -1,
-      "factors": [
-        "Late season - motivation concerns"
-      ],
-      "description": "Late season - motivation concerns"
-    },
-    "statistical_analysis": {
-      "score": 0,
-      "factors": [],
-      "description": "No significant statistical edge"
-    },
-    "game_theory_analysis": {
-      "score": 0,
-      "factors": [
-        "Market mispricing possible (+5.0% edge)",
-        "Potential steam move developing",
-        "High contrarian value (fade the public)"
-      ],
-      "description": "Market mispricing possible (+5.0% edge), Potential steam move developing, High contrarian value (fade the public)"
-    },
-    "schedule_analysis": {
-      "score": 0,
-      "factors": [
-        "Neutral schedule situation (standard rest)"
-      ],
-      "description": "Neutral schedule situation (standard rest)"
-    },
-    "sharp_stories": [
-      "\ud83c\udfaf SHARP CONSENSUS: Full alignment on away team across markets",
-      "\ud83d\udcc8 DIVERGENCE: Sharps on away team + OVER - expect shootout with road team prevailing",
-      "\ud83d\udcb0 MASSIVE EDGE: +24.0% sharp money on OVER"
-    ],
-    "season_type": "REG",
-    "data_quality": {
-      "status": "OK",
-      "target_date": "",
-      "sources": {
-        "queries": {
-          "name": "queries",
-          "path": "data/week17/week17_queries.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "file_week": 17
-        },
-        "referee_trends": {
-          "name": "referee_trends",
-          "path": "data/historical/sdql_results.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": []
-        },
-        "action_markets": {
-          "name": "action_markets",
-          "path": "data/action_all_markets_2026-12-29_.csv",
-          "rows": 48,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29"
-        },
-        "action_injuries": {
-          "name": "action_injuries",
-          "path": "data/action_injuries_2026-12-29_.csv",
-          "rows": 126,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29"
-        },
-        "action_weather": {
-          "name": "action_weather",
-          "path": "data/action_weather_2026-12-29_.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29"
-        },
-        "rotowire": {
-          "name": "rotowire",
-          "path": "data/rotowire_lineups_week17_2026-12-29_210803.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29",
-          "file_week": 17
-        }
-      },
-      "warnings": [],
-      "critical_warnings": [],
-      "degraded_sources": [],
-      "unsafe_sources": []
-    }
-  },
-  {
-    "matchup": "Seattle Seahawks @ Carolina Panthers",
-    "matchup_key": "SEA@CAR",
-    "away": "Seattle Seahawks",
-    "home": "Carolina Panthers",
-    "away_tla": "SEA",
-    "home_tla": "CAR",
-    "game_time": "Sat 1/3, 1:00 PM ET",
-    "classification": "\u26a0\ufe0f PASS",
-    "classification_label": "PASS",
-    "signal_classification": "\u26a0\ufe0f LANDMINE",
-    "signal_classification_label": "PASS",
-    "signal_tier_score": 3,
-    "recommendation": "\u26a0\ufe0f PASS: Mixed signals, no clear edge identified",
-    "pick_metadata": {
-      "market": "none",
-      "reason": "landmine classification",
-      "spread_score": null,
-      "total_score": null,
-      "signal_classification": null,
-      "trace": {
-        "selector_version": "2026.9",
-        "market_candidates": {
-          "spread": {},
-          "total": {}
-        },
-        "final_decision": {
-          "market": "none",
-          "side": null,
-          "reason": "signal classification was LANDMINE"
-        },
-        "source_policy": {
-          "status": "OK",
-          "blocked": false,
-          "unsafe_sources": [],
-          "critical_warnings": []
-        }
-      }
-    },
-    "recommendation_trace": {
-      "selector_version": "2026.9",
-      "market_candidates": {
-        "spread": {},
-        "total": {}
-      },
-      "final_decision": {
-        "market": "none",
-        "side": null,
-        "reason": "signal classification was LANDMINE"
-      },
-      "source_policy": {
-        "status": "OK",
-        "blocked": false,
-        "unsafe_sources": [],
-        "critical_warnings": []
-      }
-    },
-    "model_version": "2026.9",
-    "tier_score": 3,
-    "total_score": 2.8,
-    "confidence": 2.8,
-    "sharp_analysis": {
-      "spread": {
-        "differential": 10.0,
-        "score": 2,
-        "direction": "AWAY",
-        "bets_pct": 50.0,
-        "money_pct": 60.0,
-        "line": "-3.5 (-102) | +3.5 (-118)",
-        "description": "AWAY (+10.0% edge)"
-      },
-      "total": {
-        "differential": -15.0,
-        "score": -3,
-        "direction": "UNDER",
-        "bets_pct": 60.0,
-        "money_pct": 45.0,
-        "line": "o45.5 (-108) | u45.5 (-112)",
-        "description": "UNDER (-15.0% edge)"
-      },
-      "moneyline": {
-        "differential": 2.0,
-        "score": 0,
-        "direction": "AWAY",
-        "bets_pct": 86.0,
-        "money_pct": 88.0,
-        "line": "-176 | +148",
-        "description": "AWAY (+2.0% edge)"
-      }
-    },
-    "weather_analysis": {
-      "score": 0,
-      "factors": [],
-      "description": "Good conditions"
-    },
-    "referee_analysis": {
-      "ats_pct": 61.1,
-      "ou_pct": 52.8,
-      "ats_score": 3,
-      "ou_score": 0,
-      "ats_tendency": "STRONG FAVORITE COVERAGE",
-      "ou_tendency": "NEUTRAL TOTAL",
-      "referee": "Craig Wrolstad",
-      "factors": []
-    },
-    "injury_analysis": {
-      "away_injuries": [],
-      "home_injuries": [],
-      "away_impact": 0,
-      "home_impact": 0,
-      "score": 0,
-      "edge": "NO EDGE",
-      "description": "Found 0 high-impact injuries",
-      "factors": []
-    },
-    "situational_analysis": {
-      "score": -1,
-      "factors": [
-        "Late season - motivation concerns"
-      ],
-      "description": "Late season - motivation concerns"
-    },
-    "statistical_analysis": {
-      "score": 0,
-      "factors": [],
-      "description": "No significant statistical edge"
-    },
-    "game_theory_analysis": {
-      "score": 0,
-      "factors": [
-        "Market inefficiency detected (+10.0% sharp edge)"
-      ],
-      "description": "Market inefficiency detected (+10.0% sharp edge)"
-    },
-    "schedule_analysis": {
-      "score": -1,
-      "factors": [
-        "Minor rest edge (2 days)"
-      ],
-      "description": "Minor rest edge (2 days)"
-    },
-    "sharp_stories": [
-      "\ud83c\udfaf SHARP CONSENSUS: Full alignment on away team across markets",
-      "\u26a0\ufe0f DIVERGENCE: Sharps on away team but UNDER - expect low-scoring road win",
-      "\u26a0\ufe0f SHARP CONFLICT: -15.0% sharp money on UNDER"
-    ],
-    "season_type": "REG",
-    "data_quality": {
-      "status": "OK",
-      "target_date": "",
-      "sources": {
-        "queries": {
-          "name": "queries",
-          "path": "data/week17/week17_queries.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "file_week": 17
-        },
-        "referee_trends": {
-          "name": "referee_trends",
-          "path": "data/historical/sdql_results.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": []
-        },
-        "action_markets": {
-          "name": "action_markets",
-          "path": "data/action_all_markets_2026-12-29_.csv",
-          "rows": 48,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29"
-        },
-        "action_injuries": {
-          "name": "action_injuries",
-          "path": "data/action_injuries_2026-12-29_.csv",
-          "rows": 126,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29"
-        },
-        "action_weather": {
-          "name": "action_weather",
-          "path": "data/action_weather_2026-12-29_.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29"
-        },
-        "rotowire": {
-          "name": "rotowire",
-          "path": "data/rotowire_lineups_week17_2026-12-29_210803.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29",
-          "file_week": 17
+          "filename_date": "2026-01-18",
+          "fetched_date": "2026-01-18"
         }
       },
       "warnings": [],
@@ -2887,28 +1494,28 @@
         "differential": -2.0,
         "score": 0,
         "direction": "HOME",
-        "bets_pct": 63.0,
-        "money_pct": 61.0,
-        "line": "+3.5 (-114) | -3.5 (-105)",
+        "bets_pct": 64.0,
+        "money_pct": 62.0,
+        "line": "+3.5 (-114) | -3.5 (-106)",
         "description": "HOME (-2.0% edge)"
       },
       "total": {
-        "differential": 16.0,
-        "score": 3,
+        "differential": 10.0,
+        "score": 2,
         "direction": "OVER",
-        "bets_pct": 20.0,
-        "money_pct": 36.0,
-        "line": "o53.5 (-109) | u53.5 (-110)",
-        "description": "OVER (+16.0% edge)"
+        "bets_pct": 23.0,
+        "money_pct": 33.0,
+        "line": "o53.5 (-110) | u53.5 (-110)",
+        "description": "OVER (+10.0% edge)"
       },
       "moneyline": {
-        "differential": 9.0,
-        "score": 1,
+        "differential": 3.0,
+        "score": 0,
         "direction": "AWAY",
-        "bets_pct": 31.0,
-        "money_pct": 40.0,
-        "line": "+152 | -181",
-        "description": "AWAY (+9.0% edge)"
+        "bets_pct": 34.0,
+        "money_pct": 37.0,
+        "line": "+152 | -183",
+        "description": "AWAY (+3.0% edge)"
       }
     },
     "weather_analysis": {
@@ -2974,7 +1581,7 @@
       "description": "Minor rest edge (1 days)"
     },
     "sharp_stories": [
-      "\ud83d\udcb0 MASSIVE EDGE: +16.0% sharp money on OVER"
+      "Sharp action relatively balanced across markets"
     ],
     "season_type": "REG",
     "data_quality": {
@@ -3000,42 +1607,686 @@
         },
         "action_markets": {
           "name": "action_markets",
-          "path": "data/action_all_markets_2026-12-29_.csv",
+          "path": "data/action_all_markets_2026-12-30_.csv",
           "rows": 48,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29"
+          "filename_date": "2026-12-30",
+          "fetched_date": "2026-12-30"
         },
         "action_injuries": {
           "name": "action_injuries",
-          "path": "data/action_injuries_2026-12-29_.csv",
+          "path": "data/action_injuries_2026-12-30_.csv",
           "rows": 126,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29"
+          "filename_date": "2026-12-30"
         },
         "action_weather": {
           "name": "action_weather",
-          "path": "data/action_weather_2026-12-29_.csv",
+          "path": "data/action_weather_2026-12-30_.csv",
           "rows": 16,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29"
+          "filename_date": "2026-12-30"
         },
         "rotowire": {
           "name": "rotowire",
-          "path": "data/rotowire_lineups_week17_2026-12-29_210803.csv",
+          "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+          "rows": 4,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-01-18",
+          "fetched_date": "2026-01-18"
+        }
+      },
+      "warnings": [],
+      "critical_warnings": [],
+      "degraded_sources": [],
+      "unsafe_sources": []
+    }
+  },
+  {
+    "matchup": "Pittsburgh Steelers @ Tennessee Titans",
+    "matchup_key": "PIT@TEN",
+    "away": "Pittsburgh Steelers",
+    "home": "Tennessee Titans",
+    "away_tla": "PIT",
+    "home_tla": "TEN",
+    "game_time": "Sat 1/3, 1:00 PM ET",
+    "classification": "\u26a0\ufe0f PASS",
+    "classification_label": "PASS",
+    "signal_classification": "\u26a0\ufe0f LANDMINE",
+    "signal_classification_label": "PASS",
+    "signal_tier_score": 3,
+    "recommendation": "\u26a0\ufe0f PASS: Mixed signals, no clear edge identified",
+    "pick_metadata": {
+      "market": "none",
+      "reason": "landmine classification",
+      "spread_score": null,
+      "total_score": null,
+      "signal_classification": null,
+      "trace": {
+        "selector_version": "2026.9",
+        "market_candidates": {
+          "spread": {},
+          "total": {}
+        },
+        "final_decision": {
+          "market": "none",
+          "side": null,
+          "reason": "signal classification was LANDMINE"
+        },
+        "source_policy": {
+          "status": "OK",
+          "blocked": false,
+          "unsafe_sources": [],
+          "critical_warnings": []
+        }
+      }
+    },
+    "recommendation_trace": {
+      "selector_version": "2026.9",
+      "market_candidates": {
+        "spread": {},
+        "total": {}
+      },
+      "final_decision": {
+        "market": "none",
+        "side": null,
+        "reason": "signal classification was LANDMINE"
+      },
+      "source_policy": {
+        "status": "OK",
+        "blocked": false,
+        "unsafe_sources": [],
+        "critical_warnings": []
+      }
+    },
+    "model_version": "2026.9",
+    "tier_score": 3,
+    "total_score": 2.0,
+    "confidence": 2.0,
+    "sharp_analysis": {
+      "spread": {
+        "differential": 10.0,
+        "score": 2,
+        "direction": "AWAY",
+        "bets_pct": 56.0,
+        "money_pct": 66.0,
+        "line": "-2.5 (-109) | +2.5 (-110)",
+        "description": "AWAY (+10.0% edge)"
+      },
+      "total": {
+        "differential": -13.0,
+        "score": -2,
+        "direction": "UNDER",
+        "bets_pct": 62.0,
+        "money_pct": 49.0,
+        "line": "o38 (-108) | u38 (-110)",
+        "description": "UNDER (-13.0% edge)"
+      },
+      "moneyline": {
+        "differential": 12.0,
+        "score": 2,
+        "direction": "AWAY",
+        "bets_pct": 77.0,
+        "money_pct": 89.0,
+        "line": "-133 | +112",
+        "description": "AWAY (+12.0% edge)"
+      }
+    },
+    "weather_analysis": {
+      "score": 0,
+      "factors": [],
+      "description": "Good conditions"
+    },
+    "referee_analysis": {
+      "ats_pct": 53.6,
+      "ou_pct": 50.0,
+      "ats_score": 0,
+      "ou_score": 0,
+      "ats_tendency": "NEUTRAL",
+      "ou_tendency": "NEUTRAL TOTAL",
+      "referee": "Adrian Hill",
+      "factors": []
+    },
+    "injury_analysis": {
+      "away_injuries": [],
+      "home_injuries": [],
+      "away_impact": 0,
+      "home_impact": 0,
+      "score": 0,
+      "edge": "NO EDGE",
+      "description": "Found 0 high-impact injuries",
+      "factors": []
+    },
+    "situational_analysis": {
+      "score": -1,
+      "factors": [
+        "Late season - motivation concerns"
+      ],
+      "description": "Late season - motivation concerns"
+    },
+    "statistical_analysis": {
+      "score": 0,
+      "factors": [],
+      "description": "No significant statistical edge"
+    },
+    "game_theory_analysis": {
+      "score": 0,
+      "factors": [
+        "Market inefficiency detected (+10.0% sharp edge)"
+      ],
+      "description": "Market inefficiency detected (+10.0% sharp edge)"
+    },
+    "schedule_analysis": {
+      "score": 0,
+      "factors": [
+        "Neutral schedule situation (standard rest)"
+      ],
+      "description": "Neutral schedule situation (standard rest)"
+    },
+    "sharp_stories": [
+      "\ud83c\udfaf SHARP CONSENSUS: Full alignment on away team across markets",
+      "\u26a0\ufe0f DIVERGENCE: Sharps on away team but UNDER - expect low-scoring road win"
+    ],
+    "season_type": "REG",
+    "data_quality": {
+      "status": "OK",
+      "target_date": "",
+      "sources": {
+        "queries": {
+          "name": "queries",
+          "path": "data/week17/week17_queries.csv",
           "rows": 16,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29",
           "file_week": 17
+        },
+        "referee_trends": {
+          "name": "referee_trends",
+          "path": "data/historical/sdql_results.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": []
+        },
+        "action_markets": {
+          "name": "action_markets",
+          "path": "data/action_all_markets_2026-12-30_.csv",
+          "rows": 48,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30",
+          "fetched_date": "2026-12-30"
+        },
+        "action_injuries": {
+          "name": "action_injuries",
+          "path": "data/action_injuries_2026-12-30_.csv",
+          "rows": 126,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30"
+        },
+        "action_weather": {
+          "name": "action_weather",
+          "path": "data/action_weather_2026-12-30_.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30"
+        },
+        "rotowire": {
+          "name": "rotowire",
+          "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+          "rows": 4,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-01-18",
+          "fetched_date": "2026-01-18"
+        }
+      },
+      "warnings": [],
+      "critical_warnings": [],
+      "degraded_sources": [],
+      "unsafe_sources": []
+    }
+  },
+  {
+    "matchup": "Kansas City Chiefs @ Los Angeles Chargers",
+    "matchup_key": "KC@LAC",
+    "away": "Kansas City Chiefs",
+    "home": "Los Angeles Chargers",
+    "away_tla": "KC",
+    "home_tla": "LAC",
+    "game_time": "Fri 1/2, 8:00 PM ET",
+    "classification": "\u26a0\ufe0f PASS",
+    "classification_label": "PASS",
+    "signal_classification": "\u26a0\ufe0f LANDMINE",
+    "signal_classification_label": "PASS",
+    "signal_tier_score": 3,
+    "recommendation": "\u26a0\ufe0f PASS: Mixed signals, no clear edge identified",
+    "pick_metadata": {
+      "market": "none",
+      "reason": "landmine classification",
+      "spread_score": null,
+      "total_score": null,
+      "signal_classification": null,
+      "trace": {
+        "selector_version": "2026.9",
+        "market_candidates": {
+          "spread": {},
+          "total": {}
+        },
+        "final_decision": {
+          "market": "none",
+          "side": null,
+          "reason": "signal classification was LANDMINE"
+        },
+        "source_policy": {
+          "status": "OK",
+          "blocked": false,
+          "unsafe_sources": [],
+          "critical_warnings": []
+        }
+      }
+    },
+    "recommendation_trace": {
+      "selector_version": "2026.9",
+      "market_candidates": {
+        "spread": {},
+        "total": {}
+      },
+      "final_decision": {
+        "market": "none",
+        "side": null,
+        "reason": "signal classification was LANDMINE"
+      },
+      "source_policy": {
+        "status": "OK",
+        "blocked": false,
+        "unsafe_sources": [],
+        "critical_warnings": []
+      }
+    },
+    "model_version": "2026.9",
+    "tier_score": 3,
+    "total_score": 1.4,
+    "confidence": 1.4,
+    "sharp_analysis": {
+      "spread": {
+        "differential": 2.0,
+        "score": 0,
+        "direction": "AWAY",
+        "bets_pct": 81.0,
+        "money_pct": 83.0,
+        "line": "-7.5 (-106) | +7.5 (-113)",
+        "description": "AWAY (+2.0% edge)"
+      },
+      "total": {
+        "differential": 26.0,
+        "score": 3,
+        "direction": "OVER",
+        "bets_pct": 34.0,
+        "money_pct": 60.0,
+        "line": "o43.5 (-108) | u43.5 (-110)",
+        "description": "OVER (+26.0% edge)"
+      },
+      "moneyline": {
+        "differential": 1.0,
+        "score": 0,
+        "direction": "AWAY",
+        "bets_pct": 97.0,
+        "money_pct": 98.0,
+        "line": "-385 | +310",
+        "description": "AWAY (+1.0% edge)"
+      }
+    },
+    "weather_analysis": {
+      "score": 0,
+      "factors": [],
+      "description": "Good conditions"
+    },
+    "referee_analysis": {
+      "ats_pct": 42.9,
+      "ou_pct": 50.0,
+      "ats_score": 0,
+      "ou_score": 0,
+      "ats_tendency": "DOG-FRIENDLY",
+      "ou_tendency": "NEUTRAL TOTAL",
+      "referee": "Land Clark",
+      "factors": []
+    },
+    "injury_analysis": {
+      "away_injuries": [
+        {
+          "player": "Patrick Mahomes",
+          "position": "QB",
+          "status": "Questionable",
+          "team": "Kansas City Chiefs",
+          "team_tla": "KC"
+        }
+      ],
+      "home_injuries": [],
+      "away_impact": 2.0,
+      "home_impact": 0,
+      "score": -2.0,
+      "edge": "EDGE",
+      "description": "Found 1 high-impact injuries",
+      "factors": []
+    },
+    "situational_analysis": {
+      "score": -1,
+      "factors": [
+        "Late season - motivation concerns"
+      ],
+      "description": "Late season - motivation concerns"
+    },
+    "statistical_analysis": {
+      "score": 0,
+      "factors": [],
+      "description": "No significant statistical edge"
+    },
+    "game_theory_analysis": {
+      "score": 0,
+      "factors": [
+        "Extreme public sentiment (81% on one side)",
+        "High contrarian value (fade the public)"
+      ],
+      "description": "Extreme public sentiment (81% on one side), High contrarian value (fade the public)"
+    },
+    "schedule_analysis": {
+      "score": 0,
+      "factors": [
+        "Neutral schedule situation (standard rest)"
+      ],
+      "description": "Neutral schedule situation (standard rest)"
+    },
+    "sharp_stories": [
+      "\ud83d\udcc8 DIVERGENCE: Sharps on away team + OVER - expect shootout with road team prevailing",
+      "\ud83d\udcb0 MASSIVE EDGE: +26.0% sharp money on OVER"
+    ],
+    "season_type": "REG",
+    "data_quality": {
+      "status": "OK",
+      "target_date": "",
+      "sources": {
+        "queries": {
+          "name": "queries",
+          "path": "data/week17/week17_queries.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "file_week": 17
+        },
+        "referee_trends": {
+          "name": "referee_trends",
+          "path": "data/historical/sdql_results.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": []
+        },
+        "action_markets": {
+          "name": "action_markets",
+          "path": "data/action_all_markets_2026-12-30_.csv",
+          "rows": 48,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30",
+          "fetched_date": "2026-12-30"
+        },
+        "action_injuries": {
+          "name": "action_injuries",
+          "path": "data/action_injuries_2026-12-30_.csv",
+          "rows": 126,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30"
+        },
+        "action_weather": {
+          "name": "action_weather",
+          "path": "data/action_weather_2026-12-30_.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30"
+        },
+        "rotowire": {
+          "name": "rotowire",
+          "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+          "rows": 4,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-01-18",
+          "fetched_date": "2026-01-18"
+        }
+      },
+      "warnings": [],
+      "critical_warnings": [],
+      "degraded_sources": [],
+      "unsafe_sources": []
+    }
+  },
+  {
+    "matchup": "Seattle Seahawks @ Carolina Panthers",
+    "matchup_key": "SEA@CAR",
+    "away": "Seattle Seahawks",
+    "home": "Carolina Panthers",
+    "away_tla": "SEA",
+    "home_tla": "CAR",
+    "game_time": "Sat 1/3, 1:00 PM ET",
+    "classification": "\u26a0\ufe0f PASS",
+    "classification_label": "PASS",
+    "signal_classification": "\u26a0\ufe0f LANDMINE",
+    "signal_classification_label": "PASS",
+    "signal_tier_score": 3,
+    "recommendation": "\u26a0\ufe0f PASS: Mixed signals, no clear edge identified",
+    "pick_metadata": {
+      "market": "none",
+      "reason": "landmine classification",
+      "spread_score": null,
+      "total_score": null,
+      "signal_classification": null,
+      "trace": {
+        "selector_version": "2026.9",
+        "market_candidates": {
+          "spread": {},
+          "total": {}
+        },
+        "final_decision": {
+          "market": "none",
+          "side": null,
+          "reason": "signal classification was LANDMINE"
+        },
+        "source_policy": {
+          "status": "OK",
+          "blocked": false,
+          "unsafe_sources": [],
+          "critical_warnings": []
+        }
+      }
+    },
+    "recommendation_trace": {
+      "selector_version": "2026.9",
+      "market_candidates": {
+        "spread": {},
+        "total": {}
+      },
+      "final_decision": {
+        "market": "none",
+        "side": null,
+        "reason": "signal classification was LANDMINE"
+      },
+      "source_policy": {
+        "status": "OK",
+        "blocked": false,
+        "unsafe_sources": [],
+        "critical_warnings": []
+      }
+    },
+    "model_version": "2026.9",
+    "tier_score": 3,
+    "total_score": 1.3,
+    "confidence": 1.3,
+    "sharp_analysis": {
+      "spread": {
+        "differential": 9.0,
+        "score": 1,
+        "direction": "AWAY",
+        "bets_pct": 50.0,
+        "money_pct": 59.0,
+        "line": "-3.5 (-105) | +3.5 (-114)",
+        "description": "AWAY (+9.0% edge)"
+      },
+      "total": {
+        "differential": -12.0,
+        "score": -2,
+        "direction": "UNDER",
+        "bets_pct": 61.0,
+        "money_pct": 49.0,
+        "line": "o45.5 (-108) | u45.5 (-111)",
+        "description": "UNDER (-12.0% edge)"
+      },
+      "moneyline": {
+        "differential": 4.0,
+        "score": 0,
+        "direction": "AWAY",
+        "bets_pct": 85.0,
+        "money_pct": 89.0,
+        "line": "-188 | +155",
+        "description": "AWAY (+4.0% edge)"
+      }
+    },
+    "weather_analysis": {
+      "score": 0,
+      "factors": [],
+      "description": "Good conditions"
+    },
+    "referee_analysis": {
+      "ats_pct": 61.1,
+      "ou_pct": 52.8,
+      "ats_score": 3,
+      "ou_score": 0,
+      "ats_tendency": "STRONG FAVORITE COVERAGE",
+      "ou_tendency": "NEUTRAL TOTAL",
+      "referee": "Craig Wrolstad",
+      "factors": []
+    },
+    "injury_analysis": {
+      "away_injuries": [],
+      "home_injuries": [],
+      "away_impact": 0,
+      "home_impact": 0,
+      "score": 0,
+      "edge": "NO EDGE",
+      "description": "Found 0 high-impact injuries",
+      "factors": []
+    },
+    "situational_analysis": {
+      "score": -1,
+      "factors": [
+        "Late season - motivation concerns"
+      ],
+      "description": "Late season - motivation concerns"
+    },
+    "statistical_analysis": {
+      "score": 0,
+      "factors": [],
+      "description": "No significant statistical edge"
+    },
+    "game_theory_analysis": {
+      "score": 0,
+      "factors": [
+        "Market mispricing possible (+9.0% edge)"
+      ],
+      "description": "Market mispricing possible (+9.0% edge)"
+    },
+    "schedule_analysis": {
+      "score": -1,
+      "factors": [
+        "Minor rest edge (2 days)"
+      ],
+      "description": "Minor rest edge (2 days)"
+    },
+    "sharp_stories": [
+      "\ud83c\udfaf SHARP CONSENSUS: Full alignment on away team across markets",
+      "\u26a0\ufe0f DIVERGENCE: Sharps on away team but UNDER - expect low-scoring road win"
+    ],
+    "season_type": "REG",
+    "data_quality": {
+      "status": "OK",
+      "target_date": "",
+      "sources": {
+        "queries": {
+          "name": "queries",
+          "path": "data/week17/week17_queries.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "file_week": 17
+        },
+        "referee_trends": {
+          "name": "referee_trends",
+          "path": "data/historical/sdql_results.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": []
+        },
+        "action_markets": {
+          "name": "action_markets",
+          "path": "data/action_all_markets_2026-12-30_.csv",
+          "rows": 48,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30",
+          "fetched_date": "2026-12-30"
+        },
+        "action_injuries": {
+          "name": "action_injuries",
+          "path": "data/action_injuries_2026-12-30_.csv",
+          "rows": 126,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30"
+        },
+        "action_weather": {
+          "name": "action_weather",
+          "path": "data/action_weather_2026-12-30_.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30"
+        },
+        "rotowire": {
+          "name": "rotowire",
+          "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+          "rows": 4,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-01-18",
+          "fetched_date": "2026-01-18"
         }
       },
       "warnings": [],
@@ -3107,31 +2358,31 @@
     "confidence": 1.0,
     "sharp_analysis": {
       "spread": {
-        "differential": -2.0,
+        "differential": -1.0,
         "score": 0,
         "direction": "HOME",
-        "bets_pct": 31.0,
-        "money_pct": 29.0,
+        "bets_pct": 27.0,
+        "money_pct": 26.0,
         "line": "+4.5 (-108) | -4.5 (-110)",
-        "description": "HOME (-2.0% edge)"
+        "description": "HOME (-1.0% edge)"
       },
       "total": {
-        "differential": 20.0,
+        "differential": 18.0,
         "score": 3,
         "direction": "OVER",
-        "bets_pct": 34.0,
-        "money_pct": 54.0,
-        "line": "o40.5 (-115) | u40.5 (-105)",
-        "description": "OVER (+20.0% edge)"
+        "bets_pct": 37.0,
+        "money_pct": 55.0,
+        "line": "o40.5 (-114) | u40.5 (-106)",
+        "description": "OVER (+18.0% edge)"
       },
       "moneyline": {
-        "differential": 0.0,
+        "differential": 1.0,
         "score": 0,
-        "direction": "NEUTRAL",
+        "direction": "AWAY",
         "bets_pct": 4.0,
-        "money_pct": 4.0,
-        "line": "+195 | -236",
-        "description": "NEUTRAL (+0.0% edge)"
+        "money_pct": 5.0,
+        "line": "+190 | -235",
+        "description": "AWAY (+1.0% edge)"
       }
     },
     "weather_analysis": {
@@ -3184,7 +2435,7 @@
       "description": "Neutral schedule situation (standard rest)"
     },
     "sharp_stories": [
-      "\ud83d\udcb0 MASSIVE EDGE: +20.0% sharp money on OVER"
+      "\ud83d\udcb0 MASSIVE EDGE: +18.0% sharp money on OVER"
     ],
     "season_type": "REG",
     "data_quality": {
@@ -3210,255 +2461,41 @@
         },
         "action_markets": {
           "name": "action_markets",
-          "path": "data/action_all_markets_2026-12-29_.csv",
+          "path": "data/action_all_markets_2026-12-30_.csv",
           "rows": 48,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29"
+          "filename_date": "2026-12-30",
+          "fetched_date": "2026-12-30"
         },
         "action_injuries": {
           "name": "action_injuries",
-          "path": "data/action_injuries_2026-12-29_.csv",
+          "path": "data/action_injuries_2026-12-30_.csv",
           "rows": 126,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29"
+          "filename_date": "2026-12-30"
         },
         "action_weather": {
           "name": "action_weather",
-          "path": "data/action_weather_2026-12-29_.csv",
+          "path": "data/action_weather_2026-12-30_.csv",
           "rows": 16,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29"
+          "filename_date": "2026-12-30"
         },
         "rotowire": {
           "name": "rotowire",
-          "path": "data/rotowire_lineups_week17_2026-12-29_210803.csv",
-          "rows": 16,
+          "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+          "rows": 4,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29",
-          "file_week": 17
-        }
-      },
-      "warnings": [],
-      "critical_warnings": [],
-      "degraded_sources": [],
-      "unsafe_sources": []
-    }
-  },
-  {
-    "matchup": "Pittsburgh Steelers @ Tennessee Titans",
-    "matchup_key": "PIT@TEN",
-    "away": "Pittsburgh Steelers",
-    "home": "Tennessee Titans",
-    "away_tla": "PIT",
-    "home_tla": "TEN",
-    "game_time": "Sat 1/3, 1:00 PM ET",
-    "classification": "\u26a0\ufe0f PASS",
-    "classification_label": "PASS",
-    "signal_classification": "\u26a0\ufe0f LANDMINE",
-    "signal_classification_label": "PASS",
-    "signal_tier_score": 3,
-    "recommendation": "\u26a0\ufe0f PASS: Mixed signals, no clear edge identified",
-    "pick_metadata": {
-      "market": "none",
-      "reason": "landmine classification",
-      "spread_score": null,
-      "total_score": null,
-      "signal_classification": null,
-      "trace": {
-        "selector_version": "2026.9",
-        "market_candidates": {
-          "spread": {},
-          "total": {}
-        },
-        "final_decision": {
-          "market": "none",
-          "side": null,
-          "reason": "signal classification was LANDMINE"
-        },
-        "source_policy": {
-          "status": "OK",
-          "blocked": false,
-          "unsafe_sources": [],
-          "critical_warnings": []
-        }
-      }
-    },
-    "recommendation_trace": {
-      "selector_version": "2026.9",
-      "market_candidates": {
-        "spread": {},
-        "total": {}
-      },
-      "final_decision": {
-        "market": "none",
-        "side": null,
-        "reason": "signal classification was LANDMINE"
-      },
-      "source_policy": {
-        "status": "OK",
-        "blocked": false,
-        "unsafe_sources": [],
-        "critical_warnings": []
-      }
-    },
-    "model_version": "2026.9",
-    "tier_score": 3,
-    "total_score": 0.5,
-    "confidence": 0.5,
-    "sharp_analysis": {
-      "spread": {
-        "differential": 9.0,
-        "score": 1,
-        "direction": "AWAY",
-        "bets_pct": 60.0,
-        "money_pct": 69.0,
-        "line": "-1.5 (-110) | +1.5 (-108)",
-        "description": "AWAY (+9.0% edge)"
-      },
-      "total": {
-        "differential": -14.0,
-        "score": -2,
-        "direction": "UNDER",
-        "bets_pct": 62.0,
-        "money_pct": 48.0,
-        "line": "o38.5 (-104) | u38.5 (-116)",
-        "description": "UNDER (-14.0% edge)"
-      },
-      "moneyline": {
-        "differential": 9.0,
-        "score": 1,
-        "direction": "AWAY",
-        "bets_pct": 80.0,
-        "money_pct": 89.0,
-        "line": "-126 | +105",
-        "description": "AWAY (+9.0% edge)"
-      }
-    },
-    "weather_analysis": {
-      "score": 0,
-      "factors": [],
-      "description": "Good conditions"
-    },
-    "referee_analysis": {
-      "ats_pct": 53.6,
-      "ou_pct": 50.0,
-      "ats_score": 0,
-      "ou_score": 0,
-      "ats_tendency": "NEUTRAL",
-      "ou_tendency": "NEUTRAL TOTAL",
-      "referee": "Adrian Hill",
-      "factors": []
-    },
-    "injury_analysis": {
-      "away_injuries": [],
-      "home_injuries": [],
-      "away_impact": 0,
-      "home_impact": 0,
-      "score": 0,
-      "edge": "NO EDGE",
-      "description": "Found 0 high-impact injuries",
-      "factors": []
-    },
-    "situational_analysis": {
-      "score": -1,
-      "factors": [
-        "Late season - motivation concerns"
-      ],
-      "description": "Late season - motivation concerns"
-    },
-    "statistical_analysis": {
-      "score": 0,
-      "factors": [],
-      "description": "No significant statistical edge"
-    },
-    "game_theory_analysis": {
-      "score": 0,
-      "factors": [
-        "Market mispricing possible (+9.0% edge)"
-      ],
-      "description": "Market mispricing possible (+9.0% edge)"
-    },
-    "schedule_analysis": {
-      "score": 0,
-      "factors": [
-        "Neutral schedule situation (standard rest)"
-      ],
-      "description": "Neutral schedule situation (standard rest)"
-    },
-    "sharp_stories": [
-      "\ud83c\udfaf SHARP CONSENSUS: Full alignment on away team across markets",
-      "\u26a0\ufe0f DIVERGENCE: Sharps on away team but UNDER - expect low-scoring road win"
-    ],
-    "season_type": "REG",
-    "data_quality": {
-      "status": "OK",
-      "target_date": "",
-      "sources": {
-        "queries": {
-          "name": "queries",
-          "path": "data/week17/week17_queries.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "file_week": 17
-        },
-        "referee_trends": {
-          "name": "referee_trends",
-          "path": "data/historical/sdql_results.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": []
-        },
-        "action_markets": {
-          "name": "action_markets",
-          "path": "data/action_all_markets_2026-12-29_.csv",
-          "rows": 48,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29"
-        },
-        "action_injuries": {
-          "name": "action_injuries",
-          "path": "data/action_injuries_2026-12-29_.csv",
-          "rows": 126,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29"
-        },
-        "action_weather": {
-          "name": "action_weather",
-          "path": "data/action_weather_2026-12-29_.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29"
-        },
-        "rotowire": {
-          "name": "rotowire",
-          "path": "data/rotowire_lineups_week17_2026-12-29_210803.csv",
-          "rows": 16,
-          "status": "OK",
-          "warnings": [],
-          "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29",
-          "file_week": 17
+          "filename_date": "2026-01-18",
+          "fetched_date": "2026-01-18"
         }
       },
       "warnings": [],
@@ -3526,35 +2563,35 @@
     },
     "model_version": "2026.9",
     "tier_score": 3,
-    "total_score": 0.5,
-    "confidence": 0.5,
+    "total_score": -1.0,
+    "confidence": 1.0,
     "sharp_analysis": {
       "spread": {
-        "differential": 5.0,
-        "score": 1,
+        "differential": 4.0,
+        "score": 0,
         "direction": "AWAY",
-        "bets_pct": 73.0,
-        "money_pct": 78.0,
+        "bets_pct": 78.0,
+        "money_pct": 82.0,
         "line": "-5.5 (-114) | +5.5 (-106)",
-        "description": "AWAY (+5.0% edge)"
+        "description": "AWAY (+4.0% edge)"
       },
       "total": {
         "differential": 7.0,
         "score": 1,
         "direction": "OVER",
-        "bets_pct": 20.0,
-        "money_pct": 27.0,
+        "bets_pct": 22.0,
+        "money_pct": 29.0,
         "line": "o46.5 (-110) | u46.5 (-110)",
         "description": "OVER (+7.0% edge)"
       },
       "moneyline": {
-        "differential": 1.0,
+        "differential": 2.0,
         "score": 0,
         "direction": "AWAY",
         "bets_pct": 94.0,
-        "money_pct": 95.0,
-        "line": "-278 | +230",
-        "description": "AWAY (+1.0% edge)"
+        "money_pct": 96.0,
+        "line": "-275 | +222",
+        "description": "AWAY (+2.0% edge)"
       }
     },
     "weather_analysis": {
@@ -3599,11 +2636,9 @@
     "game_theory_analysis": {
       "score": 0,
       "factors": [
-        "Market mispricing possible (+5.0% edge)",
-        "Potential steam move developing",
         "High contrarian value (fade the public)"
       ],
-      "description": "Market mispricing possible (+5.0% edge), Potential steam move developing, High contrarian value (fade the public)"
+      "description": "High contrarian value (fade the public)"
     },
     "schedule_analysis": {
       "score": 0,
@@ -3613,7 +2648,6 @@
       "description": "Neutral schedule situation (standard rest)"
     },
     "sharp_stories": [
-      "\ud83c\udfaf SHARP CONSENSUS: Full alignment on away team across markets",
       "\ud83d\udcc8 DIVERGENCE: Sharps on away team + OVER - expect shootout with road team prevailing"
     ],
     "season_type": "REG",
@@ -3640,42 +2674,267 @@
         },
         "action_markets": {
           "name": "action_markets",
-          "path": "data/action_all_markets_2026-12-29_.csv",
+          "path": "data/action_all_markets_2026-12-30_.csv",
           "rows": 48,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29"
+          "filename_date": "2026-12-30",
+          "fetched_date": "2026-12-30"
         },
         "action_injuries": {
           "name": "action_injuries",
-          "path": "data/action_injuries_2026-12-29_.csv",
+          "path": "data/action_injuries_2026-12-30_.csv",
           "rows": 126,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29"
+          "filename_date": "2026-12-30"
         },
         "action_weather": {
           "name": "action_weather",
-          "path": "data/action_weather_2026-12-29_.csv",
+          "path": "data/action_weather_2026-12-30_.csv",
           "rows": 16,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29"
+          "filename_date": "2026-12-30"
         },
         "rotowire": {
           "name": "rotowire",
-          "path": "data/rotowire_lineups_week17_2026-12-29_210803.csv",
+          "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+          "rows": 4,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-01-18",
+          "fetched_date": "2026-01-18"
+        }
+      },
+      "warnings": [],
+      "critical_warnings": [],
+      "degraded_sources": [],
+      "unsafe_sources": []
+    }
+  },
+  {
+    "matchup": "New Orleans Saints @ Atlanta Falcons",
+    "matchup_key": "NO@ATL",
+    "away": "New Orleans Saints",
+    "home": "Atlanta Falcons",
+    "away_tla": "NO",
+    "home_tla": "ATL",
+    "game_time": "Sat 1/3, 1:00 PM ET",
+    "classification": "\u26a0\ufe0f PASS",
+    "classification_label": "PASS",
+    "signal_classification": "\u26a0\ufe0f LANDMINE",
+    "signal_classification_label": "PASS",
+    "signal_tier_score": 3,
+    "recommendation": "\u26a0\ufe0f PASS: Mixed signals, no clear edge identified",
+    "pick_metadata": {
+      "market": "none",
+      "reason": "landmine classification",
+      "spread_score": null,
+      "total_score": null,
+      "signal_classification": null,
+      "trace": {
+        "selector_version": "2026.9",
+        "market_candidates": {
+          "spread": {},
+          "total": {}
+        },
+        "final_decision": {
+          "market": "none",
+          "side": null,
+          "reason": "signal classification was LANDMINE"
+        },
+        "source_policy": {
+          "status": "OK",
+          "blocked": false,
+          "unsafe_sources": [],
+          "critical_warnings": []
+        }
+      }
+    },
+    "recommendation_trace": {
+      "selector_version": "2026.9",
+      "market_candidates": {
+        "spread": {},
+        "total": {}
+      },
+      "final_decision": {
+        "market": "none",
+        "side": null,
+        "reason": "signal classification was LANDMINE"
+      },
+      "source_policy": {
+        "status": "OK",
+        "blocked": false,
+        "unsafe_sources": [],
+        "critical_warnings": []
+      }
+    },
+    "model_version": "2026.9",
+    "tier_score": 3,
+    "total_score": 0.7,
+    "confidence": 0.7,
+    "sharp_analysis": {
+      "spread": {
+        "differential": -4.0,
+        "score": 0,
+        "direction": "HOME",
+        "bets_pct": 67.0,
+        "money_pct": 63.0,
+        "line": "-3 (-110) | +3 (-110)",
+        "description": "HOME (-4.0% edge)"
+      },
+      "total": {
+        "differential": 19.0,
+        "score": 3,
+        "direction": "OVER",
+        "bets_pct": 30.0,
+        "money_pct": 49.0,
+        "line": "o44.5 (-110) | u44.5 (-108)",
+        "description": "OVER (+19.0% edge)"
+      },
+      "moneyline": {
+        "differential": 9.0,
+        "score": 1,
+        "direction": "AWAY",
+        "bets_pct": 79.0,
+        "money_pct": 88.0,
+        "line": "-165 | +138",
+        "description": "AWAY (+9.0% edge)"
+      }
+    },
+    "weather_analysis": {
+      "score": 0,
+      "factors": [
+        "Dome"
+      ],
+      "description": "Dome - no weather impact"
+    },
+    "referee_analysis": {
+      "ats_pct": 30.0,
+      "ou_pct": 57.1,
+      "ats_score": -3,
+      "ou_score": 0,
+      "ats_tendency": "DOG-FRIENDLY",
+      "ou_tendency": "OVER TENDENCY",
+      "referee": "Carl Cheffers",
+      "factors": []
+    },
+    "injury_analysis": {
+      "away_injuries": [],
+      "home_injuries": [
+        {
+          "player": "Drake London",
+          "position": "WR",
+          "status": "Questionable",
+          "team": "Atlanta Falcons",
+          "team_tla": "ATL"
+        },
+        {
+          "player": "Bijan Robinson",
+          "position": "RB",
+          "status": "Questionable",
+          "team": "Atlanta Falcons",
+          "team_tla": "ATL"
+        }
+      ],
+      "away_impact": 0,
+      "home_impact": 1.4000000000000001,
+      "score": 1.4000000000000001,
+      "edge": "NO EDGE",
+      "description": "Found 2 high-impact injuries",
+      "factors": []
+    },
+    "situational_analysis": {
+      "score": -1,
+      "factors": [
+        "Late season - motivation concerns"
+      ],
+      "description": "Late season - motivation concerns"
+    },
+    "statistical_analysis": {
+      "score": 0,
+      "factors": [],
+      "description": "No significant statistical edge"
+    },
+    "game_theory_analysis": {
+      "score": 0,
+      "factors": [],
+      "description": "Standard market dynamics"
+    },
+    "schedule_analysis": {
+      "score": 0,
+      "factors": [
+        "Neutral schedule situation (standard rest)"
+      ],
+      "description": "Neutral schedule situation (standard rest)"
+    },
+    "sharp_stories": [
+      "\ud83d\udcb0 MASSIVE EDGE: +19.0% sharp money on OVER"
+    ],
+    "season_type": "REG",
+    "data_quality": {
+      "status": "OK",
+      "target_date": "",
+      "sources": {
+        "queries": {
+          "name": "queries",
+          "path": "data/week17/week17_queries.csv",
           "rows": 16,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29",
           "file_week": 17
+        },
+        "referee_trends": {
+          "name": "referee_trends",
+          "path": "data/historical/sdql_results.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": []
+        },
+        "action_markets": {
+          "name": "action_markets",
+          "path": "data/action_all_markets_2026-12-30_.csv",
+          "rows": 48,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30",
+          "fetched_date": "2026-12-30"
+        },
+        "action_injuries": {
+          "name": "action_injuries",
+          "path": "data/action_injuries_2026-12-30_.csv",
+          "rows": 126,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30"
+        },
+        "action_weather": {
+          "name": "action_weather",
+          "path": "data/action_weather_2026-12-30_.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30"
+        },
+        "rotowire": {
+          "name": "rotowire",
+          "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+          "rows": 4,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-01-18",
+          "fetched_date": "2026-01-18"
         }
       },
       "warnings": [],
@@ -3702,7 +2961,7 @@
       "market": "none",
       "reason": "no market cleared threshold",
       "spread_score": 1,
-      "total_score": 0,
+      "total_score": 1,
       "signal_classification": "\ud83c\udfaf TARGETED PLAY",
       "trace": {
         "selector_version": "2026.9",
@@ -3753,14 +3012,24 @@
           "total": {
             "market": "total",
             "side": "UNDER",
-            "score": 0,
+            "score": 1,
             "threshold": 3,
             "cleared_threshold": false,
             "blocked": false,
             "blockers": [],
-            "signals": [],
+            "signals": [
+              {
+                "source": "sharp",
+                "side": "UNDER",
+                "score": -1,
+                "impact": 1,
+                "status": "aligned"
+              }
+            ],
             "conflicts": [],
-            "reasons": []
+            "reasons": [
+              "sharp total edge"
+            ]
           }
         },
         "final_decision": {
@@ -3825,14 +3094,24 @@
         "total": {
           "market": "total",
           "side": "UNDER",
-          "score": 0,
+          "score": 1,
           "threshold": 3,
           "cleared_threshold": false,
           "blocked": false,
           "blockers": [],
-          "signals": [],
+          "signals": [
+            {
+              "source": "sharp",
+              "side": "UNDER",
+              "score": -1,
+              "impact": 1,
+              "status": "aligned"
+            }
+          ],
           "conflicts": [],
-          "reasons": []
+          "reasons": [
+            "sharp total edge"
+          ]
         }
       },
       "final_decision": {
@@ -3856,36 +3135,36 @@
         "differential": 8.0,
         "score": 1,
         "direction": "AWAY",
-        "bets_pct": 35.0,
-        "money_pct": 43.0,
-        "line": "+16.5 (-110) | -16.5 (-112)",
+        "bets_pct": 34.0,
+        "money_pct": 42.0,
+        "line": "+16.5 (-108) | -16.5 (-114)",
         "description": "AWAY (+8.0% edge)"
       },
       "total": {
-        "differential": -2.0,
-        "score": 0,
+        "differential": -5.0,
+        "score": -1,
         "direction": "UNDER",
-        "bets_pct": 35.0,
-        "money_pct": 33.0,
-        "line": "o40.5 (-110) | u40.5 (-109)",
-        "description": "UNDER (-2.0% edge)"
+        "bets_pct": 42.0,
+        "money_pct": 37.0,
+        "line": "o40.5 (-110) | u40.5 (-110)",
+        "description": "UNDER (-5.0% edge)"
       },
       "moneyline": {
-        "differential": 21.0,
+        "differential": 16.0,
         "score": 3,
         "direction": "AWAY",
         "bets_pct": 2.0,
-        "money_pct": 23.0,
-        "line": "+952 | -1640",
-        "description": "AWAY (+21.0% edge)"
+        "money_pct": 18.0,
+        "line": "+948 | -1610",
+        "description": "AWAY (+16.0% edge)"
       }
     },
     "weather_analysis": {
       "score": 1,
       "factors": [
-        "Precipitation (46.0%)"
+        "Precipitation (48.0%)"
       ],
-      "description": "Precipitation (46.0%)"
+      "description": "Precipitation (48.0%)"
     },
     "referee_analysis": {
       "ats_pct": 53.2,
@@ -3977,42 +3256,41 @@
         },
         "action_markets": {
           "name": "action_markets",
-          "path": "data/action_all_markets_2026-12-29_.csv",
+          "path": "data/action_all_markets_2026-12-30_.csv",
           "rows": 48,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29"
+          "filename_date": "2026-12-30",
+          "fetched_date": "2026-12-30"
         },
         "action_injuries": {
           "name": "action_injuries",
-          "path": "data/action_injuries_2026-12-29_.csv",
+          "path": "data/action_injuries_2026-12-30_.csv",
           "rows": 126,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29"
+          "filename_date": "2026-12-30"
         },
         "action_weather": {
           "name": "action_weather",
-          "path": "data/action_weather_2026-12-29_.csv",
+          "path": "data/action_weather_2026-12-30_.csv",
           "rows": 16,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29"
+          "filename_date": "2026-12-30"
         },
         "rotowire": {
           "name": "rotowire",
-          "path": "data/rotowire_lineups_week17_2026-12-29_210803.csv",
-          "rows": 16,
+          "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+          "rows": 4,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29",
-          "file_week": 17
+          "filename_date": "2026-01-18",
+          "fetched_date": "2026-01-18"
         }
       },
       "warnings": [],
@@ -4204,39 +3482,39 @@
     "confidence": 6.6,
     "sharp_analysis": {
       "spread": {
-        "differential": -18.0,
+        "differential": -19.0,
         "score": -3,
         "direction": "HOME",
-        "bets_pct": 60.0,
-        "money_pct": 42.0,
-        "line": "-3 (-110) | +3 (-110)",
-        "description": "HOME (-18.0% edge)"
+        "bets_pct": 66.0,
+        "money_pct": 47.0,
+        "line": "-2.5 (-116) | +2.5 (-104)",
+        "description": "HOME (-19.0% edge)"
       },
       "total": {
         "differential": -7.0,
         "score": -1,
         "direction": "UNDER",
-        "bets_pct": 30.0,
-        "money_pct": 23.0,
-        "line": "o38.5 (-110) | u38.5 (-108)",
+        "bets_pct": 33.0,
+        "money_pct": 26.0,
+        "line": "o38.5 (-110) | u38.5 (-109)",
         "description": "UNDER (-7.0% edge)"
       },
       "moneyline": {
-        "differential": -1.0,
+        "differential": -2.0,
         "score": 0,
         "direction": "HOME",
-        "bets_pct": 87.0,
+        "bets_pct": 88.0,
         "money_pct": 86.0,
-        "line": "-160 | +132",
-        "description": "HOME (-1.0% edge)"
+        "line": "-148 | +126",
+        "description": "HOME (-2.0% edge)"
       }
     },
     "weather_analysis": {
       "score": 1,
       "factors": [
-        "Cold weather (29\u00b0F)"
+        "Cold weather (28\u00b0F)"
       ],
-      "description": "Cold weather (29\u00b0F)"
+      "description": "Cold weather (28\u00b0F)"
     },
     "referee_analysis": {
       "ats_pct": 42.5,
@@ -4268,17 +3546,17 @@
     "statistical_analysis": {
       "score": 1,
       "factors": [
-        "Modest current-season edge on away (1.5 pts; projected home margin -4.5)",
+        "Modest current-season edge on away (2.0 pts; projected home margin -4.5)",
         "Ratings: DEN +3.4, NE -2.6 (season 2026, REG pre-Week 17)"
       ],
-      "description": "Modest current-season edge on away (1.5 pts; projected home margin -4.5)"
+      "description": "Modest current-season edge on away (2.0 pts; projected home margin -4.5)"
     },
     "game_theory_analysis": {
       "score": 0,
       "factors": [
-        "Market inefficiency detected (-18.0% sharp edge)"
+        "Market inefficiency detected (-19.0% sharp edge)"
       ],
-      "description": "Market inefficiency detected (-18.0% sharp edge)"
+      "description": "Market inefficiency detected (-19.0% sharp edge)"
     },
     "schedule_analysis": {
       "score": -1,
@@ -4290,7 +3568,8 @@
     "sharp_stories": [
       "\ud83c\udfaf SHARP CONSENSUS: Full alignment on home team across markets",
       "\u26a0\ufe0f DIVERGENCE: Sharps on home team but UNDER - expect defensive grind",
-      "\u26a0\ufe0f SHARP CONFLICT: -18.0% sharp money on HOME team"
+      "\ud83d\udea8 TRAP ALERT: Public hammering away, sharps quietly on home",
+      "\u26a0\ufe0f SHARP CONFLICT: -19.0% sharp money on HOME team"
     ],
     "season_type": "REG",
     "data_quality": {
@@ -4316,42 +3595,769 @@
         },
         "action_markets": {
           "name": "action_markets",
-          "path": "data/action_all_markets_2026-12-29_.csv",
+          "path": "data/action_all_markets_2026-12-30_.csv",
           "rows": 48,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29"
+          "filename_date": "2026-12-30",
+          "fetched_date": "2026-12-30"
         },
         "action_injuries": {
           "name": "action_injuries",
-          "path": "data/action_injuries_2026-12-29_.csv",
+          "path": "data/action_injuries_2026-12-30_.csv",
           "rows": 126,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29"
+          "filename_date": "2026-12-30"
         },
         "action_weather": {
           "name": "action_weather",
-          "path": "data/action_weather_2026-12-29_.csv",
+          "path": "data/action_weather_2026-12-30_.csv",
           "rows": 16,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29"
+          "filename_date": "2026-12-30"
         },
         "rotowire": {
           "name": "rotowire",
-          "path": "data/rotowire_lineups_week17_2026-12-29_210803.csv",
+          "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+          "rows": 4,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-01-18",
+          "fetched_date": "2026-01-18"
+        }
+      },
+      "warnings": [],
+      "critical_warnings": [],
+      "degraded_sources": [],
+      "unsafe_sources": []
+    }
+  },
+  {
+    "matchup": "Buffalo Bills @ Miami Dolphins",
+    "matchup_key": "BUF@MIA",
+    "away": "Buffalo Bills",
+    "home": "Miami Dolphins",
+    "away_tla": "BUF",
+    "home_tla": "MIA",
+    "game_time": "Sat 1/3, 1:00 PM ET",
+    "classification": "\ud83d\udcca WATCH",
+    "classification_label": "LEAN SIGNAL \u2014 NO MARKET",
+    "signal_classification": "\ud83d\udcca LEAN",
+    "signal_classification_label": "SLIGHT EDGE",
+    "signal_tier_score": 5,
+    "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
+    "pick_metadata": {
+      "market": "none",
+      "reason": "no market cleared threshold",
+      "spread_score": 0,
+      "total_score": 1,
+      "signal_classification": "\ud83d\udcca LEAN",
+      "trace": {
+        "selector_version": "2026.9",
+        "market_candidates": {
+          "spread": {
+            "market": "spread",
+            "side": "AWAY",
+            "score": 0,
+            "threshold": 5,
+            "threshold_adjustments": [
+              {
+                "reason": "injury context present",
+                "delta": 1
+              },
+              {
+                "reason": "late REG season (wk 15+) historically poor ATS",
+                "delta": 1
+              },
+              {
+                "reason": "large-spread pick (17.0 pts favorite): market overconfidence zone (44.3% win historically)",
+                "delta": 1.0
+              },
+              {
+                "reason": "market ML implies 94% win prob for pick side: overconfidence zone",
+                "delta": 0.5
+              },
+              {
+                "reason": "capped at the highest possible spread score (5)",
+                "delta": -2.5
+              }
+            ],
+            "cleared_threshold": false,
+            "requires_sharp_edge": true,
+            "has_sharp_edge": true,
+            "blocked": true,
+            "blockers": [
+              "team-rating conflict"
+            ],
+            "signals": [
+              {
+                "source": "sharp",
+                "side": "AWAY",
+                "score": 1,
+                "impact": 1,
+                "status": "aligned"
+              },
+              {
+                "source": "injury",
+                "side": "AWAY",
+                "score": 1.5,
+                "impact": 0,
+                "status": "aligned"
+              }
+            ],
+            "conflicts": [
+              {
+                "source": "team_rating",
+                "side": "HOME",
+                "score": 2,
+                "status": "conflict"
+              }
+            ],
+            "reasons": [
+              "sharp spread edge",
+              "team-rating edge conflicts",
+              "injury context aligns"
+            ]
+          },
+          "total": {
+            "market": "total",
+            "side": "UNDER",
+            "score": 1,
+            "threshold": 3,
+            "cleared_threshold": false,
+            "blocked": false,
+            "blockers": [],
+            "signals": [
+              {
+                "source": "sharp",
+                "side": "UNDER",
+                "score": -1,
+                "impact": 1,
+                "status": "aligned"
+              }
+            ],
+            "conflicts": [],
+            "reasons": [
+              "sharp total edge"
+            ]
+          }
+        },
+        "final_decision": {
+          "market": "none",
+          "side": null,
+          "reason": "no market cleared threshold"
+        },
+        "source_policy": {
+          "status": "OK",
+          "blocked": false,
+          "unsafe_sources": [],
+          "critical_warnings": []
+        }
+      }
+    },
+    "recommendation_trace": {
+      "selector_version": "2026.9",
+      "market_candidates": {
+        "spread": {
+          "market": "spread",
+          "side": "AWAY",
+          "score": 0,
+          "threshold": 5,
+          "threshold_adjustments": [
+            {
+              "reason": "injury context present",
+              "delta": 1
+            },
+            {
+              "reason": "late REG season (wk 15+) historically poor ATS",
+              "delta": 1
+            },
+            {
+              "reason": "large-spread pick (17.0 pts favorite): market overconfidence zone (44.3% win historically)",
+              "delta": 1.0
+            },
+            {
+              "reason": "market ML implies 94% win prob for pick side: overconfidence zone",
+              "delta": 0.5
+            },
+            {
+              "reason": "capped at the highest possible spread score (5)",
+              "delta": -2.5
+            }
+          ],
+          "cleared_threshold": false,
+          "requires_sharp_edge": true,
+          "has_sharp_edge": true,
+          "blocked": true,
+          "blockers": [
+            "team-rating conflict"
+          ],
+          "signals": [
+            {
+              "source": "sharp",
+              "side": "AWAY",
+              "score": 1,
+              "impact": 1,
+              "status": "aligned"
+            },
+            {
+              "source": "injury",
+              "side": "AWAY",
+              "score": 1.5,
+              "impact": 0,
+              "status": "aligned"
+            }
+          ],
+          "conflicts": [
+            {
+              "source": "team_rating",
+              "side": "HOME",
+              "score": 2,
+              "status": "conflict"
+            }
+          ],
+          "reasons": [
+            "sharp spread edge",
+            "team-rating edge conflicts",
+            "injury context aligns"
+          ]
+        },
+        "total": {
+          "market": "total",
+          "side": "UNDER",
+          "score": 1,
+          "threshold": 3,
+          "cleared_threshold": false,
+          "blocked": false,
+          "blockers": [],
+          "signals": [
+            {
+              "source": "sharp",
+              "side": "UNDER",
+              "score": -1,
+              "impact": 1,
+              "status": "aligned"
+            }
+          ],
+          "conflicts": [],
+          "reasons": [
+            "sharp total edge"
+          ]
+        }
+      },
+      "final_decision": {
+        "market": "none",
+        "side": null,
+        "reason": "no market cleared threshold"
+      },
+      "source_policy": {
+        "status": "OK",
+        "blocked": false,
+        "unsafe_sources": [],
+        "critical_warnings": []
+      }
+    },
+    "model_version": "2026.9",
+    "tier_score": 5,
+    "total_score": 5.7,
+    "confidence": 5.7,
+    "sharp_analysis": {
+      "spread": {
+        "differential": 6.0,
+        "score": 1,
+        "direction": "AWAY",
+        "bets_pct": 70.0,
+        "money_pct": 76.0,
+        "line": "-17 (-108) | +17 (-110)",
+        "description": "AWAY (+6.0% edge)"
+      },
+      "total": {
+        "differential": -9.0,
+        "score": -1,
+        "direction": "UNDER",
+        "bets_pct": 45.0,
+        "money_pct": 36.0,
+        "line": "o43.5 (-113) | u43.5 (-106)",
+        "description": "UNDER (-9.0% edge)"
+      },
+      "moneyline": {
+        "differential": -7.0,
+        "score": -1,
+        "direction": "HOME",
+        "bets_pct": 97.0,
+        "money_pct": 90.0,
+        "line": "-1600 | +888",
+        "description": "HOME (-7.0% edge)"
+      }
+    },
+    "weather_analysis": {
+      "score": 0,
+      "factors": [],
+      "description": "Good conditions"
+    },
+    "referee_analysis": {
+      "ats_pct": 56.2,
+      "ou_pct": 31.2,
+      "ats_score": 2,
+      "ou_score": -2,
+      "ats_tendency": "STRONG FAVORITE COVERAGE",
+      "ou_tendency": "UNDER TENDENCY",
+      "referee": "Shawn Hochuli",
+      "factors": []
+    },
+    "injury_analysis": {
+      "away_injuries": [],
+      "home_injuries": [
+        {
+          "player": "De'Von Achane",
+          "position": "RB",
+          "status": "Out",
+          "team": "Miami Dolphins",
+          "team_tla": "MIA"
+        }
+      ],
+      "away_impact": 0,
+      "home_impact": 1.5,
+      "score": 1.5,
+      "edge": "NO EDGE",
+      "description": "Found 1 high-impact injuries",
+      "factors": []
+    },
+    "situational_analysis": {
+      "score": -2,
+      "factors": [
+        "Large spread (17.0) - potential cupcake game",
+        "Late season - motivation concerns"
+      ],
+      "description": "Large spread (17.0) - potential cupcake game, Late season - motivation concerns"
+    },
+    "statistical_analysis": {
+      "score": 2,
+      "factors": [
+        "Current-season value on home team (+3.0 pts; projected home margin -14.0)",
+        "Ratings: BUF +5.5, MIA -10.0 (season 2026, REG pre-Week 17)"
+      ],
+      "description": "Current-season value on home team (+3.0 pts; projected home margin -14.0)"
+    },
+    "game_theory_analysis": {
+      "score": 0,
+      "factors": [
+        "Market mispricing possible (+6.0% edge)",
+        "Potential steam move developing",
+        "High contrarian value (fade the public)"
+      ],
+      "description": "Market mispricing possible (+6.0% edge), Potential steam move developing, High contrarian value (fade the public)"
+    },
+    "schedule_analysis": {
+      "score": -1,
+      "factors": [
+        "Minor rest edge (2 days)"
+      ],
+      "description": "Minor rest edge (2 days)"
+    },
+    "sharp_stories": [
+      "\u26a0\ufe0f DIVERGENCE: Sharps on away team but UNDER - expect low-scoring road win"
+    ],
+    "season_type": "REG",
+    "data_quality": {
+      "status": "OK",
+      "target_date": "",
+      "sources": {
+        "queries": {
+          "name": "queries",
+          "path": "data/week17/week17_queries.csv",
           "rows": 16,
           "status": "OK",
           "warnings": [],
           "critical_warnings": [],
-          "filename_date": "2026-12-29",
-          "fetched_date": "2026-12-29",
           "file_week": 17
+        },
+        "referee_trends": {
+          "name": "referee_trends",
+          "path": "data/historical/sdql_results.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": []
+        },
+        "action_markets": {
+          "name": "action_markets",
+          "path": "data/action_all_markets_2026-12-30_.csv",
+          "rows": 48,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30",
+          "fetched_date": "2026-12-30"
+        },
+        "action_injuries": {
+          "name": "action_injuries",
+          "path": "data/action_injuries_2026-12-30_.csv",
+          "rows": 126,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30"
+        },
+        "action_weather": {
+          "name": "action_weather",
+          "path": "data/action_weather_2026-12-30_.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30"
+        },
+        "rotowire": {
+          "name": "rotowire",
+          "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+          "rows": 4,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-01-18",
+          "fetched_date": "2026-01-18"
+        }
+      },
+      "warnings": [],
+      "critical_warnings": [],
+      "degraded_sources": [],
+      "unsafe_sources": []
+    }
+  },
+  {
+    "matchup": "Minnesota Vikings @ New York Jets",
+    "matchup_key": "MIN@NYJ",
+    "away": "Minnesota Vikings",
+    "home": "New York Jets",
+    "away_tla": "MIN",
+    "home_tla": "NYJ",
+    "game_time": "Sat 1/3, 1:00 PM ET",
+    "classification": "\ud83d\udcca WATCH",
+    "classification_label": "LEAN SIGNAL \u2014 NO MARKET",
+    "signal_classification": "\ud83d\udcca LEAN",
+    "signal_classification_label": "SLIGHT EDGE",
+    "signal_tier_score": 5,
+    "recommendation": "\u26a0\ufe0f PASS: Edge score did not isolate a playable market",
+    "pick_metadata": {
+      "market": "none",
+      "reason": "no market cleared threshold",
+      "spread_score": 0,
+      "total_score": 1,
+      "signal_classification": "\ud83d\udcca LEAN",
+      "trace": {
+        "selector_version": "2026.9",
+        "market_candidates": {
+          "spread": {
+            "market": "spread",
+            "side": "AWAY",
+            "score": 0,
+            "threshold": 5,
+            "threshold_adjustments": [
+              {
+                "reason": "late REG season (wk 15+) historically poor ATS",
+                "delta": 1
+              }
+            ],
+            "cleared_threshold": false,
+            "requires_sharp_edge": true,
+            "has_sharp_edge": true,
+            "blocked": true,
+            "blockers": [
+              "team-rating conflict"
+            ],
+            "signals": [
+              {
+                "source": "sharp",
+                "side": "AWAY",
+                "score": 2,
+                "impact": 2,
+                "status": "aligned"
+              }
+            ],
+            "conflicts": [
+              {
+                "source": "team_rating",
+                "side": "HOME",
+                "score": 2,
+                "status": "conflict"
+              }
+            ],
+            "reasons": [
+              "sharp spread edge",
+              "team-rating edge conflicts"
+            ]
+          },
+          "total": {
+            "market": "total",
+            "side": "OVER",
+            "score": 1,
+            "threshold": 3,
+            "cleared_threshold": false,
+            "blocked": false,
+            "blockers": [],
+            "signals": [
+              {
+                "source": "sharp",
+                "side": "OVER",
+                "score": 1,
+                "impact": 1,
+                "status": "aligned"
+              }
+            ],
+            "conflicts": [],
+            "reasons": [
+              "sharp total edge"
+            ]
+          }
+        },
+        "final_decision": {
+          "market": "none",
+          "side": null,
+          "reason": "no market cleared threshold"
+        },
+        "source_policy": {
+          "status": "OK",
+          "blocked": false,
+          "unsafe_sources": [],
+          "critical_warnings": []
+        }
+      }
+    },
+    "recommendation_trace": {
+      "selector_version": "2026.9",
+      "market_candidates": {
+        "spread": {
+          "market": "spread",
+          "side": "AWAY",
+          "score": 0,
+          "threshold": 5,
+          "threshold_adjustments": [
+            {
+              "reason": "late REG season (wk 15+) historically poor ATS",
+              "delta": 1
+            }
+          ],
+          "cleared_threshold": false,
+          "requires_sharp_edge": true,
+          "has_sharp_edge": true,
+          "blocked": true,
+          "blockers": [
+            "team-rating conflict"
+          ],
+          "signals": [
+            {
+              "source": "sharp",
+              "side": "AWAY",
+              "score": 2,
+              "impact": 2,
+              "status": "aligned"
+            }
+          ],
+          "conflicts": [
+            {
+              "source": "team_rating",
+              "side": "HOME",
+              "score": 2,
+              "status": "conflict"
+            }
+          ],
+          "reasons": [
+            "sharp spread edge",
+            "team-rating edge conflicts"
+          ]
+        },
+        "total": {
+          "market": "total",
+          "side": "OVER",
+          "score": 1,
+          "threshold": 3,
+          "cleared_threshold": false,
+          "blocked": false,
+          "blockers": [],
+          "signals": [
+            {
+              "source": "sharp",
+              "side": "OVER",
+              "score": 1,
+              "impact": 1,
+              "status": "aligned"
+            }
+          ],
+          "conflicts": [],
+          "reasons": [
+            "sharp total edge"
+          ]
+        }
+      },
+      "final_decision": {
+        "market": "none",
+        "side": null,
+        "reason": "no market cleared threshold"
+      },
+      "source_policy": {
+        "status": "OK",
+        "blocked": false,
+        "unsafe_sources": [],
+        "critical_warnings": []
+      }
+    },
+    "model_version": "2026.9",
+    "tier_score": 5,
+    "total_score": 5.6,
+    "confidence": 5.6,
+    "sharp_analysis": {
+      "spread": {
+        "differential": 13.0,
+        "score": 2,
+        "direction": "AWAY",
+        "bets_pct": 57.0,
+        "money_pct": 70.0,
+        "line": "-4.5 (-108) | +4.5 (-112)",
+        "description": "AWAY (+13.0% edge)"
+      },
+      "total": {
+        "differential": 9.0,
+        "score": 1,
+        "direction": "OVER",
+        "bets_pct": 38.0,
+        "money_pct": 47.0,
+        "line": "o37.5 (-110) | u37.5 (-110)",
+        "description": "OVER (+9.0% edge)"
+      },
+      "moneyline": {
+        "differential": 2.0,
+        "score": 0,
+        "direction": "AWAY",
+        "bets_pct": 88.0,
+        "money_pct": 90.0,
+        "line": "-210 | +169",
+        "description": "AWAY (+2.0% edge)"
+      }
+    },
+    "weather_analysis": {
+      "score": 0,
+      "factors": [],
+      "description": "Good conditions"
+    },
+    "referee_analysis": {
+      "ats_pct": 70.0,
+      "ou_pct": 40.0,
+      "ats_score": 3,
+      "ou_score": -2,
+      "ats_tendency": "STRONG FAVORITE COVERAGE",
+      "ou_tendency": "UNDER TENDENCY",
+      "referee": "Alan Eck",
+      "factors": []
+    },
+    "injury_analysis": {
+      "away_injuries": [],
+      "home_injuries": [],
+      "away_impact": 0,
+      "home_impact": 0,
+      "score": 0,
+      "edge": "NO EDGE",
+      "description": "Found 0 high-impact injuries",
+      "factors": []
+    },
+    "situational_analysis": {
+      "score": -1,
+      "factors": [
+        "Late season - motivation concerns"
+      ],
+      "description": "Late season - motivation concerns"
+    },
+    "statistical_analysis": {
+      "score": 2,
+      "factors": [
+        "Current-season value on home team (+8.3 pts; projected home margin +3.8)",
+        "Ratings: MIN +2.1, NYJ +4.4 (season 2026, REG pre-Week 17)"
+      ],
+      "description": "Current-season value on home team (+8.3 pts; projected home margin +3.8)"
+    },
+    "game_theory_analysis": {
+      "score": 0,
+      "factors": [
+        "Market inefficiency detected (+13.0% sharp edge)"
+      ],
+      "description": "Market inefficiency detected (+13.0% sharp edge)"
+    },
+    "schedule_analysis": {
+      "score": 0,
+      "factors": [
+        "Neutral schedule situation (standard rest)"
+      ],
+      "description": "Neutral schedule situation (standard rest)"
+    },
+    "sharp_stories": [
+      "\ud83c\udfaf SHARP CONSENSUS: Full alignment on away team across markets",
+      "\ud83d\udcc8 DIVERGENCE: Sharps on away team + OVER - expect shootout with road team prevailing"
+    ],
+    "season_type": "REG",
+    "data_quality": {
+      "status": "OK",
+      "target_date": "",
+      "sources": {
+        "queries": {
+          "name": "queries",
+          "path": "data/week17/week17_queries.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "file_week": 17
+        },
+        "referee_trends": {
+          "name": "referee_trends",
+          "path": "data/historical/sdql_results.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": []
+        },
+        "action_markets": {
+          "name": "action_markets",
+          "path": "data/action_all_markets_2026-12-30_.csv",
+          "rows": 48,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30",
+          "fetched_date": "2026-12-30"
+        },
+        "action_injuries": {
+          "name": "action_injuries",
+          "path": "data/action_injuries_2026-12-30_.csv",
+          "rows": 126,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30"
+        },
+        "action_weather": {
+          "name": "action_weather",
+          "path": "data/action_weather_2026-12-30_.csv",
+          "rows": 16,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-12-30"
+        },
+        "rotowire": {
+          "name": "rotowire",
+          "path": "data/rotowire_lineups_weekWC_2026-01-18_164657.csv",
+          "rows": 4,
+          "status": "OK",
+          "warnings": [],
+          "critical_warnings": [],
+          "filename_date": "2026-01-18",
+          "fetched_date": "2026-01-18"
         }
       },
       "warnings": [],
