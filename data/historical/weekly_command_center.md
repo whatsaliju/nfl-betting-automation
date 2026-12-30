@@ -17,8 +17,8 @@
 ## Betting Card
 
 - Plays: 4
-- Watch: 0
-- Passes: 12
+- Watch: 2
+- Passes: 10
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
@@ -26,6 +26,8 @@
 | MIN@NYJ | play | total | OVER | 3.0 |
 | NO@ATL | play | total | OVER | 3.0 |
 | WAS@JAX | play | total | OVER | 3.0 |
+| DEN@NE | watch | n/a | n/a | 1.0 |
+| PHI@SF | watch | n/a | n/a | 1.0 |
 
 ## Survivor
 
