@@ -17,29 +17,26 @@
 ## Betting Card
 
 - Plays: 1
-- Watch: 5
-- Passes: 10
+- Watch: 2
+- Passes: 13
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
 | BAL@CIN | play | total | OVER | 3.0 |
-| NO@ATL | watch | n/a | n/a | 3.0 |
-| WAS@JAX | watch | n/a | n/a | 3.0 |
-| DEN@NE | watch | n/a | n/a | 1.0 |
 | MIN@NYJ | watch | n/a | n/a | 1.0 |
 | PHI@SF | watch | n/a | n/a | 1.0 |
 
 ## Survivor
 
-- Primary: SF vs PHI (78.5%)
-- Safest: SF vs PHI (78.5%)
-- Path pick: SF vs PHI (78.5%)
+- Primary: SF vs PHI (78.4%)
+- Safest: BUF vs MIA (78.9%)
+- Path pick: SF vs PHI (78.4%)
 
 | Pool | Safe | Balanced | Leverage |
 |---:|---|---|---|
-| 25 | SF vs PHI (78.5%) | SF vs PHI (78.5%) | SF vs PHI (78.5%) |
-| 100 | SF vs PHI (78.5%) | SF vs PHI (78.5%) | SF vs PHI (78.5%) |
-| 500 | SF vs PHI (78.5%) | SF vs PHI (78.5%) | SF vs PHI (78.5%) |
+| 25 | SF vs PHI (78.4%) | SF vs PHI (78.4%) | SF vs PHI (78.4%) |
+| 100 | SF vs PHI (78.4%) | SF vs PHI (78.4%) | SF vs PHI (78.4%) |
+| 500 | SF vs PHI (78.4%) | SF vs PHI (78.4%) | SF vs PHI (78.4%) |
 
 ## WARPS Watch
 
