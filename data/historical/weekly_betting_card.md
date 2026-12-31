@@ -6,9 +6,9 @@
 
 | Week | Game | Action | Market | Side | Confidence | Route | Reasons | Risk |
 |---:|---|---|---|---|---|---|---|---|
-| 17 | BAL@CIN | play | total | OVER | standard | total routed as best available market with status playable | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: AWAY +113.1% EV |  |
-| 17 | MIN@NYJ | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: HOME +26.6% EV |  |
-| 17 | PHI@SF | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: AWAY +164.1% EV |  |
+| 17 | BAL@CIN | play | total | OVER | standard | total routed as best available market with status playable | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: AWAY +108.6% EV |  |
+| 17 | MIN@NYJ | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: HOME +25.2% EV |  |
+| 17 | PHI@SF | watch |  |  | watch | Watchlist only; no final market selected. | Signals: sharp; WARPS moneyline overlay: AWAY +161.7% EV |  |
 | 17 | BUF@MIA | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
 | 17 | DEN@NE | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |
 | 17 | DET@CHI | pass |  |  | none | No market cleared selector thresholds. | Selector did not clear an actionable market threshold |  |

@@ -54,8 +54,8 @@
 | W14 ATL@CLE | lean | watch |  |  | watch | Signals: sharp, team_rating |
 | W14 KC@CIN | lean | watch |  |  | watch | Signals: sharp, injury |
 | W15 CHI@BUF | pass | pass |  |  | none | No isolated selector edge |
-| W17 NO@ATL | pass | pass |  |  | none | WARPS moneyline overlay: HOME +9.5% EV |
-| W17 WAS@JAX | pass | pass |  |  | none | WARPS moneyline overlay: AWAY +0.7% EV |
+| W17 NO@ATL | pass | pass |  |  | none | WARPS moneyline overlay: HOME +10.0% EV |
+| W17 WAS@JAX | pass | pass |  |  | none | WARPS moneyline overlay: AWAY +1.6% EV |
 | WPRE2 BAL@MIN | pass | pass |  |  | none | No isolated selector edge |
 | WPRE2 DAL@ARI | pass | pass |  |  | none | No isolated selector edge |
 | W1 DEN@KC | lean | watch |  |  | watch | Signals: sharp |
