@@ -18,7 +18,9 @@
 | W5 LV@NE | play | play | spread | AWAY | standard | Selector isolated spread AWAY; Signals: sharp, team_rating; Value-gap alignment supports the side; WARPS fair-line prior conflicts toward HOME |
 | W9 NYG@PHI | play | play | total | UNDER | standard | Selector isolated total UNDER; Signals: sharp |
 | W15 NE@KC | play | play | total | UNDER | standard | Selector isolated total UNDER; Signals: sharp |
-| W17 BAL@CIN | play | play | total | OVER | standard | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: AWAY +108.6% EV |
+| W17 BAL@CIN | play | play | total | OVER | standard | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: AWAY +113.1% EV |
+| W17 LAR@TB | play | play | total | OVER | standard | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: HOME +30.6% EV |
+| W17 PHI@SF | play | play | total | UNDER | standard | Selector isolated total UNDER; Signals: sharp; WARPS moneyline overlay: AWAY +146.4% EV |
 | WPRE3 ATL@MIA | pass | pass |  |  | none | No isolated selector edge |
 | W12 KC@BUF | pass | pass |  |  | none | No isolated selector edge |
 | W4 ARI@NYG | pass | pass |  |  | none | No isolated selector edge |
@@ -54,8 +56,8 @@
 | W14 ATL@CLE | lean | watch |  |  | watch | Signals: sharp, team_rating |
 | W14 KC@CIN | lean | watch |  |  | watch | Signals: sharp, injury |
 | W15 CHI@BUF | pass | pass |  |  | none | No isolated selector edge |
-| W17 NO@ATL | pass | pass |  |  | none | WARPS moneyline overlay: HOME +10.0% EV |
-| W17 WAS@JAX | pass | pass |  |  | none | WARPS moneyline overlay: AWAY +1.6% EV |
+| W17 NO@ATL | pass | pass |  |  | none | WARPS moneyline overlay: HOME +9.5% EV |
+| W17 WAS@JAX | pass | pass |  |  | none | WARPS moneyline overlay: AWAY -0.1% EV |
 | WPRE2 BAL@MIN | pass | pass |  |  | none | No isolated selector edge |
 | WPRE2 DAL@ARI | pass | pass |  |  | none | No isolated selector edge |
 | W1 DEN@KC | lean | watch |  |  | watch | Signals: sharp |
@@ -80,5 +82,3 @@
 | W11 BAL@CAR | lean | watch |  |  | watch | Signals: team_rating, injury, model_confidence |
 | W12 BAL@HOU | lean | watch |  |  | watch | Signals: team_rating, injury, model_confidence |
 | W12 WAS@ARI | lean | watch |  |  | watch | Signals: team_rating |
-| W13 DET@ATL | lean | watch |  |  | watch | Signals: team_rating |
-| W13 WAS@TEN | lean | watch |  |  | watch | Signals: sharp, injury |
