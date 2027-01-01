@@ -15,7 +15,7 @@
 | 6 | NE | NYJ@NE | 73.2% | 67.8 | primary | WARPS win probability 73.2%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Division game raises upset volatility |
 | 7 | PHI | DAL@PHI | 65.7% | 61.5 | secondary | WARPS win probability 65.7%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Division game raises upset volatility |
 | 8 | GB | CAR@GB | 62.7% | 61.3 | secondary | WARPS win probability 62.7%; ⚠️ Engine issued PASS on this game; Home-field survivor spot |
-| 9 | SF | LV@SF | 71.1% | 67.1 | primary | WARPS win probability 71.1%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Save risk: 1 future elite spot(s); Team off bye |
+| 9 | SF | LV@SF | 71.1% | 67.3 | primary | WARPS win probability 71.1%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Save risk: 1 future elite spot(s); Team off bye |
 | 10 | IND | MIA@IND | 65.9% | 63.5 | secondary | WARPS win probability 65.9%; Home-field survivor spot |
 | 11 | LAC | NYJ@LAC | 68.3% | 68.3 | primary | WARPS win probability 68.3%; Home-field survivor spot; Low future opportunity cost |
 | 12 | JAX | TEN@JAX | 71.4% | 64.7 | secondary | WARPS win probability 71.4%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Division game raises upset volatility; Save risk: 1 future elite spot(s) |
@@ -23,7 +23,7 @@
 | 14 | DET | TEN@DET | 71.3% | 70.1 | primary | WARPS win probability 71.3%; ⚠️ Engine issued PASS on this game; Home-field survivor spot |
 | 15 | LAR | DAL@LAR | 69.7% | 67.7 | primary | WARPS win probability 69.7%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Low future opportunity cost; Opponent off bye |
 | 16 | DET | NYG@DET | 66.3% | 66.3 | primary | WARPS win probability 66.3%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Low future opportunity cost |
-| 17 | SF | PHI@SF | 78.4% | 78.4 | primary | WARPS 55.3% blended with market 90.8% → 78.4%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Low future opportunity cost |
+| 17 | SF | PHI@SF | 77.3% | 77.3 | primary | WARPS 55.3% blended with market 89.2% → 77.3%; ⚠️ Engine issued PASS on this game; Home-field survivor spot; Low future opportunity cost |
 | 18 | BUF | NYJ@BUF | 73.8% | 70.8 | primary | WARPS win probability 73.8%; Home-field survivor spot; Division game raises upset volatility; Low future opportunity cost |
 
 ## Pool-EV Card
@@ -51,12 +51,12 @@
 | 7 | 25 | top_heavy | PHI (65.7%) | HOU (63.2) | HOU (8.9% public) |
 | 7 | 100 | top_heavy | PHI (65.7%) | HOU (65.0) | HOU (10.4% public) |
 | 7 | 500 | top_heavy | PHI (65.7%) | PHI (76.8) | PHI (12.9% public) |
-| 8 | 25 | top_heavy | GB (62.7%) | GB (60.7) | GB (8.9% public) |
-| 8 | 100 | top_heavy | GB (62.7%) | GB (62.8) | GB (10.4% public) |
+| 8 | 25 | top_heavy | GB (62.7%) | CIN (61.5) | CIN (8.3% public) |
+| 8 | 100 | top_heavy | GB (62.7%) | CIN (63.4) | CIN (9.8% public) |
 | 8 | 500 | top_heavy | GB (62.7%) | GB (74.5) | GB (10.4% public) |
-| 9 | 25 | top_heavy | SF (71.1%) | SF (66.4) | SF (15.7% public) |
-| 9 | 100 | top_heavy | SF (71.1%) | SF (69.0) | SF (17.2% public) |
-| 9 | 500 | top_heavy | SF (71.1%) | SF (83.9) | KC (18.2% public) |
+| 9 | 25 | top_heavy | SF (71.1%) | SF (66.5) | SF (15.7% public) |
+| 9 | 100 | top_heavy | SF (71.1%) | SF (69.1) | SF (17.2% public) |
+| 9 | 500 | top_heavy | SF (71.1%) | SF (84.0) | SF (17.2% public) |
 | 10 | 25 | top_heavy | IND (65.9%) | IND (63.3) | IND (8.0% public) |
 | 10 | 100 | top_heavy | IND (65.9%) | IND (65.0) | IND (9.5% public) |
 | 10 | 500 | top_heavy | IND (65.9%) | IND (74.7) | IND (9.5% public) |
@@ -78,9 +78,9 @@
 | 16 | 25 | top_heavy | DET (66.3%) | DET (65.0) | DET (11.7% public) |
 | 16 | 100 | top_heavy | DET (66.3%) | DET (67.3) | DET (13.2% public) |
 | 16 | 500 | top_heavy | DET (66.3%) | DET (80.7) | DET (13.2% public) |
-| 17 | 25 | top_heavy | SF (78.4%) | SF (75.6) | SF (20.2% public) |
-| 17 | 100 | top_heavy | SF (78.4%) | SF (78.0) | SF (21.7% public) |
-| 17 | 500 | top_heavy | SF (78.4%) | SF (92.1) | SF (21.7% public) |
+| 17 | 25 | top_heavy | SF (77.3%) | SF (74.7) | SF (19.6% public) |
+| 17 | 100 | top_heavy | SF (77.3%) | SF (77.1) | SF (21.1% public) |
+| 17 | 500 | top_heavy | SF (77.3%) | SF (91.4) | SF (21.1% public) |
 | 18 | 25 | top_heavy | BUF (73.8%) | BUF (69.3) | BUF (15.9% public) |
 | 18 | 100 | top_heavy | BUF (73.8%) | BUF (71.7) | BUF (17.4% public) |
 | 18 | 500 | top_heavy | BUF (73.8%) | BUF (85.4) | BUF (17.4% public) |
