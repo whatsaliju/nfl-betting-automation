@@ -16,16 +16,16 @@
 
 ## Betting Card
 
-- Plays: 1
-- Watch: 3
+- Plays: 3
+- Watch: 1
 - Passes: 12
 
 | Game | Action | Market | Side | Score |
 |---|---|---|---|---:|
 | BAL@CIN | play | total | OVER | 3.0 |
-| LAR@TB | watch | total | OVER | 3.0 |
-| PHI@SF | watch | total | UNDER | 3.0 |
-| MIN@NYJ | watch | n/a | n/a | 1.0 |
+| LAR@TB | play | total | OVER | 3.0 |
+| PHI@SF | play | total | UNDER | 3.0 |
+| DET@CHI | watch | n/a | n/a | n/a |
 
 ## Survivor
 

@@ -20,7 +20,7 @@
 | W15 NE@KC | play | play | total | UNDER | standard | Selector isolated total UNDER; Signals: sharp |
 | W17 BAL@CIN | play | play | total | OVER | standard | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: AWAY +113.1% EV |
 | W17 LAR@TB | play | play | total | OVER | standard | Selector isolated total OVER; Signals: sharp; WARPS moneyline overlay: HOME +30.6% EV |
-| W17 PHI@SF | play | play | total | UNDER | standard | Selector isolated total UNDER; Signals: sharp; WARPS moneyline overlay: AWAY +146.4% EV |
+| W17 PHI@SF | play | play | total | UNDER | standard | Selector isolated total UNDER; Signals: sharp; WARPS moneyline overlay: AWAY +159.2% EV |
 | WPRE3 ATL@MIA | pass | pass |  |  | none | No isolated selector edge |
 | W12 KC@BUF | pass | pass |  |  | none | No isolated selector edge |
 | W4 ARI@NYG | pass | pass |  |  | none | No isolated selector edge |
